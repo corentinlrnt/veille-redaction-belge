@@ -1,11 +1,11 @@
 # Collecte des contenus structurés
 
-Généré le `2026-11-28T14:01:28.220673Z` par `veille-redaction-belge/collector-0.1.0`.
+Généré le `2026-11-29T14:03:39.669516Z` par `veille-redaction-belge/collector-0.1.0`.
 
 - Flux configurés : **63**
-- Flux collectés : **56**
-- Flux en erreur : **7**
-- Éléments conservés : **3461**
+- Flux collectés : **57**
+- Flux en erreur : **6**
+- Éléments conservés : **3394**
 - Sources contributrices : **41**
 
 | Source | Flux | Statut | Format | Éléments | Erreur |
@@ -30,7 +30,7 @@ Généré le `2026-11-28T14:01:28.220673Z` par `veille-redaction-belge/collector
 | `dhnet` | `dhnet_rss` | `ok` | `rss` | 100 | — |
 | `ecb` | `ecb_press_rss` | `ok` | `rss` | 15 | — |
 | `ecolo_party` | `ecolo_party_rss` | `ok` | `rss` | 10 | — |
-| `eu_commission` | `eu_commission_press_rss` | `http_error` | `unknown` | 0 | HTTP 500: Internal Server Error |
+| `eu_commission` | `eu_commission_press_rss` | `ok` | `rss` | 10 | — |
 | `federal_press` | `federal_rss` | `http_error` | `unknown` | 0 | HTTP 403: Forbidden |
 | `focus_wtv` | `focus_wtv_rss` | `ok` | `rss` | 10 | — |
 | `fps_economy` | `economy_atom` | `ok` | `atom` | 20 | — |
@@ -72,4 +72,4 @@ Généré le `2026-11-28T14:01:28.220673Z` par `veille-redaction-belge/collector
 | `vrt_nws` | `vrt_nws_rss` | `ok` | `atom` | 50 | — |
 | `walloon_parliament` | `walloon_parliament_calendar_rss` | `ok` | `rss` | 13 | — |
 | `walloon_parliament` | `walloon_parliament_current_questions_rss` | `ok` | `rss` | 6 | — |
-| `walloon_parliament` | `walloon_parliament_written_questions_rss` | `ok` | `rss` | 7 | — |
+| `walloon_parliament` | `walloon_parliament_written_questions_rss` | `ok` | `rss` | 6 | — |

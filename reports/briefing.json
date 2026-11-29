@@ -1,144 +1,104 @@
 {
   "schema_version": 1,
   "generator": "veille-redaction-belge/briefing-0.1.0",
-  "generated_at": "2026-11-28T14:01:28.594854Z",
+  "generated_at": "2026-11-29T14:03:39.933909Z",
   "summary": {
-    "collected_items": 3461,
-    "selected_items": 25,
-    "excluded_items": 5,
+    "collected_items": 3394,
+    "selected_items": 8,
+    "excluded_items": 3,
     "excluded_by_rule": {
-      "actualité étrangère sans angle belge ou effet concret identifié": 4,
-      "agrégat institutionnel sans sujet unique": 1
+      "actualité étrangère sans angle belge ou effet concret identifié": 3
     },
     "minimum_score": 10,
     "minimum_score_by_source_class": {
       "news_media": 14
     },
     "by_section": {
-      "economy": 10,
-      "politics": 13,
-      "justice": 2
+      "politics": 5,
+      "economy": 3
     }
   },
   "items": [
     {
-      "item_id": "eecf76a501449de660820a75",
-      "source_id": "sudinfo",
-      "source_name": "Sudinfo",
+      "item_id": "0eb8871c25f0110940183ccd",
+      "source_id": "het_nieuwsblad",
+      "source_name": "Het Nieuwsblad",
       "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "sudinfo_rss",
-      "endpoint_label": "Flux principal",
-      "content_scope": "actualités|presse|terrain",
-      "language": "fr",
-      "title": "Réforme du chômage: le nombre de chômeurs complets indemnisés continue de descendre",
-      "url": "https://www.sudinfo.be/id1231947/article/2026-11-27/reforme-du-chomage-le-nombre-de-chomeurs-complets-indemnises-continue-de",
-      "summary": "Les chômeurs complets indemnisés demandeurs d’emploi sont 177.820 à avoir perçu une allocation en octobre, selon l’Onem. Leur nombre baisse de 105.833 personnes en un an, avec de fortes disparités régionales.",
-      "published_at": "2026-11-27T14:11:41Z",
-      "retrieved_at": "2026-11-27T14:52:42.710909Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2026-11-27T14:53:25.628563Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 21,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 6,
-      "matched_signals": [
-        "public_decision",
-        "citizen_impact",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "3593bf74623eee5693ea1f2d",
-      "source_id": "sudinfo",
-      "source_name": "Sudinfo",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "sudinfo_rss",
-      "endpoint_label": "Flux principal",
-      "content_scope": "actualités|presse|terrain",
-      "language": "fr",
-      "title": "L’inflation en légère baisse à 5,09 % en novembre: des milliers de travailleurs connaissent déjà leur indexation de janvier, voici de combien leur salaire va augmenter",
-      "url": "https://www.sudinfo.be/id1231825/article/2026-11-27/linflation-en-legere-baisse-509-en-novembre-des-milliers-de-travailleurs",
-      "summary": "L’inflation est passée de 5,26% en octobre à 5,09% en novembre, communique vendredi Statbel, l’office belge de statistique. Elle continue à être portée par la hausse des prix de l’énergie, malgré un recul des prix des carburants.",
-      "published_at": "2026-11-27T10:54:03Z",
-      "retrieved_at": "2026-11-27T14:52:42.710909Z",
-      "categories": [
-        "Mon argent"
-      ],
-      "first_seen_at": "2026-11-27T14:53:25.628563Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 20,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 12,
-      "matched_signals": [
-        "citizen_impact",
-        "evidence",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "impact concret pour la population",
-        "chiffres, étude ou évaluation",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "e3b2df3c9ff3086518147ac7",
-      "source_id": "federal_press",
-      "source_name": "Presscenter fédéral",
-      "source_class": "institution",
-      "institution_level": "fédéral",
+      "institution_level": "national",
       "geography": "Belgique",
-      "official_status": "official_public",
-      "access_model": "",
-      "endpoint_id": "federal_rss",
-      "endpoint_label": "Flux de tous les communiqués",
-      "content_scope": "communiqués",
-      "language": "fr",
-      "title": "Vingt ans après la Convention des Nations unies relative aux droits des personnes handicapées: la Belgique passe à la vitesse supérieure en matière d’accessibilité",
-      "url": "https://news.belgium.be/fr/vingt-ans-apres-la-convention-des-nations-unies-relative-aux-droits-des-personnes-handicapees-la",
-      "summary": "Les ministres des différents niveaux de pouvoir signent une déclaration d’intention commune fixant des objectifs pour les dix prochaines années. Vingt ans après l’adoption de la Convention des Nations unies relative aux droits des personnes handicapées, les ministres des différents niveaux de pouvoir s’engagent à améliorer de manière structurelle l’accessibilité des espaces publics et des bâtiments ouverts au public. Dans une déclaration d’intention commune, ils expriment leur ambition de réaliser des progrès significatifs d’ici dix ans.",
-      "published_at": "2026-11-27T10:23:41Z",
-      "retrieved_at": "2026-11-27T14:52:35.308208Z",
-      "categories": [],
-      "first_seen_at": "2026-11-27T14:53:25.628563Z",
-      "observation_status": "cached",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "het_nieuwsblad_rss",
+      "endpoint_label": "Nieuwsfeed",
+      "content_scope": "actualités|presse|terrain",
+      "language": "nl",
+      "title": "Nieuw Lindenhof ontvangt buitenschoolse kinderopvang vanaf februari 2027",
+      "url": "https://www.nieuwsblad.be/regio/antwerpen/regio-antwerpen/lint/nieuw-lindenhof-ontvangt-buitenschoolse-kinderopvang-vanaf-februari-2027/165269054.html",
+      "summary": "De medewerkers, kinderen en hun ouders die gebruik maken van de Lintse buitenschoolse kinderopvang De Marbollen krijgen uitzicht op hun nieuwe vaste stek. Midden februari zullen ze in het nieuw Lindenhof terecht kunnen.",
+      "published_at": "2026-11-29T12:07:08Z",
+      "retrieved_at": "2026-11-29T14:03:31.404666Z",
+      "categories": [
+        "Lint"
+      ],
+      "first_seen_at": "2026-11-29T14:03:39.598763Z",
+      "observation_status": "new",
       "seen_count": 1,
-      "score": 20,
+      "score": 17,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
-      "section_strength": 6,
+      "section_strength": 4,
       "matched_signals": [
-        "public_decision",
-        "citizen_impact"
+        "citizen_impact",
+        "change_alert"
       ],
       "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type communiqués",
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": [
+        {
+          "source_id": "gva",
+          "source_name": "Gazet van Antwerpen",
+          "title": "Nieuw Lindenhof ontvangt buitenschoolse kinderopvang vanaf februari 2027",
+          "url": "https://www.gva.be/regio/antwerpen/regio-antwerpen/lint/nieuw-lindenhof-ontvangt-buitenschoolse-kinderopvang-vanaf-februari-2027/165266690.html"
+        }
+      ]
+    },
+    {
+      "item_id": "c97fc421c3a5652a25bbe2af",
+      "source_id": "hln",
+      "source_name": "Het Laatste Nieuws",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "hln_rss",
+      "endpoint_label": "Nieuwsfeed",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "nl",
+      "title": "1.204 euro voor een week Egypte, maar wel vertrekken op kerstdag: waar krijg je de meeste winterzon voor je geld?",
+      "url": "https://www.hln.be/reizen/1-204-euro-voor-een-week-egypte-maar-wel-vertrekken-op-kerstdag-waar-krijg-je-de-meeste-winterzon-voor-je-geld~ad0c181c/",
+      "summary": "Een week naar de Spaanse zon kan tijdens de kerstvakantie al vanaf 390 euro per persoon. Wie liever 25 graden en een all-inresort wil, vindt volgens touroperators de beste prijs-kwaliteit in Egypte. Ook voor tropische temperaturen rond 30 graden zijn er opties. We vroegen vier touroperators naar hun voordeligste bestemmingen voor wie in de kerstvakantie nood heeft aan winterzon. “Zwemmen in zee is hier nu minder aantrekkelijk, maar verschillende hotels hebben binnenzwembaden.”",
+      "published_at": "2026-11-29T13:00:21Z",
+      "retrieved_at": "2026-11-29T14:03:31.333544Z",
+      "categories": [],
+      "first_seen_at": "2026-11-29T14:03:39.598763Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 16,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 2,
+      "matched_signals": [
+        "citizen_impact",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "changement, alerte ou échéance"
       ],
       "related_items": []
     },
@@ -164,9 +124,9 @@
         "Oostende"
       ],
       "first_seen_at": "2026-11-28T14:01:28.110689Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 19,
+      "score": 16,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 4,
@@ -175,9 +135,48 @@
         "citizen_impact"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "impact concret pour la population"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "21503f29f6742c2d45a17272",
+      "source_id": "dhnet",
+      "source_name": "DH Les Sports+",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "dhnet_rss",
+      "endpoint_label": "Flux actualités",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "fr",
+      "title": "Des coquilles d’œufs pour ralentir le vieillissement? L’étonnant pari de Sabrina Lopez alias “Sasa by Lopez” avec BOA Beauty",
+      "url": "https://www.dhnet.be/lifestyle/magazine/2026/11/29/des-coquilles-doeufs-pour-ralentir-le-vieillissement-letonnant-pari-de-sabrina-lopez-alias-sasa-by-lopez-avec-boa-beauty-NY64KOKRQFEV5LX23Y7K6FTHYA/",
+      "summary": "La créatrice de contenus Sabrina Lopez, alias Sasa by Lopez, suivie par près de deux millions de personnes sur Instagram, s’est lancé un nouveau défi à l’âge de 40 ans. À l’heure où tout semble pousser les femmes à vouloir rester jeunes, elle nous confie son rapport au vieillissement....",
+      "published_at": "2026-11-29T12:06:55Z",
+      "retrieved_at": "2026-11-29T14:03:31.254125Z",
+      "categories": [
+        "Magazine"
+      ],
+      "first_seen_at": "2026-11-29T14:03:39.598763Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 15,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 0,
+      "matched_signals": [
+        "evidence",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "chiffres, étude ou évaluation",
+        "changement, alerte ou échéance"
       ],
       "related_items": []
     },
@@ -201,9 +200,9 @@
       "retrieved_at": "2026-11-28T14:01:15.152875Z",
       "categories": [],
       "first_seen_at": "2026-11-28T14:01:28.110689Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 18,
+      "score": 15,
       "section_id": "economy",
       "section_label": "Économie, emploi et consommateurs",
       "section_strength": 2,
@@ -212,88 +211,9 @@
         "citizen_impact"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "dbf5beaee2614398e1af3aa9",
-      "source_id": "mr_party",
-      "source_name": "Mouvement Réformateur",
-      "source_class": "political_party",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "political_actor",
-      "access_model": "",
-      "endpoint_id": "mr_party_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|communiqués|réformes",
-      "language": "fr",
-      "title": "Protection des consommateurs: David Clarinval renforce les droits des citoyens avec 17 nouvelles mesures",
-      "url": "https://www.mr.be/actu/actualites-2/protection-des-consommateurs-david-clarinval-renforce-les-droits-des-citoyens-avec-17-nouvelles-mesures-2155",
-      "summary": "Mieux protéger les consommateurs contre les arnaques, renforcer la sécurité juridique de leurs contrats et leur garantir davantage de liberté de choix: la Chambre des représentants a adopté une série...",
-      "published_at": "2026-11-27T16:42:35Z",
-      "retrieved_at": "2026-11-28T14:01:10.297319Z",
-      "categories": [],
-      "first_seen_at": "2026-11-28T14:01:28.110689Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 18,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [
-        "public_decision"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type communiqués",
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "93ae9c21bbace505ef7c084b",
-      "source_id": "bruzz",
-      "source_name": "BRUZZ",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "bruzz_rss",
-      "endpoint_label": "Flux général",
-      "content_scope": "actualités|presse|terrain|Bruxelles",
-      "language": "nl|fr|en",
-      "title": "Kamer vraagt advies deontologische commissie in zaak I-Police",
-      "url": "https://www.bruzz.be/actua/justitie/i-police-kamer-vraagt-advies-deontologische-commissie-2026-11-27",
-      "summary": "De plenaire vergadering van de Kamer heeft donderdag met consensus een motie goedgekeurd om de federale deontologische commissie te vragen naar een advies over de i-Police-zaak.",
-      "published_at": "2026-11-27T05:17:19Z",
-      "retrieved_at": "2026-11-28T14:01:15.951704Z",
-      "categories": [
-        "Justitie"
-      ],
-      "first_seen_at": "2026-11-27T14:53:25.628563Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 18,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "accountability",
-        "agenda"
-      ],
-      "score_reasons": [
         "publié depuis moins de 36 heures",
         "décision ou réforme publique",
-        "contrôle, droits ou responsabilité publique",
-        "agenda institutionnel proche"
+        "impact concret pour la population"
       ],
       "related_items": []
     },
@@ -319,9 +239,9 @@
         "Dossiers"
       ],
       "first_seen_at": "2026-11-28T14:01:28.110689Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 17,
+      "score": 14,
       "section_id": "economy",
       "section_label": "Économie, emploi et consommateurs",
       "section_strength": 4,
@@ -330,48 +250,9 @@
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population",
         "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "079de7aa4c2314a2584a80aa",
-      "source_id": "dhnet",
-      "source_name": "DH Les Sports+",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "dhnet_rss",
-      "endpoint_label": "Flux actualités",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Le gouvernement accorde un sursis aux aidants proches: “Il était hors de question de les pénaliser”",
-      "url": "https://www.dhnet.be/actu/belgique/2026/11/27/le-gouvernement-accorde-un-sursis-aux-aidants-proches-il-etait-hors-de-question-de-les-penaliser-ETLEVIAGNZC5JBNQHCGTQKIV6Y/",
-      "summary": "Alors que la réforme du chômage prévoit de limiter les allocations dans le temps, les aidants proches bénéficient d’une exception....",
-      "published_at": "2026-11-27T14:18:10Z",
-      "retrieved_at": "2026-11-28T14:01:14.079250Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2026-11-27T14:53:25.628563Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 17,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
       ],
       "related_items": []
     },
@@ -395,9 +276,9 @@
       "retrieved_at": "2026-11-28T14:01:15.152875Z",
       "categories": [],
       "first_seen_at": "2026-11-28T14:01:28.110689Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 16,
+      "score": 14,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 2,
@@ -406,7 +287,7 @@
         "accountability"
       ],
       "score_reasons": [
-        "publié depuis moins de 12 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population",
         "contrôle, droits ou responsabilité publique"
       ],
@@ -432,9 +313,9 @@
       "retrieved_at": "2026-11-28T14:01:15.477060Z",
       "categories": [],
       "first_seen_at": "2026-11-28T14:01:28.110689Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 16,
+      "score": 14,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 0,
@@ -443,529 +324,9 @@
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 12 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "b23adac2161724c8564ed5c2",
-      "source_id": "lavenir",
-      "source_name": "L'Avenir",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lavenir_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique|terrain",
-      "language": "fr",
-      "title": "Fin des devoirs, pause midi allongée: des pistes pour repenser la journée scolaire... mais pas sous cette législature",
-      "url": "https://www.lavenir.net/actu/societe/2026/11/27/fin-des-devoirs-pause-midi-allongee-des-pistes-pour-repenser-la-journee-scolaire-mais-pas-sous-cette-legislature-M73OBQGKQJGRRGBFUGNRCMSU3Q/",
-      "summary": "La Fondation Roi Baudouin a publié ce vendredi 27 novembre 2026 les résultats de son étude sur une réforme des rythmes scolaires journaliers en maternelle et en primaire. Mais ce ne sera pas pour cette législature, précise Valérie Glatigny....",
-      "published_at": "2026-11-27T17:49:41Z",
-      "retrieved_at": "2026-11-28T14:01:16.054031Z",
-      "categories": [
-        "Société"
-      ],
-      "first_seen_at": "2026-11-28T14:01:28.110689Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "evidence"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique",
-        "chiffres, étude ou évaluation"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "6a3a2be7e9046b510af6402b",
-      "source_id": "lavenir",
-      "source_name": "L'Avenir",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lavenir_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique|terrain",
-      "language": "fr",
-      "title": "La Cour des comptes épingle le budget fédéral 2025 de la Belgique, une dette publique en hausse de 48 milliards",
-      "url": "https://www.lavenir.net/actu/belgique/politique/2026/11/27/la-cour-des-comptes-epingle-le-budget-federal-2025-de-la-belgique-une-dette-publique-en-hausse-de-48-milliards-KB53JHHH6ZDAXPQODQAJTY4RSA/",
-      "summary": "Il ressort du Cahier de la Cour des comptes ce vendredi 27 novembre 2026 que les réformes et mesures d’assainissement présentées dans l’accord du gouvernement Arizona présentent plusieurs “incertitudes” quant à leur effet sur le budget d’ici à 2029....",
-      "published_at": "2026-11-27T09:33:20Z",
-      "retrieved_at": "2026-11-28T14:01:16.054031Z",
-      "categories": [
-        "Politique"
-      ],
-      "first_seen_at": "2026-11-27T14:53:25.628563Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 10,
-      "matched_signals": [
-        "public_decision",
-        "change_alert"
-      ],
-      "score_reasons": [
         "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "b85b1f56f8ea427fe6f82d0c",
-      "source_id": "sudinfo",
-      "source_name": "Sudinfo",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "sudinfo_rss",
-      "endpoint_label": "Flux principal",
-      "content_scope": "actualités|presse|terrain",
-      "language": "fr",
-      "title": "La Défense belge s’apprête à franchir un nouveau cap: deux décisions majeures viennent d’être prises",
-      "url": "https://www.sudinfo.be/id1231881/article/2026-11-27/la-defense-belge-sapprete-franchir-un-nouveau-cap-deux-decisions-majeures",
-      "summary": "Le gouvernement fédéral a validé vendredi deux dossiers pour la Défense belge: un accord social pour les militaires et l’achat de dix drones sous-marins pour 20 millions d’euros.",
-      "published_at": "2026-11-27T12:43:43Z",
-      "retrieved_at": "2026-11-27T14:52:42.710909Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2026-11-27T14:53:25.628563Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [
-        "public_decision",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "807bef4eac81f9477137f903",
-      "source_id": "vrt_nws",
-      "source_name": "VRT NWS",
-      "source_class": "news_media",
-      "institution_level": "communauté",
-      "geography": "Flandre|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "vrt_nws_rss",
-      "endpoint_label": "Flux VRT NWS",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Inflatie in november daalt naar 5,09 procent, vooral energie maakt leven duurder",
-      "url": "https://vrtnws.be/p.RaJ7NXpOX",
-      "summary": "De inflatie in november is gedaald tot 5,09 procent. Dat meldt de FOD Economie. In oktober lag dat cijfer nog op 5,26 procent. Vooral energie vuurt de stijging van de levensduurte aan. Zonder energieproducten bedraagt de kerninflatie voor november 2,47 procent.",
-      "published_at": "2026-11-27T10:30:03Z",
-      "retrieved_at": "2026-11-27T14:52:44.149973Z",
-      "categories": [],
-      "first_seen_at": "2026-11-27T14:53:25.628563Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 12,
-      "matched_signals": [
-        "evidence",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "chiffres, étude ou évaluation",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "a5fbce70461d24903debe676",
-      "source_id": "lecho",
-      "source_name": "L'Echo",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lecho_rss",
-      "endpoint_label": "Flux actualité",
-      "content_scope": "actualités|presse|économie|Belgique",
-      "language": "fr",
-      "title": "Un protocole d'accord social approuvé par les travailleurs d'UPS, les blocages levés",
-      "url": "https://www.lecho.be/r/t/1/id/10707420",
-      "summary": "La direction d'UPS et les syndicats ont trouvé un accord permettant de lever les blocages qui entravaient les activités de l'entreprise postale depuis 8 jours. Peu d'emplois sur les 525 menacés sont sauvés.",
-      "published_at": "2026-11-28T09:35:33Z",
-      "retrieved_at": "2026-11-28T14:01:15.675875Z",
-      "categories": [
-        "Entreprises"
-      ],
-      "first_seen_at": "2026-11-28T14:01:28.110689Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "4424a5df85043c5110cdca1a",
-      "source_id": "rtbf_info",
-      "source_name": "RTBF Info",
-      "source_class": "news_media",
-      "institution_level": "communauté",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "rtbf_info_rss",
-      "endpoint_label": "Flux RTBF Info",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Un protocole d'accord social approuvé par les travailleurs d'UPS, les colis bloqués vont être libérés",
-      "url": "https://www.rtbf.be/article/un-protocole-d-accord-social-approuve-par-les-travailleurs-d-ups-les-colis-bloques-vont-etre-liberes-11822569",
-      "summary": "Les travailleurs et la direction de l'entreprise de courrier UPS se sont accordés sur un protocole d'accord social vendredi...",
-      "published_at": "2026-11-28T09:15:16Z",
-      "retrieved_at": "2026-11-28T14:01:15.477060Z",
-      "categories": [
-        "ECONOMIE"
-      ],
-      "first_seen_at": "2026-11-28T14:01:28.110689Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 6,
-      "matched_signals": [
-        "public_decision"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "64129551ab41dbe716b8b6e7",
-      "source_id": "la_libre",
-      "source_name": "La Libre Belgique",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "la_libre_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Perquisitions, saisies de biens immobiliers... Vaste opération du parquet européen en Belgique et en Roumanie pour une affaire de fraude aux subsides",
-      "url": "https://www.lalibre.be/belgique/judiciaire/2026/11/27/perquisitions-saisies-de-biens-immobiliers-vaste-operation-du-parquet-europeen-en-belgique-et-roumanie-pour-une-affaire-de-fraude-aux-subsides-BV43HOKQPVECHFKKGSIORKQ7VI/",
-      "summary": "Quatorze perquisitions ont été menées ce jeudi en Roumanie et en Belgique dans le cadre d'une enquête sur une possible fraude aux subventions européennes de près d'un million d'euros. Trois suspects ont été arrêtés en Roumanie, a annoncé vendredi le parquet européen (EPPO)....",
-      "published_at": "2026-11-27T13:35:28Z",
-      "retrieved_at": "2026-11-28T14:01:13.389851Z",
-      "categories": [
-        "Judiciaire"
-      ],
-      "first_seen_at": "2026-11-27T14:53:25.628563Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 14,
-      "section_id": "justice",
-      "section_label": "Justice, droits et contrôle",
-      "section_strength": 6,
-      "matched_signals": [
-        "evidence",
-        "accountability"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "chiffres, étude ou évaluation",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "170e072a3572940cd7b95c35",
-      "source_id": "lavenir",
-      "source_name": "L'Avenir",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lavenir_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique|terrain",
-      "language": "fr",
-      "title": "14 perquisitions en Belgique et Roumanie pour une vaste fraude aux subsides européens, 3 suspects arrêtés",
-      "url": "https://www.lavenir.net/actu/belgique/2026/11/27/14-perquisitions-en-belgique-et-roumanie-pour-une-vaste-fraude-aux-subsides-europeens-3-suspects-arretes-6E67V5DZWRGFTO7DYV6YEBNHPY/",
-      "summary": "Une dizaine de perquisitions ont été menées ce jeudi 26 novembre 2026 en Belgique et en Roumanie dans le cadre d’une enquête sur une possible fraude aux subventions européennes de près d’un million d’euros....",
-      "published_at": "2026-11-27T13:25:00Z",
-      "retrieved_at": "2026-11-28T14:01:16.054031Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2026-11-27T14:53:25.628563Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 14,
-      "section_id": "justice",
-      "section_label": "Justice, droits et contrôle",
-      "section_strength": 6,
-      "matched_signals": [
-        "evidence",
-        "accountability"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "chiffres, étude ou évaluation",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "f260d3192a44d61a6d60b94b",
-      "source_id": "rtbf_info",
-      "source_name": "RTBF Info",
-      "source_class": "news_media",
-      "institution_level": "communauté",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "rtbf_info_rss",
-      "endpoint_label": "Flux RTBF Info",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "L’inflation baisse légèrement en Belgique et s’élève à 5,09% en novembre",
-      "url": "https://www.rtbf.be/article/l-inflation-baisse-legerement-en-belgique-et-s-eleve-a-5-09-en-novembre-11822096",
-      "summary": "Les principales hausses de prix enregistrées en novembre ont en effet concerné le gaz naturel, l’électricité, le...",
-      "published_at": "2026-11-27T10:44:13Z",
-      "retrieved_at": "2026-11-27T14:52:44.585633Z",
-      "categories": [],
-      "first_seen_at": "2026-11-27T14:53:25.628563Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 6,
-      "matched_signals": [
-        "citizen_impact",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "impact concret pour la population",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "11fe590a57e82cbb7d067140",
-      "source_id": "mr_party",
-      "source_name": "Mouvement Réformateur",
-      "source_class": "political_party",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "political_actor",
-      "access_model": "",
-      "endpoint_id": "mr_party_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|communiqués|réformes",
-      "language": "fr",
-      "title": "Violences faites aux femmes: des mots aux actes",
-      "url": "https://www.mr.be/actu/actualites-2/violences-faites-aux-femmes-des-mots-aux-actes-2157",
-      "summary": "À l’occasion de la Journée internationale pour l’élimination de la violence à l’égard des femmes, Viviane Teitelbaum, sénatrice MR, et Loubna Azghoud, cheffe de groupe MR au Parlement bruxellois, sign...",
-      "published_at": "2026-11-27T16:55:53Z",
-      "retrieved_at": "2026-11-28T14:01:10.297319Z",
-      "categories": [],
-      "first_seen_at": "2026-11-28T14:01:28.110689Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 13,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 10,
-      "matched_signals": [],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type communiqués",
-        "publié depuis moins de 24 heures"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "d9354daad16b7a73a64bc668",
-      "source_id": "mr_party",
-      "source_name": "Mouvement Réformateur",
-      "source_class": "political_party",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "political_actor",
-      "access_model": "",
-      "endpoint_id": "mr_party_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|communiqués|réformes",
-      "language": "fr",
-      "title": "Moins de paperasse, plus de temps en classe: on l’a dit, on l’a fait!",
-      "url": "https://www.mr.be/actu/actualites-2/moins-de-paperasse-plus-de-temps-en-classe-on-l-a-dit-on-l-a-fait-2156",
-      "summary": "Moins de formulaires à remplir, des outils plus simples et davantage de temps pour travailler au projet de l’école: la simplification administrative portée par Valérie Glatigny, et Jacqueline Galant...",
-      "published_at": "2026-11-27T16:53:08Z",
-      "retrieved_at": "2026-11-28T14:01:10.297319Z",
-      "categories": [],
-      "first_seen_at": "2026-11-28T14:01:28.110689Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 13,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 8,
-      "matched_signals": [],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type communiqués",
-        "publié depuis moins de 24 heures"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "4ef076b9b703e6bfe4830fde",
-      "source_id": "stib",
-      "source_name": "STIB",
-      "source_class": "public_company",
-      "institution_level": "région",
-      "geography": "Bruxelles",
-      "official_status": "official_public",
-      "access_model": "",
-      "endpoint_id": "stib_press_rss",
-      "endpoint_label": "Flux presse",
-      "content_scope": "communiqués|mobilité",
-      "language": "fr",
-      "title": "Le tram 7 circule à nouveau bd Lambermont après des tests concluants",
-      "url": "https://stib.prezly.com/le-tram-7-circule-a-nouveau-bd-lambermont-apres-des-tests-concluants",
-      "summary": "",
-      "published_at": "2026-11-27T11:19:00Z",
-      "retrieved_at": "2026-11-28T14:01:08.422962Z",
-      "categories": [],
-      "first_seen_at": "2026-11-27T14:53:25.628563Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 12,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 4,
-      "matched_signals": [
-        "change_alert"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type communiqués",
-        "publié depuis moins de 36 heures",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "a30046b23742838305fc91ff",
-      "source_id": "federal_press",
-      "source_name": "Presscenter fédéral",
-      "source_class": "institution",
-      "institution_level": "fédéral",
-      "geography": "Belgique",
-      "official_status": "official_public",
-      "access_model": "",
-      "endpoint_id": "federal_rss",
-      "endpoint_label": "Flux de tous les communiqués",
-      "content_scope": "communiqués",
-      "language": "fr",
-      "title": "Ordre du jour du Conseil des ministres du 27 novembre 2026",
-      "url": "https://news.belgium.be/fr/ordre-du-jour-du-conseil-des-ministres-du-27-novembre-2026",
-      "summary": "Voici la liste provisoire des points à l'ordre du jour du Conseil des ministres:",
-      "published_at": "2026-11-27T10:57:24Z",
-      "retrieved_at": "2026-11-27T14:52:35.308208Z",
-      "categories": [],
-      "first_seen_at": "2026-11-27T14:53:25.628563Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 11,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "agenda"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type communiqués",
-        "publié depuis moins de 36 heures",
-        "agenda institutionnel proche"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "f2e3018ce6bf1751a2f34860",
-      "source_id": "ecb",
-      "source_name": "Banque centrale européenne",
-      "source_class": "regulator",
-      "institution_level": "européen",
-      "geography": "Union européenne",
-      "official_status": "official_public",
-      "access_model": "open",
-      "endpoint_id": "ecb_press_rss",
-      "endpoint_label": "Communiqués de presse RSS",
-      "content_scope": "politique_monétaire|inflation|banques|économie",
-      "language": "en",
-      "title": "Boris Vujčić: Interview with Kurier",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-      "summary": "",
-      "published_at": "2026-11-28T08:00:00Z",
-      "retrieved_at": "2026-11-28T14:01:18.328388Z",
-      "categories": [],
-      "first_seen_at": "2026-11-28T14:01:28.110689Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 10,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 6,
-      "matched_signals": [],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "publié depuis moins de 12 heures"
       ],
       "related_items": []
     }

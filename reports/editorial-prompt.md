@@ -148,7 +148,7 @@ Contraintes de contenu :
 {
   "schema_version": 2,
   "generator": "veille-redaction-belge/editorial-packet-0.2.0",
-  "generated_at": "2026-11-28T14:01:28.594854Z",
+  "generated_at": "2026-11-29T14:03:39.933909Z",
   "purpose": "Entrée sourcée pour produire le briefing éditorial; ce paquet n'est pas le courriel final.",
   "canonical_document": "docs/editorial-canvas.md",
   "expected_output_schema": "data/editorial_output_schema.json",
@@ -413,28 +413,26 @@ Contraintes de contenu :
     ]
   },
   "input_summary": {
-    "collected_items": 3461,
-    "recent_items_in_window": 857,
-    "radar_candidates": 25,
-    "editorial_candidates": 129,
-    "primary_source_candidates": 10,
-    "agenda_candidates": 0,
+    "collected_items": 3394,
+    "recent_items_in_window": 634,
+    "radar_candidates": 8,
+    "editorial_candidates": 101,
+    "primary_source_candidates": 1,
+    "agenda_candidates": 4,
     "agenda_verification_targets": 2,
-    "radar_exclusions": 5,
+    "radar_exclusions": 3,
     "source_mix": {
       "all_candidates": {
-        "institution": 6,
-        "news_media": 116,
-        "political_party": 3,
-        "public_company": 1,
-        "regulator": 3
+        "news_media": 96,
+        "parliament": 4,
+        "regulator": 1
       },
       "primary_sources": {
-        "institution": 6,
-        "public_company": 1,
-        "regulator": 3
+        "regulator": 1
       },
-      "agenda_sources": {}
+      "agenda_sources": {
+        "parliament": 4
+      }
     }
   },
   "input_limitations": [
@@ -468,21 +466,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-001",
       "source": {
-        "source_id": "gva",
-        "publisher": "Gazet van Antwerpen",
+        "source_id": "hln",
+        "publisher": "Het Laatste Nieuws",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Inwoners reageren verdeeld op nieuwe naam Terwaas: “Klinkt als een rustoord” tot “beste van de vijf”",
-        "url": "https://www.gva.be/regio/oost-vlaanderen/waasland/beveren-kruibeke-zwijndrecht/inwoners-reageren-verdeeld-op-nieuwe-naam-terwaas-klinkt-als-een-rustoord-tot-beste-van-de-vijf/165249910.html",
-        "published_at": "2026-11-28T14:00:00Z",
+        "title": "LIVE. Vollédig ontketend: Thibau Nys kijkt niet achterom en stoomt door richting halve minuut voorsprong",
+        "url": "https://www.hln.be/wereldbeker-veldrijden/live-volledig-ontketend-thibau-nys-kijkt-niet-achterom-en-stoomt-door-richting-halve-minuut-voorsprong~adbf7e96/",
+        "published_at": "2026-11-29T13:58:00Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Flandre",
-        "summary_from_source": "Terwaas is de nieuwe naam voor de Wase fusiegemeente Beveren-Kruibeke-Zwijndrecht. Dat is vrijdagavond bekendgemaakt tijdens een show in cultureel centrum Ter Vesten. In Beveren reageerden mensen eerder positief. In het centrum van Melsele klonk dan weer verdeeldheid over de nieuwe naam. “Er zijn veel belangrijkere problemen en die pakken ze niet aan”, zegt Guido Ongena."
+        "geography": "Belgique",
+        "summary_from_source": "Na de sneeuw van Ostrava is het tijd voor het tweede deel van het Tsjechische avontuur in de Wereldbeker. Kan Thibau Nys ook in Tabor z’n zegereeks verderzetten?"
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -502,16 +500,16 @@ Contraintes de contenu :
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Admiral Freebee eerste naam voor Na Fir Bolg",
-        "url": "https://www.gva.be/regio/antwerpen/kempen/vorselaar/admiral-freebee-eerste-naam-voor-na-fir-bolg/165249786.html",
-        "published_at": "2026-11-28T13:57:23Z",
+        "title": "Hoe interim-coach Steve Colpaert zijn stempel drukt bij Zulte Waregem: “We hebben de pees er stevig op gelegd”",
+        "url": "https://www.gva.be/sport/sportregio/hoe-interim-coach-steve-colpaert-zijn-stempel-drukt-bij-zulte-waregem-we-hebben-de-pees-er-stevig-op-gelegd/165272353.html",
+        "published_at": "2026-11-29T13:57:48Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
         "geography": "Flandre",
-        "summary_from_source": "De organisatie van Na Fir Bolg pakt uit met een eerste naam voor haar 32ste editie. Niemand minder dan Admiral Freebee zakt het eerste weekend van juli af naar de Kempense festivalweide aan het Sassenhout."
+        "summary_from_source": "Zulte Waregem weet opnieuw wat winnen is. Bijna drie maanden na de overwinning in de derby tegen KV Kortrijk won het team van interim-coach Steve Colpaert met het kleinste verschil in Lommel. Een overwinning die gevierd werd alsof de titel binnen was. “Laat de spelers maar genieten”, knipoogde Colpaert."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -526,21 +524,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-003",
       "source": {
-        "source_id": "gva",
-        "publisher": "Gazet van Antwerpen",
+        "source_id": "hbvl",
+        "publisher": "Het Belang van Limburg",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Gaat Camille volgend jaar naar het Songfestival? “Ze heeft alles wat een ideale kandidaat nodig heeft”",
-        "url": "https://www.gva.be/media-en-cultuur/bv-en-co/gaat-camille-volgend-jaar-naar-het-songfestival-ze-heeft-alles-wat-een-ideale-kandidaat-nodig-heeft/165250048.html",
-        "published_at": "2026-11-28T13:56:59Z",
+        "title": "Hoe interim-coach Steve Colpaert zijn stempel drukt bij Zulte Waregem: “We hebben de pees er stevig op gelegd”",
+        "url": "https://www.hbvl.be/sport/voetbal/hoe-interim-coach-steve-colpaert-zijn-stempel-drukt-bij-zulte-waregem-we-hebben-de-pees-er-stevig-op-gelegd/165272354.html",
+        "published_at": "2026-11-29T13:57:48Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
         "geography": "Flandre",
-        "summary_from_source": "Van het circus naar het Songfestival? Het zou goed kunnen dat Camille Dhont (25) ons land volgend jaar vertegenwoordigt op het Eurovisiesongfestival in Bulgarije. Volgens ‘Het Laatste Nieuws’ heeft VRT de zangeres de vraag gesteld, maar houdt ze haar antwoord nog in beraad. Experts vinden de ‘Vuurwerk’-zangeres alvast een logische keuze. “We zouden daar weleens een volledig andere kant van Camille kunnen zien.”"
+        "summary_from_source": "Zulte Waregem weet opnieuw wat winnen is. Bijna drie maanden na de overwinning in de derby tegen KV Kortrijk won het team van interim-coach Steve Colpaert met het kleinste verschil in Lommel. Een overwinning die gevierd werd alsof de titel binnen was. “Laat de spelers maar genieten”, knipoogde Colpaert."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -555,21 +553,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-004",
       "source": {
-        "source_id": "hbvl",
-        "publisher": "Het Belang van Limburg",
+        "source_id": "het_nieuwsblad",
+        "publisher": "Het Nieuwsblad",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Gaat Camille volgend jaar naar het Songfestival? “Ze heeft alles wat een ideale kandidaat nodig heeft”",
-        "url": "https://www.hbvl.be/media-en-cultuur/bv-en-co/gaat-camille-volgend-jaar-naar-het-songfestival-ze-heeft-alles-wat-een-ideale-kandidaat-nodig-heeft/165250049.html",
-        "published_at": "2026-11-28T13:56:59Z",
+        "title": "Hoe interim-coach Steve Colpaert zijn stempel drukt bij Zulte Waregem: “We hebben de pees er stevig op gelegd”",
+        "url": "https://www.nieuwsblad.be/sport/sportregio/hoe-interim-coach-steve-colpaert-zijn-stempel-drukt-bij-zulte-waregem-we-hebben-de-pees-er-stevig-op-gelegd/165117324.html",
+        "published_at": "2026-11-29T13:57:13Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Flandre",
-        "summary_from_source": "Van het circus naar het Songfestival? Het zou goed kunnen dat Camille Dhont (25) ons land volgend jaar vertegenwoordigt op het Eurovisiesongfestival in Bulgarije. Volgens ‘Het Laatste Nieuws’ heeft VRT de zangeres de vraag gesteld, maar houdt ze haar antwoord nog in beraad. Experts vinden de ‘Vuurwerk’-zangeres alvast een logische keuze. “We zouden daar weleens een volledig andere kant van Camille kunnen zien.”"
+        "geography": "Belgique",
+        "summary_from_source": "Zulte Waregem weet opnieuw wat winnen is. Bijna drie maanden na de overwinning in de derby tegen KV Kortrijk won het team van interim-coach Steve Colpaert met het kleinste verschil in Lommel. Een overwinning die gevierd werd alsof de titel binnen was. “Laat de spelers maar genieten”, knipoogde Colpaert."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -584,21 +582,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-005",
       "source": {
-        "source_id": "het_nieuwsblad",
-        "publisher": "Het Nieuwsblad",
+        "source_id": "gva",
+        "publisher": "Gazet van Antwerpen",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Gaat Camille volgend jaar naar het Songfestival? “Ze heeft alles wat een ideale kandidaat nodig heeft”",
-        "url": "https://www.nieuwsblad.be/media-en-cultuur/bv-en-co/gaat-camille-volgend-jaar-naar-het-songfestival-ze-heeft-alles-wat-een-ideale-kandidaat-nodig-heeft/165244484.html",
-        "published_at": "2026-11-28T13:56:58Z",
+        "title": "Sparta Petegem Deinze speelt een zwak Eendracht Aalst Lede van de mat: “Deze wedstrijd was qua beleving en intensiteit nog van een ander niveau”",
+        "url": "https://www.gva.be/sport/sportregio/sparta-petegem-deinze-speelt-een-zwak-eendracht-aalst-lede-van-de-mat-deze-wedstrijd-was-qua-beleving-en-intensiteit-nog-van-een-ander-niveau/165262946.html",
+        "published_at": "2026-11-29T13:57:00Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "Van het circus naar het Songfestival? Het zou goed kunnen dat Camille Dhont (25) ons land volgend jaar vertegenwoordigt op het Eurovisiesongfestival in Bulgarije. Volgens ‘Het Laatste Nieuws’ heeft VRT de zangeres de vraag gesteld, maar houdt ze haar antwoord nog in beraad. Experts vinden de ‘Vuurwerk’-zangeres alvast een logische keuze. “We zouden daar weleens een volledig andere kant van Camille kunnen zien.”"
+        "geography": "Flandre",
+        "summary_from_source": "Sparta Petegem Deinze verbaasde zaterdagavond vriend en vijand door met zware 3-0-cijfers te winnen van Eendracht Aalst Lede. De Ajuinen lieten een zwakke indruk achter, al mag dit de prestatie van de jonge Spartanen niet minimaliseren."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -613,21 +611,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-006",
       "source": {
-        "source_id": "vrt_nws",
-        "publisher": "VRT NWS",
+        "source_id": "het_nieuwsblad",
+        "publisher": "Het Nieuwsblad",
         "source_class": "news_media",
         "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Na 424 jaar krijgt ze eerherstel: Gottem geeft 'heks' Tanneke haar stem terug",
-        "url": "https://vrtnws.be/p.pAx0MdDjM",
-        "published_at": "2026-11-28T13:56:40Z",
+        "access_model": "mixed_paywall",
+        "title": "Sparta Petegem Deinze speelt een zwak Eendracht Aalst Lede van de mat: “Deze wedstrijd was qua beleving en intensiteit nog van een ander niveau”",
+        "url": "https://www.nieuwsblad.be/sport/sportregio/sparta-petegem-deinze-speelt-een-zwak-eendracht-aalst-lede-van-de-mat-deze-wedstrijd-was-qua-beleving-en-intensiteit-nog-van-een-ander-niveau/164964683.html",
+        "published_at": "2026-11-29T13:57:00Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Flandre|Bruxelles",
-        "summary_from_source": "In 1602 werd Tanneke Sconyncx, een gewone moeder van 4 kinderen, valselijk beschuldigd van hekserij en het zwijgen opgelegd — maar vanavond krijgt ze eerherstel in de kerk van Gottem. Met een bijzonder herdenkingsconcert brengt het dorp een eeuwenoud onrecht weer tot leven én slaat het de brug naar een pijnlijk actueel thema: geweld tegen vrouwen."
+        "geography": "Belgique",
+        "summary_from_source": "Sparta Petegem Deinze verbaasde zaterdagavond vriend en vijand door met zware 3-0-cijfers te winnen van Eendracht Aalst Lede. De Ajuinen lieten een zwakke indruk achter, al mag dit de prestatie van de jonge Spartanen niet minimaliseren."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -642,21 +640,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-007",
       "source": {
-        "source_id": "brf_news",
-        "publisher": "BRF Nachrichten",
+        "source_id": "gva",
+        "publisher": "Gazet van Antwerpen",
         "source_class": "news_media",
         "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "KANAL Museum in Brüssel eröffnet",
-        "url": "https://brf.be/kultur/kunst/2129507/",
-        "published_at": "2026-11-28T13:55:00Z",
+        "access_model": "mixed_paywall",
+        "title": "Multiculturele brunch tovert wereld op je bord",
+        "url": "https://www.gva.be/regio/antwerpen/kempen/herentals/multiculturele-brunch-tovert-wereld-op-je-bord/165272142.html",
+        "published_at": "2026-11-29T13:55:33Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "de",
-        "geography": "Communauté germanophone",
-        "summary_from_source": "In Brüssel ist Samstag das neue Museum Kanal-Centre Pompidou für das breite Publikum eröffnet worden. In der ehemaligen Citroën-Fabrik werden auf rund 40.000 Quadratmetern moderne und zeitgenössische Kunst, Filme und Aufführungen gezeigt. Das Museum soll aber auch ein Ort der Begegnung sein. Neben Ausstellungsräumen gibt es unter anderem eine Bibliothek, Restaurants, eine Dachbar und einen […]"
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl",
+        "geography": "Flandre",
+        "summary_from_source": "Een twintigtal koks uit ongeveer evenveel landen serveerde tijdens de jaarlijkse multiculturele brunch ten voordele van 11.11.11 traditionele gerechten uit hun eigen streek."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -671,21 +669,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-008",
       "source": {
-        "source_id": "gva",
-        "publisher": "Gazet van Antwerpen",
+        "source_id": "het_nieuwsblad",
+        "publisher": "Het Nieuwsblad",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Karel Geraerts (ex-Union) officieel voorgesteld als hoofdcoach van Kazachse kampioen",
-        "url": "https://www.gva.be/sport/voetbal/karel-geraerts-ex-union-officieel-voorgesteld-als-hoofdcoach-van-kazachse-kampioen/164827869.html",
-        "published_at": "2026-11-28T13:55:00Z",
+        "title": "Multiculturele brunch tovert wereld op je bord",
+        "url": "https://www.nieuwsblad.be/regio/antwerpen/kempen/herentals/multiculturele-brunch-tovert-wereld-op-je-bord/165272275.html",
+        "published_at": "2026-11-29T13:55:33Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Flandre",
-        "summary_from_source": "Karel Geraerts heeft na zijn avontuur bij het Franse Stade Reims een nieuwe uitdaging beet. De 44-jarige Limburger trekt naar de Kazakse kampioen Ordabasy Shymkent. Voor Geraerts wordt het zijn eerste opdracht sinds zijn ontslag bij Stade Reims op 14 mei."
+        "geography": "Belgique",
+        "summary_from_source": "Een twintigtal koks uit ongeveer evenveel landen serveerde tijdens de jaarlijkse multiculturele brunch ten voordele van 11.11.11 traditionele gerechten uit hun eigen streek."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -700,21 +698,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-009",
       "source": {
-        "source_id": "hbvl",
-        "publisher": "Het Belang van Limburg",
+        "source_id": "hln",
+        "publisher": "Het Laatste Nieuws",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Karel Geraerts (ex-Union) officieel voorgesteld als hoofdcoach van Kazachse kampioen",
-        "url": "https://www.hbvl.be/sport/voetbal/karel-geraerts-ex-union-officieel-voorgesteld-als-hoofdcoach-van-kazachse-kampioen/164827867.html",
-        "published_at": "2026-11-28T13:55:00Z",
+        "title": "Familie en defensieminister Francken onthullen gedenksteen voor Belgische militair Danfo (22), jaar na dodelijke oefening in Litouwen",
+        "url": "https://www.hln.be/binnenland/familie-en-defensieminister-francken-onthullen-gedenksteen-voor-belgische-militair-danfo-22-jaar-na-dodelijke-oefening-in-litouwen~a6a63fbb/",
+        "published_at": "2026-11-29T13:55:13Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Flandre",
-        "summary_from_source": "Karel Geraerts heeft na zijn avontuur bij het Franse Stade Reims een nieuwe uitdaging beet. De 44-jarige Limburger trekt naar de Kazakse kampioen Ordabasy Shymkent. Voor Geraerts wordt het zijn eerste opdracht sinds zijn ontslag bij Stade Reims op 14 mei."
+        "geography": "Belgique",
+        "summary_from_source": "Familie en minister van Defensie Theo Francken (N-VA) onthullen een gedenksteen op de plek waar militair Danfo Van der Velden (22) een jaar geleden overleed na een mortieroefening in Litouwen. We vergeten je niet, Danfo”, schrijft Francken op sociale media."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -729,21 +727,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-010",
       "source": {
-        "source_id": "het_nieuwsblad",
-        "publisher": "Het Nieuwsblad",
+        "source_id": "gva",
+        "publisher": "Gazet van Antwerpen",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Karel Geraerts (ex-Union) officieel voorgesteld als hoofdcoach van Kazachse kampioen",
-        "url": "https://www.nieuwsblad.be/sport/voetbal/karel-geraerts-ex-union-officieel-voorgesteld-als-hoofdcoach-van-kazachse-kampioen/164827536.html",
-        "published_at": "2026-11-28T13:55:00Z",
+        "title": "Zeven Franse jihadisten veroordeeld tot levenslang in Irak wegens IS-lidmaatschap",
+        "url": "https://www.gva.be/buitenland/zeven-franse-jihadisten-veroordeeld-tot-levenslang-in-irak-wegens-is-lidmaatschap/165272253.html",
+        "published_at": "2026-11-29T13:54:52Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "Karel Geraerts heeft na zijn avontuur bij het Franse Stade Reims een nieuwe uitdaging beet. De 44-jarige Limburger trekt naar de Kazakse kampioen Ordabasy Shymkent. Voor Geraerts wordt het zijn eerste opdracht sinds zijn ontslag bij Stade Reims op 14 mei."
+        "geography": "Flandre",
+        "summary_from_source": "Een Iraakse rechtbank heeft zondag opnieuw zeven Franse jihadisten veroordeeld tot een levenslange celstraf voor hun lidmaatschap van terreurgroep Islamitische Staat (IS). Twee andere Fransen kregen vijftien jaar cel voor soortgelijke feiten. Het vonnis maakt deel uit van een reeks juridische procedures tegen duizenden verdachte jihadisten."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -763,16 +761,16 @@ Contraintes de contenu :
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Eén lichtgewonde bij ongeval op Koolmijnlaan in Heusden-Zolder",
-        "url": "https://www.nieuwsblad.be/regio/limburg/heusden-zolder/een-lichtgewonde-bij-ongeval-op-koolmijnlaan-in-heusden-zolder/165249982.html",
-        "published_at": "2026-11-28T13:54:28Z",
+        "title": "Zeven Franse jihadisten veroordeeld tot levenslang in Irak wegens IS-lidmaatschap",
+        "url": "https://www.nieuwsblad.be/buitenland/zeven-franse-jihadisten-veroordeeld-tot-levenslang-in-irak-wegens-is-lidmaatschap/165272156.html",
+        "published_at": "2026-11-29T13:54:51Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
         "geography": "Belgique",
-        "summary_from_source": "Bij een aanrijding op de Koolmijnlaan in Heusden-Zolder is zaterdagnamiddag één persoon lichtgewond geraakt."
+        "summary_from_source": "Een Iraakse rechtbank heeft zondag opnieuw zeven Franse jihadisten veroordeeld tot een levenslange celstraf voor hun lidmaatschap van terreurgroep Islamitische Staat (IS). Twee andere Fransen kregen vijftien jaar cel voor soortgelijke feiten. Het vonnis maakt deel uit van een reeks juridische procedures tegen duizenden verdachte jihadisten."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -787,21 +785,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-012",
       "source": {
-        "source_id": "hbvl",
-        "publisher": "Het Belang van Limburg",
+        "source_id": "de_morgen",
+        "publisher": "De Morgen",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Eén lichtgewonde bij ongeval op Koolmijnlaan in Heusden-Zolder",
-        "url": "https://www.hbvl.be/regio/limburg/heusden-zolder/een-lichtgewonde-bij-ongeval-op-koolmijnlaan-in-heusden-zolder/165248741.html",
-        "published_at": "2026-11-28T13:54:27Z",
+        "title": "Op campagne met Pedro Sánchez: kan de prominentste linkse leider van Europa nog één keer verrassen?",
+        "url": "https://www.demorgen.be/nieuws/op-campagne-met-pedro-sanchez-kan-de-prominentste-linkse-leider-van-europa-nog-een-keer-verrassen~b050d285/",
+        "published_at": "2026-11-29T13:54:44Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Flandre",
-        "summary_from_source": "Bij een aanrijding op de Koolmijnlaan in Heusden-Zolder is zaterdagnamiddag één persoon lichtgewond geraakt."
+        "geography": "Belgique",
+        "summary_from_source": ""
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -821,16 +819,16 @@ Contraintes de contenu :
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "“Frustrerende boete” van 62,50 euro dwingt Glenn (44) tot strijd voor eerlijkere parkeerregels voor rolstoelgebruikers: “Met gratis halfuur kan je niets aanvangen”",
-        "url": "https://www.gva.be/binnenland/frustrerende-boete-van-6250-euro-dwingt-glenn-44-tot-strijd-voor-eerlijkere-parkeerregels-voor-rolstoelgebruikers-met-gratis-halfuur-kan-je-niets-aanvangen/165249891.html",
-        "published_at": "2026-11-28T13:51:41Z",
+        "title": "“Dit is een gemiste kans”: Darta Bevo Roeselare drijft Asterix tot het uiterste, maar druipt na topper af met slechts één punt",
+        "url": "https://www.gva.be/sport/sportregio/dit-is-een-gemiste-kans-darta-bevo-roeselare-drijft-asterix-tot-het-uiterste-maar-druipt-na-topper-af-met-slechts-een-punt/165272171.html",
+        "published_at": "2026-11-29T13:52:17Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
         "geography": "Flandre",
-        "summary_from_source": "Uit frustratie over een parkeerboete besloot rolstoelgebruiker Glenn Van Sinay (44) te vechten voor langer parkeren op shop&go-parkeerplaatsen voor mensen met een gehandicaptenparkeerkaart. “Dertig minuten gratis is eenvoudigweg onvoldoende voor wie eerst een rolstoel moet uitladen.”"
+        "summary_from_source": "Darta Bevo Roeselare werd met één punt maar karig beloond voor de sterke wedstrijd bij Asterix AVO Beveren. De thuisploeg won de vijfsetter met 3-2 (17-25, 25-23, 25-23, 17-25, 15-9)."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -845,21 +843,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-014",
       "source": {
-        "source_id": "het_nieuwsblad",
-        "publisher": "Het Nieuwsblad",
+        "source_id": "hbvl",
+        "publisher": "Het Belang van Limburg",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "“Frustrerende boete” van 62,50 euro dwingt Glenn (44) tot strijd voor eerlijkere parkeerregels voor rolstoelgebruikers: “Met gratis halfuur kan je niets aanvangen”",
-        "url": "https://www.nieuwsblad.be/binnenland/frustrerende-boete-van-6250-euro-dwingt-glenn-44-tot-strijd-voor-eerlijkere-parkeerregels-voor-rolstoelgebruikers-met-gratis-halfuur-kan-je-niets-aanvangen/165185706.html",
-        "published_at": "2026-11-28T13:51:39Z",
+        "title": "“Dit is een gemiste kans”: Darta Bevo Roeselare drijft Asterix tot het uiterste, maar druipt na topper af met slechts één punt",
+        "url": "https://www.hbvl.be/sport/zaalsporten/volleybal/dit-is-een-gemiste-kans-darta-bevo-roeselare-drijft-asterix-tot-het-uiterste-maar-druipt-na-topper-af-met-slechts-een-punt/165272172.html",
+        "published_at": "2026-11-29T13:52:17Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "Uit frustratie over een parkeerboete besloot rolstoelgebruiker Glenn Van Sinay (44) te vechten voor langer parkeren op shop&go-parkeerplaatsen voor mensen met een gehandicaptenparkeerkaart. “Dertig minuten gratis is eenvoudigweg onvoldoende voor wie eerst een rolstoel moet uitladen.”"
+        "geography": "Flandre",
+        "summary_from_source": "Darta Bevo Roeselare werd met één punt maar karig beloond voor de sterke wedstrijd bij Asterix AVO Beveren. De thuisploeg won de vijfsetter met 3-2 (17-25, 25-23, 25-23, 17-25, 15-9)."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -874,21 +872,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-015",
       "source": {
-        "source_id": "gva",
-        "publisher": "Gazet van Antwerpen",
+        "source_id": "hln",
+        "publisher": "Het Laatste Nieuws",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Belgische cryptomiljardair bereikt een akkoord met regering van Caraïbische eilandstaat en is weer een stap dichter bij libertaire vrijstaat",
-        "url": "https://www.gva.be/binnenland/belgische-cryptomiljardair-bereikt-een-akkoord-met-regering-van-carabische-eilandstaat-en-is-weer-een-stap-dichter-bij-libertaire-vrijstaat/165249848.html",
-        "published_at": "2026-11-28T13:50:00Z",
+        "title": "LIVE. Plots staat het 1-3: Tahirovic scoort nu ook voor Genk in Limburgse derby",
+        "url": "https://www.hln.be/jupiler-pro-league/live-plots-staat-het-1-3-tahirovic-scoort-nu-ook-voor-genk-in-limburgse-derby~a0fba9c7/",
+        "published_at": "2026-11-29T13:51:00Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Flandre",
-        "summary_from_source": "Olivier Janssens, een Belgische cryptomiljardair, heeft een akkoord bereikt met de regering van het Caraïbische Saint Kitts en Nevis over de oprichting van zijn libertaire vrijstaat ‘Destiny’. Maandag moet het parlement zich over de plannen uitspreken."
+        "geography": "Belgique",
+        "summary_from_source": "Hoogdag in Limburg. Kan Racing Genk op Stayen zes op zes boeken onder Timmy Simons?"
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -903,21 +901,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-016",
       "source": {
-        "source_id": "het_nieuwsblad",
-        "publisher": "Het Nieuwsblad",
+        "source_id": "hln",
+        "publisher": "Het Laatste Nieuws",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Belgische cryptomiljardair bereikt een akkoord met regering van Caraïbische eilandstaat en is weer een stap dichter bij libertaire vrijstaat",
-        "url": "https://www.nieuwsblad.be/binnenland/belgische-cryptomiljardair-bereikt-een-akkoord-met-regering-van-carabische-eilandstaat-en-is-weer-een-stap-dichter-bij-libertaire-vrijstaat/165246657.html",
-        "published_at": "2026-11-28T13:50:00Z",
+        "title": "LIVE (16u). Marvin Compper verrast met basisplaatsen voor jonkies Ibrahim en Schelfhout, Augustinsson start bij Anderlecht",
+        "url": "https://www.hln.be/jupiler-pro-league/live-16u-marvin-compper-verrast-met-basisplaatsen-voor-jonkies-ibrahim-en-schelfhout-augustinsson-start-bij-anderlecht~ad88fc34/",
+        "published_at": "2026-11-29T13:48:00Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
         "geography": "Belgique",
-        "summary_from_source": "Olivier Janssens, een Belgische cryptomiljardair, heeft een akkoord bereikt met de regering van het Caraïbische Saint Kitts en Nevis over de oprichting van zijn libertaire vrijstaat ‘Destiny’. Maandag moet het parlement zich over de plannen uitspreken."
+        "summary_from_source": "Een beladen duel op de Bosuil, want Antwerp krijgt Anderlecht over de vloer. Een wedstrijd tussen de huidige en de vorige club van Wouter Vandenhaute. Boekt de Great Old een - ook voor trainer Marvin Compper - deugddoende thuiszege?"
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -932,21 +930,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-017",
       "source": {
-        "source_id": "hln",
-        "publisher": "Het Laatste Nieuws",
+        "source_id": "gva",
+        "publisher": "Gazet van Antwerpen",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "LIVE. Onder een vergrootglas: Senne Lammens ‘gewoon’ weer in basis bij Manchester United, ook Youri Tielemans start",
-        "url": "https://www.hln.be/voetbal/live-onder-een-vergrootglas-senne-lammens-gewoon-weer-in-basis-bij-manchester-united-ook-youri-tielemans-start~aad5d2be/",
-        "published_at": "2026-11-28T13:50:00Z",
+        "title": "Don Bosco Gent dient koploper Sint-Truiden eerste nederlaag toe: ”De referentiematch waar we op zaten te wachten”",
+        "url": "https://www.gva.be/sport/sportregio/don-bosco-gent-dient-koploper-sint-truiden-eerste-nederlaag-toe-de-referentiematch-waar-we-op-zaten-te-wachten/165263171.html",
+        "published_at": "2026-11-29T13:47:00Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "8 op 33 en voorlaatste in de Premier League. Een geplaagd Manchester United heeft met andere woorden dringend punten nodig. Doelman Senne Lammens staat onder een vergrootglas na z’n matige prestatie van woensdag in de Champions League. Rekent United af met Brentford?"
+        "geography": "Flandre",
+        "summary_from_source": "In de Hel van de Hekers, de thuishaven van Don Bosco Gent, kan het spoken. Dat heeft nu ook koploper Sint-Truiden ondervonden. De ervaren Limburgers kregen tegen een jong, enthousiast, sterk verdedigend Don Bosco geen poot aan de grond. Uiteindelijk won Gent de topper overtuigend met 38-30."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -961,21 +959,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-018",
       "source": {
-        "source_id": "de_tijd",
-        "publisher": "De Tijd",
+        "source_id": "hbvl",
+        "publisher": "Het Belang van Limburg",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Peter Hinssen: 'AI-bubbel bereikt epische proporties en zal onvermijdelijk barsten'",
-        "url": "https://www.tijd.be/r/t/1/id/10707425",
-        "published_at": "2026-11-28T13:48:14Z",
+        "title": "Don Bosco Gent dient koploper Sint-Truiden eerste nederlaag toe: ”De referentiematch waar we op zaten te wachten”",
+        "url": "https://www.hbvl.be/sport/zaalsporten/handbal/don-bosco-gent-dient-koploper-sint-truiden-eerste-nederlaag-toe-de-referentiematch-waar-we-op-zaten-te-wachten/165263172.html",
+        "published_at": "2026-11-29T13:47:00Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "De AI-uitgaven groeien volgens techondernemer Peter Hinssen sneller dan de inkomsten die ze moeten verantwoorden. Dat vertelde hij voor een publiek van meer dan 1.000 lezers van De Tijd en De Belegger op Finance Avenue. Hinssen verwacht dat de AI-bubbel zal barsten. Intussen ziet hij kansen bij Alphabet en bij een Italiaanse opkoper van softwarebedrijven."
+        "geography": "Flandre",
+        "summary_from_source": "In de Hel van de Hekers, de thuishaven van Don Bosco Gent, kan het spoken. Dat heeft nu ook koploper Sint-Truiden ondervonden. De ervaren Limburgers kregen tegen een jong, enthousiast, sterk verdedigend Don Bosco geen poot aan de grond. Uiteindelijk won Gent de topper overtuigend met 38-30."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -990,21 +988,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-019",
       "source": {
-        "source_id": "hln",
-        "publisher": "Het Laatste Nieuws",
+        "source_id": "lecho",
+        "publisher": "L'Echo",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Kate Ryan zoekt rust na ADHD-diagnose: “Ik brand thuis de hele dag door kaarsen om mezelf te kalmeren”",
-        "url": "https://www.hln.be/bv/kate-ryan-zoekt-rust-na-adhd-diagnose-ik-brand-thuis-de-hele-dag-door-kaarsen-om-mezelf-te-kalmeren~a638309f/",
-        "published_at": "2026-11-28T13:45:46Z",
+        "title": "Pedro Sánchez peut-il espérer une remontada? Le taux de participation en hausse à 14h aux élections en Espagne",
+        "url": "https://www.lecho.be/r/t/1/id/10707447",
+        "published_at": "2026-11-29T13:46:21Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
         "geography": "Belgique",
-        "summary_from_source": "“Toen vielen de puzzelstukken plots wél in elkaar.” Kate Ryan (46) kreeg enkele jaren geleden de diagnose ADHD. In ‘De Morgen’ vertelt de zangeres nu wat meer over wat die ontdekking haar precies geleerd heeft. “Ik omring me graag met mensen die mij rust geven.”"
+        "summary_from_source": "Résultats, participation, enjeux, force en présence… Voici tout ce qu'il faut savoir sur les élections législatives anticipées en Espagne."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -1024,16 +1022,16 @@ Contraintes de contenu :
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "LIVE. Vincent Kompany dropt 19-jarige spits in de basis als vervanger van Harry Kane, Sebastiaan Bornauw en Zakaria El Ouahdi starten bij Hamburg",
-        "url": "https://www.hln.be/voetbal/live-vincent-kompany-dropt-19-jarige-spits-in-de-basis-als-vervanger-van-harry-kane-sebastiaan-bornauw-en-zakaria-el-ouahdi-starten-bij-hamburg~ae3d649f/",
-        "published_at": "2026-11-28T13:44:00Z",
+        "title": "Vrouw valt van balkon nadat ze selfie wilde nemen na concert van Harry Styles: “Ze kwam met haar rug op een stoel terecht”",
+        "url": "https://www.hln.be/celebrities/vrouw-valt-van-balkon-nadat-ze-selfie-wilde-nemen-na-concert-van-harry-styles-ze-kwam-met-haar-rug-op-een-stoel-terecht~ac606f82/",
+        "published_at": "2026-11-29T13:45:04Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
         "geography": "Belgique",
-        "summary_from_source": "Een geplaagd Bayern München gaat zaterdagnamiddag (15u30) op bezoek bij Hamburg. Kunnen de troepen van Vincent Kompany nog eens aanknopen met de zege?"
+        "summary_from_source": "Er is zaterdagavond een fan van het balkon gevallen vlak na het concert van Harry Styles (32) in het Marvel Stadium in Melbourne, Australië. Volgens bronnen verloor de vrouw, die in de 30 is, plots haar evenwicht toen ze een selfie wilde nemen. Een woordvoerder van het stadion laat weten dat de concertganger onmiddellijk medische verzorging heeft gekregen. “Voor zover wij weten, zal zij de komende dagen het ziekenhuis mogen verlaten”, klinkt het nog."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -1048,21 +1046,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-021",
       "source": {
-        "source_id": "vrt_nws",
-        "publisher": "VRT NWS",
+        "source_id": "de_morgen",
+        "publisher": "De Morgen",
         "source_class": "news_media",
         "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Ontwerpers uit As bouwen 17 meter hoge duiktoren op lichtfestival van Amsterdam",
-        "url": "https://vrtnws.be/p.oLql1BnKv",
-        "published_at": "2026-11-28T13:42:36Z",
+        "access_model": "mixed_paywall",
+        "title": "Live - Eisenkot en Netanyahu spraken over ‘diepe meningsverschillen’, maar zonder resultaat",
+        "url": "https://www.demorgen.be/snelnieuws/live-yashar-en-likoed-praten-over-eenheidsregering-netanyahu-stelt-gedeeld-premierschap-voor~ba7f8873/",
+        "published_at": "2026-11-29T13:43:00Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Flandre|Bruxelles",
-        "summary_from_source": "De ontwerpers van Atelier Haute Cuisine uit As hebben een 17 meter hoge duiktoren gebouwd op het lichtfestival van Amsterdam. Ze haalden daarvoor inspiratie uit hun eigen leven. \"De toren staat symbool voor durven springen in het leven, om iets te kunnen bereiken\", vertelt Benny Conings."
+        "geography": "Belgique",
+        "summary_from_source": ""
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -1082,16 +1080,16 @@ Contraintes de contenu :
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "open",
-        "title": "Recordaantal deelnemers voor BK Kingen in Turnhout: \"Soms wat pintjes, maar vooral opperste concentratie\"",
-        "url": "https://vrtnws.be/p.y314R55kO",
-        "published_at": "2026-11-28T13:41:20Z",
+        "title": "Auto belandt in rivier de Herk in Alken, jonge bestuurder in levensgevaar",
+        "url": "https://vrtnws.be/p.mRJGRX7ZR",
+        "published_at": "2026-11-29T13:42:41Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
         "geography": "Flandre|Bruxelles",
-        "summary_from_source": "Maar liefst 196 deelnemers doen vandaag mee aan het BK Kingen in Turnhout. Dat is volgens de organisatie een absoluut recordaantal. Het kaarttoernooi is het hoogtepunt van het project 'Start to Card', waarmee de stad jong en oud aan het kaarten wil krijgen. \"Het is hier vandaag opperste concentratie\", zegt organisator Freddy Verhuizen van IWWA vzw."
+        "summary_from_source": "In de Molenstraat in Alken is afgelopen nacht een jongeman (25) met zijn wagen van de weg geraakt en in de rivier de Herk terechtgekomen. Duikers van de brandweer moesten hem bevrijden uit het wrak. De bestuurder is in levensgevaar afgevoerd naar het ziekenhuis."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -1106,21 +1104,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-023",
       "source": {
-        "source_id": "de_morgen",
-        "publisher": "De Morgen",
+        "source_id": "rtbf_info",
+        "publisher": "RTBF Info",
         "source_class": "news_media",
         "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Live - ‘Het Witte Huis zit op de schoot van Poetin’: Jared Kushner lokt stevige kritiek uit in Europa na uitspraken over oorlog in Oekraïne",
-        "url": "https://www.demorgen.be/oorlog-in-oekraine/live-rusland-meldt-onderschepping-van-meer-dan-1-200-oekraiense-drones-poetin-neemt-onderzeeer-met-hypersonische-raketten-in-gebruik~b38bed0a/",
-        "published_at": "2026-11-28T13:37:00Z",
+        "access_model": "open",
+        "title": "Direct - L’hôtel de Ville de Namur détruit par un incendie: ce que l'on sait",
+        "url": "https://www.rtbf.be/article/direct-l-hotel-de-ville-de-namur-detruit-par-un-incendie-ce-que-l-on-sait-11822814",
+        "published_at": "2026-11-29T13:39:51Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": ""
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Wallonie|Bruxelles",
+        "summary_from_source": "Le feu s'est déclaré peu avant minuit et les pompiers étaient encore à pied d’œuvre dimanche vers 10h00 pour en venir..."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -1135,21 +1133,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-024",
       "source": {
-        "source_id": "hln",
-        "publisher": "Het Laatste Nieuws",
+        "source_id": "brf_news",
+        "publisher": "BRF Nachrichten",
         "source_class": "news_media",
         "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Zo kan u de besparingen bij zeker 60 gemeenten voelen: “Zwembeurt of verblijf in woonzorgcentrum wordt mogelijk duurder”",
-        "url": "https://www.hln.be/regio/zo-kan-u-de-besparingen-bij-zeker-60-gemeenten-voelen-zwembeurt-of-verblijf-in-woonzorgcentrum-wordt-mogelijk-duurder~a0e7e690/",
-        "published_at": "2026-11-28T13:35:00Z",
+        "access_model": "open",
+        "title": "Biathlon-Weltcup: Eric Perrot gewinnt Sprint - Thierry Langer auf starkem zehnten Platz",
+        "url": "https://brf.be/sport/2129707/",
+        "published_at": "2026-11-29T13:38:23Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "“Die haast om nú al te schakelen, is een teken van goed bestuur.” Dat zeggen politicoloog Herwig Reynaert en Nathalie Debast van de Vereniging van Vlaamse Steden en Gemeenten (VVSG), nu uit een rondvraag van onze regioredactie blijkt dat zeker 60 gemeenten hun meerjarenplannen bijsturen. Dat doen ze na de aangekondigde besparing op het Gemeentefonds, waardoor de gemeenten het met 1 miljard euro minder moeten doen. Waarom sneuvelen bouwprojecten eerst? En volgt er nog een tweede besparingsronde? Vijf vragen en antwoorden. “Deze hogere taks is electoraal net een slímme zet.”"
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "de",
+        "geography": "Communauté germanophone",
+        "summary_from_source": "Der Franzose Éric Perrot hat das Sprintrennen beim Biathlon-Weltcup in Kontiolahti gewonnen. Der Franzose blieb fehlerfrei und erreichte das Ziel nach 23:15 Minuten. Der US-Amerikaner Campbell Wright sicherte sich mit einem Fehler und 26 Sekunden Rückstand den zweiten Platz. Sebastian Samuelsson komplettierte das Podium. Ein starkes Rennen absolvierte der Elsenborner Thierry Langer. Der Ostbelgier blieb […]"
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -1164,21 +1162,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-025",
       "source": {
-        "source_id": "hln",
-        "publisher": "Het Laatste Nieuws",
+        "source_id": "hbvl",
+        "publisher": "Het Belang van Limburg",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "LIVE. Ondanks aarzelende start: Kim Huybrechts klopt Engelsman Bradley Brooks en stoot door naar 1/8e finales",
-        "url": "https://www.hln.be/darts/live-ondanks-aarzelende-start-kim-huybrechts-klopt-engelsman-bradley-brooks-en-stoot-door-naar-1-8e-finales~aa172f21/",
-        "published_at": "2026-11-28T13:27:00Z",
+        "title": "Vrouw (101) schenkt haar volledig vermogen van 400.000 euro aan dorp waar ze nooit woonde: “Wilde haar vader eren”",
+        "url": "https://www.hbvl.be/buitenland/vrouw-101-schenkt-haar-volledig-vermogen-van-400.000-euro-aan-dorp-waar-ze-nooit-woonde-wilde-haar-vader-eren/165271903.html",
+        "published_at": "2026-11-29T13:38:08Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "In het Engelse Minehead staan dit weekend de Players Championship Finals op het programma. Een generale repetitie voor het WK darts, dat binnen twee weken van start gaat. Hoe brengen onze Belgen het er vanaf?"
+        "geography": "Flandre",
+        "summary_from_source": "Voor haar overlijden zorgde Marie-Renée Arnoult (101) ervoor dat een specifieke gemeente al haar geld zou krijgen. Maar daar hing ook één duidelijke voorwaarde aan vast."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -1193,21 +1191,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-026",
       "source": {
-        "source_id": "hbvl",
-        "publisher": "Het Belang van Limburg",
+        "source_id": "de_morgen",
+        "publisher": "De Morgen",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Vrouw loopt brandwonden op in gezicht bij zware brand in assistentiewoning in Lommel",
-        "url": "https://www.hbvl.be/regio/limburg/lommel/vrouw-loopt-brandwonden-op-in-gezicht-bij-zware-brand-in-assistentiewoning-in-lommel/165248731.html",
-        "published_at": "2026-11-28T13:25:16Z",
+        "title": "Live - Opkomst vervroegde verkiezingen Spanje historisch hoog: al meer dan 45 procent bracht zijn stem uit",
+        "url": "https://www.demorgen.be/nieuws/live-opkomst-vervroegde-verkiezingen-spanje-historisch-hoog-al-meer-dan-45-procent-bracht-zijn-stem-uit~be026409/",
+        "published_at": "2026-11-29T13:38:00Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Flandre",
-        "summary_from_source": "Zaterdagmiddag is een zware appartementsbrand uitgebroken op het Michiel Jansplein in Lommel. De assistentiewoning brandde volledig uit. De oudere bewoonster raakte verbrand in het gezicht, een buurvrouw liep lichte rookintoxicatie op."
+        "geography": "Belgique",
+        "summary_from_source": ""
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -1227,16 +1225,16 @@ Contraintes de contenu :
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "De ene oude bekende voor de andere: Ronny Deila (ex-Club Brugge) vervangt Brian Priske (ex-Antwerp) bij Sparta Praag",
-        "url": "https://www.hbvl.be/sport/voetbal/de-ene-oude-bekende-voor-de-andere-ronny-deila-ex-club-brugge-vervangt-brian-priske-ex-antwerp-bij-sparta-praag/165249755.html",
-        "published_at": "2026-11-28T13:23:00Z",
+        "title": "Bijna dubbel zoveel sociale woningen als gevraagd: “Kan Maaseik dit dragen?”",
+        "url": "https://www.hbvl.be/regio/limburg/maaseik/bijna-dubbel-zoveel-sociale-woningen-als-gevraagd-kan-maaseik-dit-dragen/165206157.html",
+        "published_at": "2026-11-29T13:31:31Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
         "geography": "Flandre",
-        "summary_from_source": "Ronny Deila (ex-Standard en -Club Brugge) volgt bij de Tsjechische topclub Sparta Praag Brian Priske (ex-Antwerp) op."
+        "summary_from_source": "Maaseik moet tegen 2042 minstens 112 sociale huurwoningen bijbouwen, maar mikt met drie projecten op 219 bijkomende woningen. “Kan de stad dat aantal wel dragen?”, vraagt de oppositie zich af."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -1251,21 +1249,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-028",
       "source": {
-        "source_id": "de_tijd",
-        "publisher": "De Tijd",
+        "source_id": "hbvl",
+        "publisher": "Het Belang van Limburg",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Genderkloof op de beurs? 'Vrouwen beleggen even goed, maar mannen praten er luider over'",
-        "url": "https://www.tijd.be/r/t/1/id/10706396",
-        "published_at": "2026-11-28T13:22:57Z",
+        "title": "Bokrijk verslaat Zepperen-Brustem met 1-7",
+        "url": "https://www.hbvl.be/regio/limburg/sint-truiden/bokrijk-verslaat-zepperen-brustem-met-1-7/165271654.html",
+        "published_at": "2026-11-29T13:29:40Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "Beleggen vrouwen beter dan mannen? Zijn ze behoedzamer? Duurzamer? Het zijn enkele van de vragen die op Finance Avenue aan bod kwamen tijdens een boeiend debat met vier kenners - vrouwen, natuurlijk. Dit is hun verdict over vier clichés."
+        "geography": "Flandre",
+        "summary_from_source": "Zepperen-Brustem verloor de zesde wedstrijd op rij. Het ging zondag met 1-7 onderuit in de thuiswedstrijd tegen Bokrijk."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -1280,21 +1278,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-029",
       "source": {
-        "source_id": "bruzz",
-        "publisher": "BRUZZ",
+        "source_id": "brf_news",
+        "publisher": "BRF Nachrichten",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "open",
-        "title": "Bakkerij en speeltuin verrassende toppers op eerste dag Kanal",
-        "url": "https://www.bruzz.be/actua/cultuurnieuws/bakkerij-en-speeltuin-verrassende-toppers-op-eerste-dag-kanal-2026-11-28",
-        "published_at": "2026-11-28T13:21:15Z",
+        "title": "Radcross: Sara Casasola schenkt sich Weltcup-Sieg in Tabor zum Geburtstag",
+        "url": "https://brf.be/sport/2129703/",
+        "published_at": "2026-11-29T13:25:33Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl|fr|en",
-        "geography": "Bruxelles",
-        "summary_from_source": "Niet de kunstcollecties, maar het speelplein en de bakkerij trokken het meeste volk in de eerste uren van Kanal voor het grote publiek."
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "de",
+        "geography": "Communauté germanophone",
+        "summary_from_source": "Die Italienerin Sara Casasola hat das Rennen beim Radcross-Weltcup in Tabor gewonnen. An ihrem 27. Geburtstag setzte sie sich in Tschechien gegen die Luxemburgerin Marie Schreiber durch. Die Britin Zoe Bäckstedt landete auf dem dritten Platz. Im Gesamtklassement liegt Marie Schreiber aktuell in Führung."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -1309,21 +1307,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-030",
       "source": {
-        "source_id": "de_tijd",
-        "publisher": "De Tijd",
+        "source_id": "vrt_nws",
+        "publisher": "VRT NWS",
         "source_class": "news_media",
         "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Voorbij de hype: wat zijn de voor- en nadelen van stekkertoestellen?",
-        "url": "https://www.tijd.be/r/t/1/id/10707354",
-        "published_at": "2026-11-28T13:14:01Z",
+        "access_model": "open",
+        "title": "Meisje (14) zwaargewond na aanrijding met andere fietser in Leuven",
+        "url": "https://vrtnws.be/p.OvknvMRq7",
+        "published_at": "2026-11-29T13:15:44Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "Sinds vorig jaar zijn stekkertoestellen toegelaten in Vlaanderen. Vooral plug-inbatterijen zijn sindsdien aan een forse opmars bezig. Dirk Van Evercooren (Pluginfo) biedt op Finance Avenue inzicht in de voor- en nadelen van stekkertoestellen."
+        "geography": "Flandre|Bruxelles",
+        "summary_from_source": "Een meisje van 14 jaar uit Bierbeek is vrijdagavond zwaar gewond geraakt bij een aanrijding tussen 2 fietsers op de Kardinaal Mercierlaan in Leuven. Het ongeval gebeurde omstreeks 23.30 uur. Het meisje viel met haar hoofd op de grond en was bewusteloos."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -1338,21 +1336,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-031",
       "source": {
-        "source_id": "lecho",
-        "publisher": "L'Echo",
+        "source_id": "vrt_nws",
+        "publisher": "VRT NWS",
         "source_class": "news_media",
         "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Kevin de Patoul (CEO de Keyrock):\"C'est toujours un bon moment pour acheter des cryptomonnaies\"",
-        "url": "https://www.lecho.be/r/t/1/id/10707423",
-        "published_at": "2026-11-28T13:10:42Z",
+        "access_model": "open",
+        "title": "Lichtgolf in Oostende start met uitverkochte avonden na kritiek op vorige editie",
+        "url": "https://vrtnws.be/p.pAx7yZX5M",
+        "published_at": "2026-11-29T13:09:32Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "La star des scale-ups de cryptomonnaies, Keyrock, a démontré l'intérêt du secteur financier en décrochant son statut de licorne. Mais plusieurs questions se posent quant à l'avenir de ces actifs financiers et de leur risque."
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl",
+        "geography": "Flandre|Bruxelles",
+        "summary_from_source": "In Oostende is de 2e editie van Lichtgolf gestart, een wandelparcours langs klank- en lichtinstallaties die samen een verhaal vertellen. Vorig jaar trok het evenement zo'n 25.000 bezoekers aan, maar er was ook kritiek. Sommige bezoekers vonden het verhaal moeilijk te begrijpen en weinig samenhangend en hadden ook meer verwacht van de lichtinstallaties. Toerisme Oostende ging met de commentaar aan de slag om de nieuwe editie aanzienlijk te verbeteren. De eerste 2 dagen van Lichtgolf waren meteen al uitverkocht."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -1367,21 +1365,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-032",
       "source": {
-        "source_id": "hln",
-        "publisher": "Het Laatste Nieuws",
+        "source_id": "rtbf_info",
+        "publisher": "RTBF Info",
         "source_class": "news_media",
         "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Eindelijk komaf maken met wanorde in huis? Dit is het vijfstappenplan van de opruimcoach: “Stop kasten niet voller dan 80%”",
-        "url": "https://www.hln.be/woon/eindelijk-komaf-maken-met-wanorde-in-huis-dit-is-het-vijfstappenplan-van-de-opruimcoach-stop-kasten-niet-voller-dan-80~a37b69e7/",
-        "published_at": "2026-11-28T13:10:00Z",
+        "access_model": "open",
+        "title": "Négociations gouvernementales en Israël: Eisenkot et Netanyahu constatent leurs \"profondes divergences\" lors de leurs pourparlers",
+        "url": "https://www.rtbf.be/article/negociations-gouvernementales-en-israel-eisenkot-et-netanyahu-constatent-leurs-profondes-divergences-lors-de-leurs-pourparlers-11822833",
+        "published_at": "2026-11-29T13:03:40Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "Opruimen is voor velen onder ons niet meteen de favoriete bezigheid. Wie echter wil genieten van een nette en aangename woonst, kan er niet omheen. Om je taak toch zoveel mogelijk te verlichten, klopte vtwonen.be aan bij de Nederlandse opruimcoach Lammy Wolfslag voor advies: “Doe niet aan zelfsabotage.”"
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Wallonie|Bruxelles",
+        "summary_from_source": "Des tractations dimanche entre Benjamin Netanyahu et son rival centriste Gadi Eisenkot se sont achevées sans annonce..."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -1396,21 +1394,21 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-033",
       "source": {
-        "source_id": "hbvl",
-        "publisher": "Het Belang van Limburg",
+        "source_id": "de_morgen",
+        "publisher": "De Morgen",
         "source_class": "news_media",
         "source_role": "editorial_media",
         "access_model": "mixed_paywall",
-        "title": "Wout van Aert werkt in Herentalse bossen eerste crosstraining af: “Weer om in ‘t bos te rijden”",
-        "url": "https://www.hbvl.be/sport/wielrennen/veldrijden/wout-van-aert-werkt-in-herentalse-bossen-eerste-crosstraining-af-weer-om-in-t-bos-te-rijden/165249184.html",
-        "published_at": "2026-11-28T13:06:00Z",
+        "title": "Live - Depraetere: ‘Zonder duidelijkheid gaat Vooruit niet naar vergadering’ • Cd&v-voorzitter Sammy Mahdi blijft hopen dat Rousseau morgen aanschuift",
+        "url": "https://www.demorgen.be/snelnieuws/live-depraetere-zonder-duidelijkheid-gaat-vooruit-niet-naar-vergadering-cd-v-voorzitter-sammy-mahdi-blijft-hopen-dat-rousseau-morgen-aanschuift~bf7e76f4/",
+        "published_at": "2026-11-29T13:01:00Z",
         "source_published_at": null,
         "event_at": null,
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
         "language": "nl",
-        "geography": "Flandre",
-        "summary_from_source": "De terugkeer van Wout van Aert laat nog even op zich wachten, voorlopig tot 19 december, maar de voorbereiding is al volop aan de gang. Zaterdagochtend waagde hij zich een eerste keer op zijn cyclo-crossfiets."
+        "geography": "Belgique",
+        "summary_from_source": ""
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -1424,6 +1422,1504 @@ Contraintes de contenu :
     },
     {
       "candidate_id": "candidate-034",
+      "source": {
+        "source_id": "hln",
+        "publisher": "Het Laatste Nieuws",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "1.204 euro voor een week Egypte, maar wel vertrekken op kerstdag: waar krijg je de meeste winterzon voor je geld?",
+        "url": "https://www.hln.be/reizen/1-204-euro-voor-een-week-egypte-maar-wel-vertrekken-op-kerstdag-waar-krijg-je-de-meeste-winterzon-voor-je-geld~ad0c181c/",
+        "published_at": "2026-11-29T13:00:21Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl",
+        "geography": "Belgique",
+        "summary_from_source": "Een week naar de Spaanse zon kan tijdens de kerstvakantie al vanaf 390 euro per persoon. Wie liever 25 graden en een all-inresort wil, vindt volgens touroperators de beste prijs-kwaliteit in Egypte. Ook voor tropische temperaturen rond 30 graden zijn er opties. We vroegen vier touroperators naar hun voordeligste bestemmingen voor wie in de kerstvakantie nood heeft aan winterzon. “Zwemmen in zee is hier nu minder aantrekkelijk, maar verschillende hotels hebben binnenzwembaden.”"
+      },
+      "radar_selected": true,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "economy",
+        "label": "Économie, emploi et consommateurs"
+      },
+      "radar_signals": [
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "changement, alerte ou échéance"
+      ],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-035",
+      "source": {
+        "source_id": "vrt_nws",
+        "publisher": "VRT NWS",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "Twee woningbranden in Deinze in 1 weekend: huis in Astene en huis aan Gaversesteenweg volledig verwoest",
+        "url": "https://vrtnws.be/p.KK8qOM8eG",
+        "published_at": "2026-11-29T12:54:09Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl",
+        "geography": "Flandre|Bruxelles",
+        "summary_from_source": "In Deinze zijn zaterdag en zaterdagnacht 2 woningen uitgebrand, in deelgemeente Astene en aan de Gaversesteenweg. Niemand raakte gewond, maar beide huizen zijn onbewoonbaar verklaard. De branden hebben niets met elkaar te maken. In beide gevallen ontstond het vuur in de keuken."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-036",
+      "source": {
+        "source_id": "brf_news",
+        "publisher": "BRF Nachrichten",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "Kreta: Mehrere Hundert Menschen aus dem Meer gerettet",
+        "url": "https://brf.be/international/2129693/",
+        "published_at": "2026-11-29T12:40:00Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "de",
+        "geography": "Communauté germanophone",
+        "summary_from_source": "Griechenlands Küstenwache und die europäische Grenzschutzagentur Frontex haben innerhalb von zwei Tagen mehr als 1.200 Menschen vor der griechischen Insel Kreta gerettet. Mindestens zwei Menschen kamen dabei ums Leben, vier weitere wurden verletzt. Nach Angaben der Küstenwache dauert die Such- und Rettungsaktionen an. Es bestehe die Befürchtung, dass sich weitere Boote mit Migranten im Meer […]"
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-037",
+      "source": {
+        "source_id": "brf_news",
+        "publisher": "BRF Nachrichten",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "Israel: Eisenkot und Netanjahu führen Koalitionsgespräche",
+        "url": "https://brf.be/international/2129694/",
+        "published_at": "2026-11-29T12:32:00Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "de",
+        "geography": "Communauté germanophone",
+        "summary_from_source": "In Israel haben neue Gespräche über eine mögliche Koalition begonnen. Der mit der Regierungsbildung beauftragte Oppositionsführer Eisenkot verhandelt mit dem amtierenden Regierungschef Netanjahu. Eisenkot hatte Netanjahu am Freitag vorgeworfen, Neuwahlen anzustreben und deshalb die Koalitionsverhandlungen absichtlich zu verzögern. Daraufhin bot Netanjahu an, ihm bei einer sogenannten Einheitsregierung den Vortritt zu gewähren. Demnach könne Eisenkot im […]"
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-038",
+      "source": {
+        "source_id": "de_tijd",
+        "publisher": "De Tijd",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Vooruit houdt been stijf: garanties of geen deelname aan begrotingsoverleg",
+        "url": "https://www.tijd.be/r/t/1/id/10707458",
+        "published_at": "2026-11-29T12:24:55Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl",
+        "geography": "Belgique",
+        "summary_from_source": "Partijtoppers van Vooruit zeggen zondag in politieke debatprogramma's dat de socialistische partij niet van plan is om maandag op te dagen op regeringsoverleg over de begroting. De andere partijen herhalen hun oproep om voort te overleggen."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-039",
+      "source": {
+        "source_id": "lecho",
+        "publisher": "L'Echo",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Vooruit brossera la réunion des présidents ce lundi, \"à moins que clarté soit faite\" sur ses lignes rouges",
+        "url": "https://www.lecho.be/r/t/1/id/10707457",
+        "published_at": "2026-11-29T12:18:20Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Belgique",
+        "summary_from_source": "À la veille d'une nouvelle réunion de Bart De Wever avec les présidents de parti de l'Arizona, Vooruit se montre toujours aussi inflexible. Les socialistes ne s'y rendront, à moins d'obtenir des garanties sur l'indexation et les \"épaules les plus larges\"."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-040",
+      "source": {
+        "source_id": "rtbf_info",
+        "publisher": "RTBF Info",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "Le top des bonnes nouvelles de la semaine: 5 infos positives pour prendre un peu de hauteur",
+        "url": "https://www.rtbf.be/article/le-top-des-bonnes-nouvelles-de-la-semaine-5-infos-positives-pour-prendre-un-peu-de-hauteur-11822848",
+        "published_at": "2026-11-29T12:13:33Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Wallonie|Bruxelles",
+        "summary_from_source": "Comme chaque dimanche, accordons-nous une parenthèse, un moment plus lent, un léger balancement qui nous fera prendre..."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-041",
+      "source": {
+        "source_id": "bruzz",
+        "publisher": "BRUZZ",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "OCMW-voorzitter in Molenbeek Ahmed El Khannouss slachtoffer van fraude",
+        "url": "https://www.bruzz.be/actua/samenleving/ocmw-voorzitter-molenbeek-ahmed-el-khannouss-slachtoffer-van-fraude-2026-11-29",
+        "published_at": "2026-11-29T12:12:19Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl|fr|en",
+        "geography": "Bruxelles",
+        "summary_from_source": "Gedurende drie maanden gingen criminelen aan de haal met de bankgegevens van Ahmed El Khannouss (Molenbeek Autrement)."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-042",
+      "source": {
+        "source_id": "het_nieuwsblad",
+        "publisher": "Het Nieuwsblad",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Nieuw Lindenhof ontvangt buitenschoolse kinderopvang vanaf februari 2027",
+        "url": "https://www.nieuwsblad.be/regio/antwerpen/regio-antwerpen/lint/nieuw-lindenhof-ontvangt-buitenschoolse-kinderopvang-vanaf-februari-2027/165269054.html",
+        "published_at": "2026-11-29T12:07:08Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl",
+        "geography": "Belgique",
+        "summary_from_source": "De medewerkers, kinderen en hun ouders die gebruik maken van de Lintse buitenschoolse kinderopvang De Marbollen krijgen uitzicht op hun nieuwe vaste stek. Midden februari zullen ze in het nieuw Lindenhof terecht kunnen."
+      },
+      "radar_selected": true,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "politics",
+        "label": "Politiques publiques et société"
+      },
+      "radar_signals": [
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "changement, alerte ou échéance"
+      ],
+      "lexically_related_sources": [
+        {
+          "source_id": "gva",
+          "publisher": "Gazet van Antwerpen",
+          "title": "Nieuw Lindenhof ontvangt buitenschoolse kinderopvang vanaf februari 2027",
+          "url": "https://www.gva.be/regio/antwerpen/regio-antwerpen/lint/nieuw-lindenhof-ontvangt-buitenschoolse-kinderopvang-vanaf-februari-2027/165266690.html"
+        }
+      ]
+    },
+    {
+      "candidate_id": "candidate-043",
+      "source": {
+        "source_id": "dhnet",
+        "publisher": "DH Les Sports+",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Des coquilles d’œufs pour ralentir le vieillissement? L’étonnant pari de Sabrina Lopez alias “Sasa by Lopez” avec BOA Beauty",
+        "url": "https://www.dhnet.be/lifestyle/magazine/2026/11/29/des-coquilles-doeufs-pour-ralentir-le-vieillissement-letonnant-pari-de-sabrina-lopez-alias-sasa-by-lopez-avec-boa-beauty-NY64KOKRQFEV5LX23Y7K6FTHYA/",
+        "published_at": "2026-11-29T12:06:55Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Belgique",
+        "summary_from_source": "La créatrice de contenus Sabrina Lopez, alias Sasa by Lopez, suivie par près de deux millions de personnes sur Instagram, s’est lancé un nouveau défi à l’âge de 40 ans. À l’heure où tout semble pousser les femmes à vouloir rester jeunes, elle nous confie son rapport au vieillissement...."
+      },
+      "radar_selected": true,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "politics",
+        "label": "Politiques publiques et société"
+      },
+      "radar_signals": [
+        "publié depuis moins de 6 heures",
+        "chiffres, étude ou évaluation",
+        "changement, alerte ou échéance"
+      ],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-044",
+      "source": {
+        "source_id": "dhnet",
+        "publisher": "DH Les Sports+",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Gros incendie rue de la Crayère à Heure-le-Romain (Oupeye): la maison va être démolie pour des raisons de sécurité",
+        "url": "https://www.dhnet.be/regions/liege/2026/11/29/gros-incendie-rue-de-la-crayere-a-heure-le-romain-oupeye-la-maison-va-etre-demolie-pour-des-raisons-de-securite-DYCSRVT2OVEY5DOGJLA3JQWOE4/",
+        "published_at": "2026-11-29T12:06:25Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Belgique",
+        "summary_from_source": "La rue de la Crayère à Heure-le-Romain (Oupeye) restera inaccessible jusqu’à nouvel ordre, indique la commune...."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-045",
+      "source": {
+        "source_id": "la_libre",
+        "publisher": "La Libre Belgique",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Une école ferme trois jours pour y ramener l’ordre et “assurer la sécurité des professeurs”",
+        "url": "https://www.lalibre.be/belgique/2026/11/29/une-ecole-ferme-trois-jours-pour-y-ramener-lordre-et-assurer-la-securite-des-professeurs-JFDMLL7MLNAUHODZ4YRJDWPEXU/",
+        "published_at": "2026-11-29T12:06:16Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Belgique",
+        "summary_from_source": "Après un épisode brutal de harcèlement, l’école de Don Bosco a ordonné trois jours de cours à distance pour les élèves. Une mesure drastique pour tenter de retrouver “un environnement de travail sûr”...."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-046",
+      "source": {
+        "source_id": "rtbf_info",
+        "publisher": "RTBF Info",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "Crise dans l'Arizona: sans clarté sur l'indexation et la taxe des millionnaires, Vooruit ne viendra pas lundi",
+        "url": "https://www.rtbf.be/article/crise-dans-l-arizona-sans-clarte-sur-l-indexation-et-la-taxe-des-millionnaires-vooruit-ne-viendra-pas-lundi-11822877",
+        "published_at": "2026-11-29T12:02:58Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Wallonie|Bruxelles",
+        "summary_from_source": "Sans clarté sur la protection de l'indexation et une taxation des plus riches, le président de Vooruit, Conner Rousseau,..."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-047",
+      "source": {
+        "source_id": "dhnet",
+        "publisher": "DH Les Sports+",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Renaud révèle pour qui il votera aux Présidentielles 2027, le candidat de gauche lui répond: “Son soutien me touche et m’oblige”",
+        "url": "https://www.dhnet.be/lifestyle/people/2026/11/29/renaud-revele-pour-qui-il-votera-aux-presidentielles-2027-le-candidat-de-gauche-lui-repond-son-soutien-me-touche-et-moblige-GXEPIGTGNVDU3JR6IPSISNMW44/",
+        "published_at": "2026-11-29T12:00:48Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Belgique",
+        "summary_from_source": "Le chanteur engagé de 74 ans soutient un candidat de gauche partageant ses valeurs mais qui n’est ni Raphaël Glucksmann ni Jean-Luc Mélenchon. Le célèbre interprète de “Mistral gagnant” s’est confié au “Progrès”. “Je regrette d’avoir chanté en URSS, à Moscou, ou à Cuba!”..."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-048",
+      "source": {
+        "source_id": "dhnet",
+        "publisher": "DH Les Sports+",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Derrière les barreaux plutôt qu’à la rue: \"Des sans-abri commettent souvent un nouveau fait pour réintégrer la prison et y passer l’hiver”",
+        "url": "https://www.dhnet.be/actu/2026/11/29/derriere-les-barreaux-plutot-qua-la-rue-des-sans-abri-commettent-souvent-un-nouveau-fait-pour-reintegrer-la-prison-et-y-passer-lhiver-4EZJ3U2CQRHBHNEG2V72AIJXGY/",
+        "published_at": "2026-11-29T11:58:00Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Belgique",
+        "summary_from_source": "Les prisons du pays se préparent à un afflux de sans-abri qui préfèrent passer l’hiver en prison qu'à la rue. Une situation qui traduit la crise du sans-abrisme en Belgique...."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-049",
+      "source": {
+        "source_id": "de_morgen",
+        "publisher": "De Morgen",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Live - Iran meldt explosies op olietankers in Straat van Hormuz • Internationale coalitie roept op tot evacuatie van haven in Jemen",
+        "url": "https://www.demorgen.be/snelnieuws/live-pakistan-stuurt-troepen-naar-saudi-arabie-internationale-coalitie-roept-op-tot-evacuatie-van-haven-in-jemen~be9c4f82/",
+        "published_at": "2026-11-29T11:56:00Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl",
+        "geography": "Belgique",
+        "summary_from_source": ""
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-050",
+      "source": {
+        "source_id": "dhnet",
+        "publisher": "DH Les Sports+",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Négociations budgétaires: Melissa Depraetere (Vooruit) lâche une bombe, \"Il faut aussi pouvoir se regarder dans le miroir\"",
+        "url": "https://www.dhnet.be/actu/belgique/2026/11/29/negociations-budgetaires-melissa-depraetere-vooruit-lache-une-bombe-il-faut-aussi-pouvoir-se-regarder-dans-le-miroir-KAVRIUEFABHQBGKCWJMLNJLIZQ/",
+        "published_at": "2026-11-29T11:54:16Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Belgique",
+        "summary_from_source": "Pour la vice-ministre-présidente flamande, Conner Rousseau ne participera pas aux discussions de lundi sans garanties sur deux points clés, la préservation de l’indexation des salaires et une contribution des millionnaires...."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-051",
+      "source": {
+        "source_id": "la_libre",
+        "publisher": "La Libre Belgique",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "\"Cela ne dépendra plus de nous\": Melissa Depraetere lâche une bombe, Vooruit ne devrait pas être présent autour de la table lundi",
+        "url": "https://www.lalibre.be/belgique/politique-belge/2026/11/29/cela-ne-dependra-plus-de-nous-melissa-depraetere-lache-une-bombe-vooruit-ne-devrait-etre-present-autour-de-la-table-lundi-RJE7456E3ZHNHDR5ROR3OQ6GAU/",
+        "published_at": "2026-11-29T11:46:24Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Belgique",
+        "summary_from_source": "Alors que les négociations budgétaires fédérales s’enlisent, Melissa Depraetere (Vooruit), vice-ministre-présidente flamande, prévient: Conner Rousseau ne participera pas aux discussions de lundi sans garanties sur deux points clés, la préservation de l’indexation des salaires et une contribution des millionnaires...."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-052",
+      "source": {
+        "source_id": "dhnet",
+        "publisher": "DH Les Sports+",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Grosse frayeur à Paris: une péniche heurte un pont au pied de la Tour Eiffel",
+        "url": "https://www.dhnet.be/actu/monde/2026/11/29/grosse-frayeur-a-paris-une-peniche-heurte-un-pont-au-pied-de-la-tour-eiffel-JOWDNKNG2FHMRFBWIY7WDY2ZUU/",
+        "published_at": "2026-11-29T11:41:23Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Belgique",
+        "summary_from_source": "Selon une source policière, des dégâts ont été constatés par un architecte sur un pilier du pont, sans que sa stabilité ne soit affectée...."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-053",
+      "source": {
+        "source_id": "bruzz",
+        "publisher": "BRUZZ",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "'Geen Vooruit op begrotingsgesprekken zonder duidelijkheid over index en miljonairstaks'",
+        "url": "https://www.bruzz.be/actua/politiek/geen-vooruit-op-begrotingsgesprekken-zonder-duidelijkheid-over-index-en-miljonairstaks-2026-11-29",
+        "published_at": "2026-11-29T11:38:58Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl|fr|en",
+        "geography": "Bruxelles",
+        "summary_from_source": "Zonder duidelijkheid over de index en de miljonairstaks gaat Vooruit-voorzitter Conner Rousseau maandag niet naar de vergadering met de premier en zijn arizona-collega's."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-054",
+      "source": {
+        "source_id": "lecho",
+        "publisher": "L'Echo",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "L'hôtel de ville de Namur détruit par un incendie",
+        "url": "https://www.lecho.be/r/t/1/id/10707452",
+        "published_at": "2026-11-29T11:27:32Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Belgique",
+        "summary_from_source": "L'hôtel de ville de Namur a été détruit par un incendie, a annoncé sur Facebook Maxime Prévot, le bourgmestre empêché de la capitale wallonne. Un point presse est prévu en fin de matinée."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-055",
+      "source": {
+        "source_id": "de_morgen",
+        "publisher": "De Morgen",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Trump wil nieuwe importheffingen: China krijgt zwaardere tarieven dan Taiwan",
+        "url": "https://www.demorgen.be/nieuws/trump-wil-nieuwe-importheffingen-china-krijgt-zwaardere-tarieven-dan-taiwan~b4c7ef6b/",
+        "published_at": "2026-11-29T11:24:00Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl",
+        "geography": "Belgique",
+        "summary_from_source": ""
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-056",
+      "source": {
+        "source_id": "brf_news",
+        "publisher": "BRF Nachrichten",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "\"Künstler Ostbelgiens\": Didier Scheuren präsentiert Zeichnungen und Buch",
+        "url": "https://brf.be/kultur/kunst/2129650/",
+        "published_at": "2026-11-29T11:05:42Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "de",
+        "geography": "Communauté germanophone",
+        "summary_from_source": "Auf drei Jahre als Künstler Ostbelgiens blickt Didier Scheuren in einer Ausstellung zurück, die am Freitagabend in der Eupener Galerie \"vorn und oben\" eröffnet wurde. Mehr als 1.300 Zeichnungen hat Didier Scheuren in dieser Zeit erstellt. Unter dem Titel \"Mandelkern North\" ist eine Auswahl davon in Eupen zu sehen."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-057",
+      "source": {
+        "source_id": "lavenir",
+        "publisher": "L'Avenir",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Faut-il vraiment offrir des jouets neufs à Saint-Nicolas? Voici combien les Belges dépensent en moyenne par enfant",
+        "url": "https://www.lavenir.net/actu/belgique/2026/11/29/faut-il-vraiment-offrir-des-jouets-neufs-a-saint-nicolas-voici-combien-les-belges-depensent-en-moyenne-par-enfant-JSK44WBT3RFTHDCXFZADODBNDQ/",
+        "published_at": "2026-11-29T11:00:00Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Wallonie",
+        "summary_from_source": "Le budget consacré à Saint-Nicolas continue de grimper. Pourtant, de plus en plus de Belges se tournent vers les cadeaux de seconde main. Une tendance qui en dit long sur notre rapport aux cadeaux et sur la pression que ressentent certains parents...."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-058",
+      "source": {
+        "source_id": "bruzz",
+        "publisher": "BRUZZ",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "Gezocht: tekst van gestolen gedenkplaat",
+        "url": "https://www.bruzz.be/actua/samenleving/gezocht-tekst-van-gestolen-gedenkplaat-2026-11-29",
+        "published_at": "2026-11-29T10:58:35Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl|fr|en",
+        "geography": "Bruxelles",
+        "summary_from_source": "In Etterbeek verdween recent de gedenkplaat voor oud-burgemeester Louis Schmidt en het Vijfde Bataljon Transmissietroepen."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-059",
+      "source": {
+        "source_id": "brf_news",
+        "publisher": "BRF Nachrichten",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "Black Arrows beenden Nations Trophy auf Platz fünf – Reinertz zieht positive Bilanz",
+        "url": "https://brf.be/sport/2129648/",
+        "published_at": "2026-11-29T10:36:31Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "de",
+        "geography": "Communauté germanophone",
+        "summary_from_source": "Die belgische Handballnationalmannschaft der Frauen hat die IHF Nations Trophy im bulgarischen Kranevo auf dem fünften Platz beendet. Trotz des Fehlens einiger Spielerinnen und zweier Niederlagen in der Gruppenphase zog Belgiens Co-Trainer Philipp Reinertz eine positive Bilanz des Turniers."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-060",
+      "source": {
+        "source_id": "rtbf_info",
+        "publisher": "RTBF Info",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "L'oeil de Moscou: Poutine et le casse-tête Trump",
+        "url": "https://www.rtbf.be/article/l-oeil-de-moscou-poutine-et-le-casse-tete-trump-11822834",
+        "published_at": "2026-11-29T10:32:00Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Wallonie|Bruxelles",
+        "summary_from_source": "Il est vrai que plusieurs épisodes récents ont donné du grain à moudre aux tenants de cette thèse. Citons, entre..."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-061",
+      "source": {
+        "source_id": "de_tijd",
+        "publisher": "De Tijd",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Houthi-rebellen dreigen met aanvallen op Saoedische havens",
+        "url": "https://www.tijd.be/r/t/1/id/10707456",
+        "published_at": "2026-11-29T10:29:39Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl",
+        "geography": "Belgique",
+        "summary_from_source": "De Jemenitische Houthi-rebellen dreigen met aanvallen op de Saoedische haven van Jeddah en andere havens aan de Rode Zee. Daarmee reageren ze naar eigen zeggen op een Saoedische aanval op de Jemenitische haven Ras Isa."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-062",
+      "source": {
+        "source_id": "lecho",
+        "publisher": "L'Echo",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Des chèques sport aux cyberattaques, la deuxième vie d’entrepreneur de Rodolphe Lechat, le fondateur d’Hexeko",
+        "url": "https://www.lecho.be/r/t/1/id/10706928",
+        "published_at": "2026-11-29T10:28:50Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Belgique",
+        "summary_from_source": "Après avoir vendu sa start-up Hexeko et l’avoir fait grandir au sein d'un groupe mondial, Rodolphe Lechat remet le couvert avec Inqase, une assurance cyber pour les PME. Récit d’une trajectoire entrepreneuriale qui mêle grandeurs, erreurs de jeunesse et plaisir de recommencer."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-063",
+      "source": {
+        "source_id": "bruzz",
+        "publisher": "BRUZZ",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "Axelle Red moet optreden in Luik stopzetten na val, concert in AB vanavond gaat door",
+        "url": "https://www.bruzz.be/select/events-festivals/axelle-red-moet-optreden-luik-stopzetten-na-val-concert-ab-vanavond-gaat-door-2026-11-29",
+        "published_at": "2026-11-29T10:21:14Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl|fr|en",
+        "geography": "Bruxelles",
+        "summary_from_source": "Zaterdagavond moest Axelle Red een concert in Luik stopzetten omdat ze te veel pijn had na een val. Haar optreden in de Ancienne Belgique van deze avond kan wel doorgaan."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-064",
+      "source": {
+        "source_id": "la_libre",
+        "publisher": "La Libre Belgique",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Quand une \"dame de confiance\" siphonne le compte en banque d'une septuagénaire: \"Comment se fait-il que 2 500 euros disparaissent?\"",
+        "url": "https://www.lalibre.be/belgique/judiciaire/2026/11/29/quand-une-dame-de-confiance-siphonne-le-compte-en-banque-dune-septuagenaire-comment-se-fait-il-que-2-500-euros-disparaissent-PAF7W2H23BCZDDFYYIMO2XESFQ/",
+        "published_at": "2026-11-29T09:19:58Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Belgique",
+        "summary_from_source": "Enne n'a pas hésité à ponctionner le compte d'une dame vulnérable...."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-065",
+      "source": {
+        "source_id": "lavenir",
+        "publisher": "L'Avenir",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Météo: des nuages, des averses mais un redoux dans l'ouest du pays",
+        "url": "https://www.lavenir.net/actu/belgique/2026/11/29/meteo-des-nuages-des-averses-mais-un-redoux-dans-louest-du-pays-VRX63SDSNZHQXDQYHRD4UE6LAE/",
+        "published_at": "2026-11-29T08:31:38Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Wallonie",
+        "summary_from_source": "Dimanche fera grise mine, tandis que des averses pianoteront quelques gouttes (parfois verglaçantes) sur le Plat pays qui est le nôtre. Le mercure se montrera plus clément dans l'ouest du territoire, avec un thermomètre revigoré à 9°C...."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-066",
+      "source": {
+        "source_id": "de_standaard",
+        "publisher": "De Standaard",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Stadhuis Namen grotendeels verwoest door brand: Prévot sluit kwaad opzet niet uit",
+        "url": "https://www.standaard.be/binnenland/stadhuis-namen-grotendeels-verwoest-door-brand-prevot-sluit-kwaad-opzet-niet-uit/165262126.html",
+        "published_at": "2026-11-29T08:13:19Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl",
+        "geography": "Belgique",
+        "summary_from_source": "Een zware brand heeft vannacht een groot deel van het stadhuis van Namen in de as gelegd. Twee vleugels van het gebouw zijn volledig vernield. Volgens titelvoerend burgemeester Maxime Prévot zullen de gevolgen voor de dienstverlening groot zijn."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-067",
+      "source": {
+        "source_id": "lavenir",
+        "publisher": "L'Avenir",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "L'hôtel de Ville de Namur ravagé par les flammes, Maxime Prévot réagit: \"La majeure partie est détruite, c’est un drame absolu\"",
+        "url": "https://www.lavenir.net/regions/namur/2026/11/29/lhotel-de-ville-de-namur-ravage-par-les-flammes-maxime-prevot-reagit-la-majeure-partie-est-detruite-cest-un-drame-absolu-P7H73XHBGNGXPHMGEEJBB2ZLN4/",
+        "published_at": "2026-11-29T08:04:25Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Wallonie",
+        "summary_from_source": "Un incendie s’est déclaré dans la soirée du samedi 28 novembre 2026, peu avant minuit, dans la partie de l’hôtel de ville de Namur faisant actuellement l’objet de travaux...."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-068",
+      "source": {
+        "source_id": "de_tijd",
+        "publisher": "De Tijd",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Stadhuis Namen 'grotendeels verwoest' door brand, volgens burgemeester Prévot",
+        "url": "https://www.tijd.be/r/t/1/id/10707450",
+        "published_at": "2026-11-29T07:57:58Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl",
+        "geography": "Belgique",
+        "summary_from_source": "In Namen is in de nacht van zaterdag op zondag het gemeentelijke rampenplan geactiveerd na een brand in het stadhuis. Dat heeft de stad zondagochtend meegedeeld."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-069",
+      "source": {
+        "source_id": "tv_lux",
+        "publisher": "TV Lux",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "Mormont: la place du Batty dévoile son nouveau visage",
+        "url": "https://www.tvlux.be/actu/info/mormont-la-place-du-batty-devoile-son-nouveau-visage_53253",
+        "published_at": "2026-11-29T07:50:00Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Wallonie",
+        "summary_from_source": "Dans la commune d'Erezée, à Mormont, la place du Batty fait peau neuve. L'objectif était d'en faire un lieu de rencontres et de convivialité pour les habitants. La voici désormais inaugurée."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-070",
+      "source": {
+        "source_id": "lecho",
+        "publisher": "L'Echo",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Dècès de Mike Love, le cofondateur des Beach Boys",
+        "url": "https://www.lecho.be/r/t/1/id/10707449",
+        "published_at": "2026-11-29T07:39:20Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Belgique",
+        "summary_from_source": "Mike Move, qui avait fondé le groupe The Beach Boys avec ses cousins et un ami est décédé. Groupe culte, les Beach Boys avaient popularisé la \"musique surf\"."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-071",
+      "source": {
+        "source_id": "lavenir",
+        "publisher": "L'Avenir",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "\"C’est un GTA féministe\": GTA VI, le nouveau terrain de la guerre culturelle de l'extrême droite",
+        "url": "https://www.lavenir.net/actu/belgique/2026/11/29/cest-un-gta-feministe-gta-vi-le-nouveau-terrain-de-la-guerre-culturelle-de-lextreme-droite-S353YM7HJZADZEPWJ3Y3OV45JU/",
+        "published_at": "2026-11-29T07:32:00Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Wallonie",
+        "summary_from_source": "Personnages féminins trop affirmés, héros jugé trop effacé, diversité culturelle… Le dernier Grand Theft Auto cristallise les critiques d'influenceurs ultraconservateurs. Derrière ces polémiques se dessine une bataille plus large pour l'influence culturelle dans le monde vidéoludique...."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-072",
+      "source": {
+        "source_id": "lecho",
+        "publisher": "L'Echo",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Markus Kamieth (BASF): \"Nos 70.000 produits chimiques peuvent être neutres en carbone. Mais personne n'en veut\"",
+        "url": "https://www.lecho.be/r/t/1/id/10707364",
+        "published_at": "2026-11-29T07:25:20Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Belgique",
+        "summary_from_source": "Le CEO de BASF, Markus Kamieth, veut accélérer la transformation du géant allemand de la chimie, pris en étau entre des concurrents chinois à bas prix et un marché en recul. À ses yeux, la politique climatique européenne complique encore la donne."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-073",
+      "source": {
+        "source_id": "de_tijd",
+        "publisher": "De Tijd",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Mike Love, zanger van de Beach Boys, is overleden",
+        "url": "https://www.tijd.be/r/t/1/id/10707448",
+        "published_at": "2026-11-29T07:20:54Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl",
+        "geography": "Belgique",
+        "summary_from_source": "Mike Love, medeoprichter en zanger van de Amerikaanse rockband Beach Boys, is zaterdag overleden op 85-jarige leeftijd. Love schreef wereldhits als ‘Good Vibrations’ en ‘California Girls’."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-074",
+      "source": {
+        "source_id": "la_libre",
+        "publisher": "La Libre Belgique",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "La Ville de Charleroi a mouillé le maillot pour “draguer” les organisateurs du festival Esperanzah!",
+        "url": "https://www.lalibre.be/belgique/politique-belge/2026/11/29/la-ville-de-charleroi-a-mouille-le-maillot-pour-draguer-les-organisateurs-du-festival-esperanzah-BN5YXMG6TNHQNGHP6SR67I4BRQ/",
+        "published_at": "2026-11-29T07:07:14Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Belgique",
+        "summary_from_source": "Une convergence de valeur, un accueil chaleureux et un lieu unique, le parc Nelson Mandela du château de Monceau a été préféré à un site louviérois...."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-075",
+      "source": {
+        "source_id": "lavenir",
+        "publisher": "L'Avenir",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Alerte jaune aux conditions glissantes de l'IRM pour plusieurs provinces ce dimanche",
+        "url": "https://www.lavenir.net/actu/belgique/2026/11/29/alerte-jaune-aux-conditions-glissantes-de-lirm-pour-plusieurs-provinces-ce-dimanche-W723ZVSC6NDLJNCGEMYAPAX4BE/",
+        "published_at": "2026-11-29T06:42:54Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Wallonie",
+        "summary_from_source": "Voici les prévisions météo de l'Institut royal météorologique (IRM) pour ce dimanche 29 novembre 2026...."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-076",
+      "source": {
+        "source_id": "de_tijd",
+        "publisher": "De Tijd",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Recept: toast met ham, kaas en silky eggs",
+        "url": "https://www.tijd.be/r/t/1/id/10707095",
+        "published_at": "2026-11-29T05:45:12Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl",
+        "geography": "Belgique",
+        "summary_from_source": "Chef Senna Meloni van BOE restaurant in Antwerpen geeft ons haar recept voor toast met ham, kaas en silky eggs: een mix van Kantonees en westers comfortfood."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-077",
+      "source": {
+        "source_id": "lavenir",
+        "publisher": "L'Avenir",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Alcoolisé, il emprunte un véhicule de la Défense, un mort dépouillé, 20 ans pour déclarer une faillite: 13 histoires judiciaires insolites en Wallonie",
+        "url": "https://www.lavenir.net/actu/2026/11/29/alcoolise-il-emprunte-un-vehicule-de-la-defense-un-mort-depouille-20-ans-pour-declarer-une-faillite-13-histoires-judiciaires-insolites-en-wallonie-S47MNSD7RBBIVB3QNTHBFWWMDA/",
+        "published_at": "2026-11-29T05:00:00Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Wallonie",
+        "summary_from_source": "Voici un nouvel épisode, ce dimanche 27 novembre 2026, de notre traditionnelle sélection hebdomadaire d'histoires judiciaires sortant parfois de l'ordinaire en Wallonie...."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-078",
+      "source": {
+        "source_id": "tv_lux",
+        "publisher": "TV Lux",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "Partage dans le sommet de P1 entre Ochamps et la Houffaloise",
+        "url": "https://www.tvlux.be/actu/sport/football/partage-dans-le-sommet-de-p1-entre-ochamps-et-la-houffaloise_53252",
+        "published_at": "2026-11-29T00:09:00Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Wallonie",
+        "summary_from_source": "Pas de vainqueur lors du sommet entre les deux premiers de P1! Si la Houffaloise a été la première à trouver l'ouverture en première période, Ochamps est parvenu à revenir à égalité au cours du deuxième acte (1-1)."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-079",
+      "source": {
+        "source_id": "bruzz",
+        "publisher": "BRUZZ",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "Eurostar van en naar Brussel rijdt weer normaal",
+        "url": "https://www.bruzz.be/actua/mobiliteit/hogesnelheidsspoorlijn-tussen-brussel-en-franse-grens-onderbroken-na-persoonsongeval-2026-11-28",
+        "published_at": "2026-11-28T18:40:21Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl|fr|en",
+        "geography": "Bruxelles",
+        "summary_from_source": "De spoorlijn voor hogesnelheidstreinen tussen Brussel en de Franse grens is zaterdag in beide richtingen voor onbepaalde duur onderbroken. Dat heeft spoornetbeheerder Infrabel meegedeeld."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-080",
+      "source": {
+        "source_id": "tv_lux",
+        "publisher": "TV Lux",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "Nouvellement constituée en asbl, la \"Commission culturelle d'Attert\" donne vie à l'espace culturel Saint-Etienne",
+        "url": "https://www.tvlux.be/actu/culture/nouvellement-constituee-en-asbl-la-commission-culturelle-d-attert-donne-vie-a-l-espace-culturel-saint-etienne_53238",
+        "published_at": "2026-11-28T17:30:00Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Wallonie",
+        "summary_from_source": "Derrière leur président Patrick Rausch, une quinzaine d'habitants d'Attert ont constitué la nouvelle asbl \"Commission Culturelle d'Attert\". Dans la foulée de la rénovation de l'église Saint-Etienne, un des plus vieil édifice communal, la nouvelle équipe lance un premier concert de musique..."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-081",
+      "source": {
+        "source_id": "bruzz",
+        "publisher": "BRUZZ",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "Actie tegen bontverkoop voor Brusselse winkels van Dior en Louis Vuitton",
+        "url": "https://www.bruzz.be/actua/samenleving/actie-tegen-bontverkoop-voor-brusselse-winkels-van-dior-en-louis-vuitton-2026-11-28",
+        "published_at": "2026-11-28T16:37:59Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl|fr|en",
+        "geography": "Bruxelles",
+        "summary_from_source": "Een dertigtal actievoerders hebben zaterdag gedemonstreerd voor de winkels van Dior en Louis Vuitton in de Waterloolaan in Brussel. Ze willen dat die luxemerken stoppen met het verkopen van bont."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-082",
+      "source": {
+        "source_id": "de_standaard",
+        "publisher": "De Standaard",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Verwarring over hacking recyclageparken: datalek blijkt groter dan gedacht, “minstens 120 gemeenten” getroffen",
+        "url": "https://www.standaard.be/binnenland/verwarring-over-hacking-recyclageparken-datalek-blijkt-groter-dan-gedacht-minstens-120-gemeenten-getroffen/165250570.html",
+        "published_at": "2026-11-28T16:18:37Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl",
+        "geography": "Belgique",
+        "summary_from_source": "Het datalek bij een softwareleverancier van recyclageparken blijkt groter dan gedacht. Verschillende gemeenten maken zich zorgen, omdat ze niet weten of ze getroffen zijn."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-083",
+      "source": {
+        "source_id": "tv_lux",
+        "publisher": "TV Lux",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "open",
+        "title": "Une parade lumineuse pour ouvrir les festivités de fin d'année à Arlon",
+        "url": "https://www.tvlux.be/actu/info/folklore/une-parade-lumineuse-pour-ouvrir-les-festivites-de-fin-d-annee-a-arlon_53249",
+        "published_at": "2026-11-28T16:10:00Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "fr",
+        "geography": "Wallonie",
+        "summary_from_source": "Les rues du centre-ville d’Arlon étaient noires de monde vendredi soir pour la première édition de la parade lumineuse. Une septantaine de participants ont pris part à ce cortège inédit dans le chef-lieu, qui marque le coup d’envoi des festivités de fin d’année"
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-084",
+      "source": {
+        "source_id": "de_standaard",
+        "publisher": "De Standaard",
+        "source_class": "news_media",
+        "source_role": "editorial_media",
+        "access_model": "mixed_paywall",
+        "title": "Geen belastingen en eigen rechtbank: Belgische cryptomiljardair stap dichter bij ministaatje op Caraïbisch eiland",
+        "url": "https://www.standaard.be/binnenland/geen-belastingen-en-eigen-rechtbank-belgische-cryptomiljardair-stap-dichter-bij-ministaatje-op-carabisch-eiland/165250641.html",
+        "published_at": "2026-11-28T15:01:01Z",
+        "source_published_at": null,
+        "event_at": null,
+        "date_status": "",
+        "first_seen_at": "2026-11-29T14:03:39.598763Z",
+        "language": "nl",
+        "geography": "Belgique",
+        "summary_from_source": "Olivier Janssens, een Belgische cryptomiljardair, heeft een akkoord bereikt met de regering van het Caraïbische Saint Kitts en Nevis over de oprichting van zijn libertaire vrijstaat ‘Destiny’. Maandag moet het parlement zich over de plannen uitspreken."
+      },
+      "radar_selected": false,
+      "primary_source_candidate": false,
+      "agenda_candidate": false,
+      "radar_section": {
+        "id": "",
+        "label": ""
+      },
+      "radar_signals": [],
+      "lexically_related_sources": []
+    },
+    {
+      "candidate_id": "candidate-085",
       "source": {
         "source_id": "la_libre",
         "publisher": "La Libre Belgique",
@@ -1452,7 +2948,7 @@ Contraintes de contenu :
       "lexically_related_sources": []
     },
     {
-      "candidate_id": "candidate-035",
+      "candidate_id": "candidate-086",
       "source": {
         "source_id": "de_standaard",
         "publisher": "De Standaard",
@@ -1481,500 +2977,7 @@ Contraintes de contenu :
       "lexically_related_sources": []
     },
     {
-      "candidate_id": "candidate-036",
-      "source": {
-        "source_id": "dhnet",
-        "publisher": "DH Les Sports+",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Panthère noire en liberté, ceinture de chasteté et fillette dans la machine à laver: les interventions les plus insolites des pompiers bruxellois",
-        "url": "https://www.dhnet.be/actu/belgique/2026/11/28/panthere-noire-en-liberte-ceinture-de-chastete-et-fillette-dans-la-machine-a-laver-les-interventions-les-plus-insolites-des-pompiers-bruxellois-YSLL6TIBARD4ZI7LQLX3YSASHI/",
-        "published_at": "2026-11-28T13:02:50Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Au cours de sa carrière, Walter Derieuw, porte-parole des pompiers bruxellois, a vu défiler des situations parfois improbables...."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-037",
-      "source": {
-        "source_id": "lecho",
-        "publisher": "L'Echo",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "À Liege Airport, il y a une vie après l'e-commerce",
-        "url": "https://www.lecho.be/r/t/1/id/10707173",
-        "published_at": "2026-11-28T13:01:15Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "L'écosystème de Liege Airport, premier aéroport e-commerce d'Europe, tente de faire de la crise des petits colis une opportunité d'avenir."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-038",
-      "source": {
-        "source_id": "dhnet",
-        "publisher": "DH Les Sports+",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "L'IRM émet une alerte jaune aux conditions glissantes pour plusieurs provinces",
-        "url": "https://www.dhnet.be/actu/belgique/2026/11/28/lirm-emet-une-alerte-jaune-aux-conditions-glissantes-pour-plusieurs-provinces-FCR3BLCAB5CLRBIFRROOPLMUGU/",
-        "published_at": "2026-11-28T13:00:43Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Une alerte jaune aux conditions glissantes a été émise par l'Institut royal météorologique concernant la journée de dimanche...."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-039",
-      "source": {
-        "source_id": "de_tijd",
-        "publisher": "De Tijd",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Van gele schoolbussen tot de datingscene: dit zijn de kansen op Wall Street",
-        "url": "https://www.tijd.be/r/t/1/id/10706449",
-        "published_at": "2026-11-28T13:00:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "De Amerikaanse beurs is meer dan technologieaandelen alleen. Welke kansen liggen er nog op Wall Street? De Belegger zocht het uit voor de bezoekers van Finance Avenue, de grote geldbeurs van De Tijd en De Belegger."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-040",
-      "source": {
-        "source_id": "brf_news",
-        "publisher": "BRF Nachrichten",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Falsche Etiketten auf Coca-Cola Zero Sugar",
-        "url": "https://brf.be/national/2129501/",
-        "published_at": "2026-11-28T12:57:29Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "de",
-        "geography": "Communauté germanophone",
-        "summary_from_source": "Coca-Cola warnt vor falsch etikettierten Flaschen der Sorte Zero Sugar. Betroffen sind Packungen mit zwölf Flaschen zu 250 Milliliter oder sechs Flaschen zu 500 Milliliter. Auf den Flaschen steht fälschlicherweise klassische Coca-Cola, enthalten ist aber die zuckerfreie Variante mit Süßungsmitteln. Besonders vorsichtig sein müssen Menschen mit einer seltenen Stoffwechselkrankheit, bei der der Körper bestimmte Eiweißbausteine […]"
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-041",
-      "source": {
-        "source_id": "de_morgen",
-        "publisher": "De Morgen",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Live - Rousseau verdedigt felbesproken persconferentie in mail naar achterban: ‘Vergadering met mijn collega-voorzitters was unbelievable’",
-        "url": "https://www.demorgen.be/snelnieuws/live-rousseau-verdedigt-felbesproken-persconferentie-in-mail-aan-achterban-vergadering-met-mijn-collega-voorzitters-was-unbelievable~bf7e76f4/",
-        "published_at": "2026-11-28T12:54:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": ""
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-042",
-      "source": {
-        "source_id": "brf_news",
-        "publisher": "BRF Nachrichten",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Frankreich: Durchsuchung in Parteizentrale des Rassemblement National",
-        "url": "https://brf.be/international/2129497/",
-        "published_at": "2026-11-28T12:47:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "de",
-        "geography": "Communauté germanophone",
-        "summary_from_source": "In Frankreich haben Ermittler das Büro des Wahlprogramm-Koordinators von Marine Le Pens Partei Rassemblement National durchsucht. Auch seine Wohnung wurde kontrolliert. Der Mitarbeiter steht im Verdacht, vertrauliche Informationen aus dem Innenministerium erhalten zu haben. Die Staatsanwaltschaft ermittelt wegen des möglichen Verrats von Dienst- und Ermittlungsgeheimnissen. Die Durchsuchungen fanden bereits am 9. November statt. Le Pen […]"
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-043",
-      "source": {
-        "source_id": "brf_news",
-        "publisher": "BRF Nachrichten",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "VAR-Ausfall in Dour: Ein Armutszeugnis für die Liga",
-        "url": "https://brf.be/regional/2129491/",
-        "published_at": "2026-11-28T12:41:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "de",
-        "geography": "Communauté germanophone",
-        "summary_from_source": "Der VAR soll den Fußball gerechter machen. In Belgiens zweiter Liga fehlt das Geld für einen flächendeckenden Einsatz wie in der ersten Liga. Also setzt die Challenger Pro League auf eine Hybridlösung mit Challenges. Die Idee ist sinnvoll. Dass am Freitagabend in Dour überhaupt keine Videoüberprüfung möglich war, ist auf diesem Niveau trotzdem ein absolutes […]"
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-044",
-      "source": {
-        "source_id": "de_morgen",
-        "publisher": "De Morgen",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Rusland wil delen van beelden van Oekraïense droneaanvallen illegaal maken, celstraffen tot 5 jaar",
-        "url": "https://www.demorgen.be/snelnieuws/rusland-wil-delen-van-beelden-van-oekraiense-droneaanvallen-illegaal-maken-celstraffen-tot-5-jaar~b088d406/",
-        "published_at": "2026-11-28T12:40:11Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": ""
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-045",
-      "source": {
-        "source_id": "lecho",
-        "publisher": "L'Echo",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "L'agence S&P menace de dégrader la note de la France, qui est entrée en récession",
-        "url": "https://www.lecho.be/r/t/1/id/10707428",
-        "published_at": "2026-11-28T12:29:31Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "La dette continue de menacer le rating de la France. Ce vendredi, S&P a maintenu sa note A+, mais a abaissé la perspective de stable à négative. Dans le même temps, l'économie française est entrée en récession."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-046",
-      "source": {
-        "source_id": "rtbf_info",
-        "publisher": "RTBF Info",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Environ 4,4% d'indexation automatique en janvier: comment l'indexation plafonnée s'appliquera à votre salaire?",
-        "url": "https://www.rtbf.be/article/environ-4-4-d-indexation-automatique-en-janvier-comment-l-indexation-plafonnee-s-appliquera-a-votre-salaire-11822159",
-        "published_at": "2026-11-28T12:12:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Wallonie|Bruxelles",
-        "summary_from_source": "La prochaine indexation automatique des salaires prévue pour le 1er janvier prochain sera plafonnée pour la première fois..."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-047",
-      "source": {
-        "source_id": "lecho",
-        "publisher": "L'Echo",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Finance Avenue: \"Il faut déconstruire l'idée que devenir propriétaire est le signe de la réussite financière\"",
-        "url": "https://www.lecho.be/r/t/1/id/10707297",
-        "published_at": "2026-11-28T12:07:26Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "L'important n'est pas de savoir si vous remboursez un crédit ou si vous payez un loyer. Il faut comparer quel patrimoine net vous parviendrez à constituer si vous achetez ou si vous rester locataire."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-048",
-      "source": {
-        "source_id": "de_morgen",
-        "publisher": "De Morgen",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Belgische cryptomiljardair Olivier Janssens (47) bereikt akkoord over ministaat zonder belastingen in Caraïben",
-        "url": "https://www.demorgen.be/snelnieuws/belgische-cryptomiljardair-olivier-janssens-47-bereikt-akkoord-over-ministaat-zonder-belastingen-in-caraiben~bc341c8c7/",
-        "published_at": "2026-11-28T12:07:24Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": ""
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-049",
-      "source": {
-        "source_id": "dhnet",
-        "publisher": "DH Les Sports+",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Bagarre entre voisins à Houdeng-Goegnies: Deux hommes acquittés faute de témoin objectif, “chacun dit s’être défendu”",
-        "url": "https://www.dhnet.be/regions/centre/2026/11/26/bagarre-entre-voisins-a-houdeng-goegnies-deux-hommes-acquittes-faute-de-temoin-objectif-chacun-dit-setre-defendu-C76QJSF5FFEYDNL6AQUC7XPKK4/",
-        "published_at": "2026-11-28T12:01:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Un accrochage entre deux voitures avait dégénéré en bagarre. Devant le tribunal correctionnel de Mons, chacun a affirmé avoir été agressé par l’autre. Le tribunal n’a pas pu départager leurs versions...."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-050",
-      "source": {
-        "source_id": "brf_news",
-        "publisher": "BRF Nachrichten",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Neue Panda-Dame im Tierpark Pairi Daiza angekommen",
-        "url": "https://brf.be/national/2129485/",
-        "published_at": "2026-11-28T11:59:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "de",
-        "geography": "Communauté germanophone",
-        "summary_from_source": "Im Tierpark Pairi Daiza in Brugelette ist eine neue Riesenpanda-Dame angekommen. Ran Ran ist neun Jahre alt und stammt aus der chinesischen Provinz Sichuan. Das Weibchen wiegt rund 110 Kilogramm. Ihr Name, Ran Ran, steht für Sanftheit und Zärtlichkeit, aber auch für Wachstum und Entfaltung. Nach Angaben ihrer chinesischen Pfleger ist Ran Ran eher ruhig, […]"
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-051",
-      "source": {
-        "source_id": "de_tijd",
-        "publisher": "De Tijd",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Opnieuw kapseist regionale bank in VS: United Fidelity failliet",
-        "url": "https://www.tijd.be/r/t/1/id/10707427",
-        "published_at": "2026-11-28T11:50:57Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "Amerikaanse toezichthouders hebben de regionale bank United Fidelity gesloten, omdat die niet langer aan haar financiële verplichtingen kon voldoen. Met de val kennen de Verenigde Staten het grootste bankfaillissement in ruim twee jaar."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-052",
-      "source": {
-        "source_id": "bruzz",
-        "publisher": "BRUZZ",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Politie zoekt 68-jarige Brusselaar Rafik Hafoud: 'Kan verward overkomen'",
-        "url": "https://www.bruzz.be/actua/samenleving/politie-zoekt-68-jarige-brusselaar-rafik-hafoud-kan-verward-overkomen-2026-11-28",
-        "published_at": "2026-11-28T11:44:41Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl|fr|en",
-        "geography": "Bruxelles",
-        "summary_from_source": "De federale politie heeft op vraag van het parket een opsporingsbericht verspreid naar Rafik Hafoud. De 68-jarige man werd voor het laatst gezien op vrijdag 27 november rond 16.40 uur."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-053",
+      "candidate_id": "candidate-087",
       "source": {
         "source_id": "tv_lux",
         "publisher": "TV Lux",
@@ -2003,7 +3006,7 @@ Contraintes de contenu :
       "lexically_related_sources": []
     },
     {
-      "candidate_id": "candidate-054",
+      "candidate_id": "candidate-088",
       "source": {
         "source_id": "la_libre",
         "publisher": "La Libre Belgique",
@@ -2032,94 +3035,7 @@ Contraintes de contenu :
       "lexically_related_sources": []
     },
     {
-      "candidate_id": "candidate-055",
-      "source": {
-        "source_id": "brf_news",
-        "publisher": "BRF Nachrichten",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Ärzte ohne Grenzen: Gaza-Helfer getötet - Israel: \"Terroristen\"",
-        "url": "https://brf.be/international/2129482/",
-        "published_at": "2026-11-28T11:34:34Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "de",
-        "geography": "Communauté germanophone",
-        "summary_from_source": "Die israelische Armee hat bei einem Angriff im Gazastreifen zwei Mitarbeiter der Hilfsorganisation Ärzte ohne Grenzen getötet. Nach Angaben des Militärs habe es sich bei ihnen um \"Terroristen\" der islamistischen Hamas gehandelt, die als Sicherheitskräfte in einer Klinik gearbeitet hätten. Ärzte ohne Grenzen reagierte auf der Plattform X \"zutiefst erschüttert und empört\". Laut Ärzte ohne […]"
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-056",
-      "source": {
-        "source_id": "bruzz",
-        "publisher": "BRUZZ",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Nederlands dj-fenomeen KI/KI speelt zaterdag vijf uur durende set in Gare Maritime",
-        "url": "https://www.bruzz.be/select/events-festivals/nederlands-dj-fenomeen-kiki-speelt-zaterdag-vijf-uur-durende-set-gare-maritime-2026-11-28",
-        "published_at": "2026-11-28T11:29:21Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl|fr|en",
-        "geography": "Bruxelles",
-        "summary_from_source": "Zaterdag staat het Nederlandse dj-fenomeen KI/KI in Gare Maritime in Brussel voor een vijf uur durende dj-set."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-057",
-      "source": {
-        "source_id": "rtbf_info",
-        "publisher": "RTBF Info",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Le panda géant Ran Ran a atterri à Brussels Airport, direction Pairi Daiza",
-        "url": "https://www.rtbf.be/article/le-panda-geant-ran-ran-a-atterri-a-brussels-airport-direction-pairi-daiza-11822560",
-        "published_at": "2026-11-28T11:19:29Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Wallonie|Bruxelles",
-        "summary_from_source": "Ran Ran est arrivée en Belgique. La panda géante, née le 31 mai 2017, a atterri ce samedi 28 novembre vers 12h30 à..."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-058",
+      "candidate_id": "candidate-089",
       "source": {
         "source_id": "het_nieuwsblad",
         "publisher": "Het Nieuwsblad",
@@ -2145,43 +3061,14 @@ Contraintes de contenu :
         "label": "Politiques publiques et société"
       },
       "radar_signals": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "impact concret pour la population"
       ],
       "lexically_related_sources": []
     },
     {
-      "candidate_id": "candidate-059",
-      "source": {
-        "source_id": "dhnet",
-        "publisher": "DH Les Sports+",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Nouvelle polémique pour le \"Canon français\": un banquet à Biarritz tourne au vinaigre, des grenades lacrymogènes tirées par la police (VIDEO)",
-        "url": "https://www.dhnet.be/actu/monde/2026/11/28/nouvelle-polemique-pour-le-canon-francais-un-banquet-a-biarritz-tourne-au-vinaigre-des-grenades-lacrymogenes-tirees-par-la-police-video-ZVUGLXAPFJGLNBET3KM7MOK2QM/",
-        "published_at": "2026-11-28T11:16:57Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Des échauffourées ont mis aux prises samedi à Biarritz opposants et participants à un banquet du Canon français, événement cofinancé par le milliardaire ultraconservateur Pierre-Édouard Stérin, poussant les forces de l'ordre à intervenir avec des grenades lacrymogènes, ont constaté des journalistes de l'AFP...."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-060",
+      "candidate_id": "candidate-090",
       "source": {
         "source_id": "de_tijd",
         "publisher": "De Tijd",
@@ -2207,130 +3094,14 @@ Contraintes de contenu :
         "label": "Économie, emploi et consommateurs"
       },
       "radar_signals": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population",
         "changement, alerte ou échéance"
       ],
       "lexically_related_sources": []
     },
     {
-      "candidate_id": "candidate-061",
-      "source": {
-        "source_id": "rtbf_info",
-        "publisher": "RTBF Info",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Chantier du data center interrompu à Aiseau-Presles: Google se justifie",
-        "url": "https://www.rtbf.be/article/chantier-du-data-center-interrompu-a-aiseau-presles-google-se-justifie-11822574",
-        "published_at": "2026-11-28T11:01:13Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Wallonie|Bruxelles",
-        "summary_from_source": "La première réaction était laconique: \"nous nous engageons à entretenir un dialogue ouvert et collaboratif avec le..."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-062",
-      "source": {
-        "source_id": "de_morgen",
-        "publisher": "De Morgen",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Jeugdwielrenner Robrecht Viaene op intensieve zorg na ongeval op training in Spanje: ‘Herinner me niets meer’",
-        "url": "https://www.demorgen.be/snelnieuws/jeugdwielrenner-robrecht-viaene-op-intensieve-zorg-na-ongeval-op-training-in-spanje-herinner-me-niets-meer~b16c6c3f/",
-        "published_at": "2026-11-28T11:00:56Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": ""
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-063",
-      "source": {
-        "source_id": "dhnet",
-        "publisher": "DH Les Sports+",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Départs de feu à Pepinster et à Theux: les pompiers mobilisés cette nuit",
-        "url": "https://www.dhnet.be/regions/liege/2026/11/28/departs-de-feu-a-pepinster-et-a-theux-les-pompiers-mobilises-cette-nuit-IYMJWFUQZFDFNEUSFDHWC5W62Y/",
-        "published_at": "2026-11-28T11:00:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Deux interventions des pompiers ont été signalées hier soir pour des départs de feu à Pepinster et à Theux...."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-064",
-      "source": {
-        "source_id": "de_morgen",
-        "publisher": "De Morgen",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Google legt werf in Farciennes stil in afwachting van controle: ‘Onze vergunningen staan niet ter discussie’",
-        "url": "https://www.demorgen.be/snelnieuws/google-legt-werf-in-farciennes-stil-in-afwachting-van-controle-onze-vergunningen-staan-niet-ter-discussie~bb5b553a/",
-        "published_at": "2026-11-28T10:33:32Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": ""
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-065",
+      "candidate_id": "candidate-091",
       "source": {
         "source_id": "tv_lux",
         "publisher": "TV Lux",
@@ -2346,7 +3117,7 @@ Contraintes de contenu :
         "first_seen_at": "2026-11-28T14:01:28.110689Z",
         "language": "fr",
         "geography": "Wallonie",
-        "summary_from_source": "De la piscine de Saint-Hubert aux championnats du monde de sauvetage. À 16 ans, Tiane Dom vient de s'envoler pour l'Afrique du Sud avec la déléguation belge. Quelques jours avant son départ, nous l'avons rencontrée au bord du bassin borquin, là où tout à commencer."
+        "summary_from_source": "De la piscine de Saint-Hubert aux championnats du monde de sauvetage. À 16 ans, Tiane Dom vient de s'envoler pour l'Afrique du Sud avec la déléguation belge. Quelques jours avant son départ, nous l'avons rencontrée au bord du bassin borquin, là où tout a commencé."
       },
       "radar_selected": false,
       "primary_source_candidate": false,
@@ -2359,158 +3130,7 @@ Contraintes de contenu :
       "lexically_related_sources": []
     },
     {
-      "candidate_id": "candidate-066",
-      "source": {
-        "source_id": "lecho",
-        "publisher": "L'Echo",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Faut-il encore investir en immobilier en 2027? \"C'est dans le creux de la vague qu'il y a les meilleures opportunités\"",
-        "url": "https://www.lecho.be/r/t/1/id/10707295",
-        "published_at": "2026-11-28T09:49:11Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "L'investisseur sélectif, aguerri et un peu opportuniste peut tirer son épingle du jeu sur le marché actuel, malgré les facteurs qui pèsent sur sa rentabilité. Les biens à rénover présentent les meilleurs opportunités."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-067",
-      "source": {
-        "source_id": "lecho",
-        "publisher": "L'Echo",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Un protocole d'accord social approuvé par les travailleurs d'UPS, les blocages levés",
-        "url": "https://www.lecho.be/r/t/1/id/10707420",
-        "published_at": "2026-11-28T09:35:33Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "La direction d'UPS et les syndicats ont trouvé un accord permettant de lever les blocages qui entravaient les activités de l'entreprise postale depuis 8 jours. Peu d'emplois sur les 525 menacés sont sauvés."
-      },
-      "radar_selected": true,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "economy",
-        "label": "Économie, emploi et consommateurs"
-      },
-      "radar_signals": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-068",
-      "source": {
-        "source_id": "bruzz",
-        "publisher": "BRUZZ",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Op hetarchief.be staan 25.000 tv-fragmenten: ook eerste uitzendingen van BRUZZ online",
-        "url": "https://www.bruzz.be/actua/samenleving/op-hetarchiefbe-staan-25000-tv-fragmenten-ook-eerste-uitzendingen-van-bruzz-online-2026-11-28",
-        "published_at": "2026-11-28T09:32:31Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl|fr|en",
-        "geography": "Bruxelles",
-        "summary_from_source": "De archiefinstelling meemoo lanceerde in samenwerking met 26 organisaties de nieuwe website hetarchief.be. Op de website staan 25.000 historische tv-fragmenten."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-069",
-      "source": {
-        "source_id": "rtbf_info",
-        "publisher": "RTBF Info",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Un protocole d'accord social approuvé par les travailleurs d'UPS, les colis bloqués vont être libérés",
-        "url": "https://www.rtbf.be/article/un-protocole-d-accord-social-approuve-par-les-travailleurs-d-ups-les-colis-bloques-vont-etre-liberes-11822569",
-        "published_at": "2026-11-28T09:15:16Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Wallonie|Bruxelles",
-        "summary_from_source": "Les travailleurs et la direction de l'entreprise de courrier UPS se sont accordés sur un protocole d'accord social vendredi..."
-      },
-      "radar_selected": true,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "economy",
-        "label": "Économie, emploi et consommateurs"
-      },
-      "radar_signals": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-070",
-      "source": {
-        "source_id": "bruzz",
-        "publisher": "BRUZZ",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Van Ghana tot Polen: bij Deli Monde komen wereldkeukens samen aan tafel",
-        "url": "https://www.bruzz.be/select/resto-bar/van-ghana-tot-polen-bij-deli-monde-komen-wereldkeukens-samen-aan-tafel-2026-11-28",
-        "published_at": "2026-11-28T08:30:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl|fr|en",
-        "geography": "Bruxelles",
-        "summary_from_source": "Op een steenworp van Kanal vind je een eenvoudig eethuis zonder franjes. Wereldkeuken, vriendelijke bediening en een buffet tegen zachte prijzen."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-071",
+      "candidate_id": "candidate-092",
       "source": {
         "source_id": "vrt_nws",
         "publisher": "VRT NWS",
@@ -2536,72 +3156,14 @@ Contraintes de contenu :
         "label": "Économie, emploi et consommateurs"
       },
       "radar_signals": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "impact concret pour la population"
       ],
       "lexically_related_sources": []
     },
     {
-      "candidate_id": "candidate-072",
-      "source": {
-        "source_id": "tv_lux",
-        "publisher": "TV Lux",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "L’Archive de la rédaction: en 1999, Arlon accueillait pour la première fois une patinoire.",
-        "url": "https://www.tvlux.be/actu/info/l-archive/l-archive-de-la-redaction-en-1999-arlon-accueillait-pour-la-premiere-fois-une-patinoire_53228",
-        "published_at": "2026-11-28T08:04:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Wallonie",
-        "summary_from_source": "Depuis ce vendredi 27 novembre et jusqu’au 3 janvier, la patinoire fait son grand retour sur la place Léopold à Arlon. Un rendez-vous hivernal désormais bien ancré dans les habitudes des habitants du chef-lieu. Pour l’occasion, l’Archive de la rédaction nous replonge dans un reportage réalisé..."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-073",
-      "source": {
-        "source_id": "lavenir",
-        "publisher": "L'Avenir",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Le repos dominical peut-il résister à l'appétit du capitalisme? \"Ce jour est un temps particulièrement attractif pour la consommation\"",
-        "url": "https://www.lavenir.net/actu/belgique/politique/2026/11/28/le-repos-dominical-peut-il-resister-a-lappetit-du-capitalisme-ce-jour-est-un-temps-particulierement-attractif-pour-la-consommation-Q3SP5FAKEVAADMNZYOJ76LQDJE/",
-        "published_at": "2026-11-28T08:01:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Wallonie",
-        "summary_from_source": "Portées par la concurrence entre enseignes, l'évolution des modes de vie et l'essor du commerce en ligne, les ouvertures dominicales se multiplient. Derrière cette course à la disponibilité se dessine une transformation plus profonde de notre rapport au temps et à la consommation...."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-074",
+      "candidate_id": "candidate-093",
       "source": {
         "source_id": "ecb",
         "publisher": "Banque centrale européenne",
@@ -2619,42 +3181,10 @@ Contraintes de contenu :
         "geography": "Union européenne",
         "summary_from_source": ""
       },
-      "radar_selected": true,
+      "radar_selected": false,
       "primary_source_candidate": true,
       "agenda_candidate": false,
       "radar_section": {
-        "id": "economy",
-        "label": "Économie, emploi et consommateurs"
-      },
-      "radar_signals": [
-        "producteur institutionnel ou collectif identifié",
-        "publié depuis moins de 12 heures"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-075",
-      "source": {
-        "source_id": "tv_lux",
-        "publisher": "TV Lux",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Bruno Dupont ouvre les portes de son univers à Florenville",
-        "url": "https://www.tvlux.be/actu/culture/exposition/bruno-dupont-ouvre-les-portes-de-son-univers-a-florenville_53241",
-        "published_at": "2026-11-28T08:00:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Wallonie",
-        "summary_from_source": "A partir de ce 27 novembre et jusqu’au 20 décembre, Bruno Dupont présente une nouvelle exposition dans sa galerie Ah?Oh!Art à Florenville. L’exposition présente notamment de nouvelles toiles de l’artiste réalisées lors d’une résidence en France, ainsi que des illustrations et créations..."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
         "id": "",
         "label": ""
       },
@@ -2662,36 +3192,7 @@ Contraintes de contenu :
       "lexically_related_sources": []
     },
     {
-      "candidate_id": "candidate-076",
-      "source": {
-        "source_id": "la_libre",
-        "publisher": "La Libre Belgique",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Importantes perturbations sur le ring d'Anvers ce week-end: voici les fermetures et déviations prévues",
-        "url": "https://www.lalibre.be/belgique/mobilite/2026/11/28/importantes-perturbations-sur-le-ring-danvers-ce-week-end-voici-les-fermetures-et-deviations-prevues-SBJMXXBKVNH73FTL5DCSVHEAFU/",
-        "published_at": "2026-11-28T07:45:35Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Les échangeurs de l'E19 et de l'A12 depuis les Pays-Bas seront tour à tour fermés...."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-077",
+      "candidate_id": "candidate-094",
       "source": {
         "source_id": "vrt_nws",
         "publisher": "VRT NWS",
@@ -2717,14 +3218,14 @@ Contraintes de contenu :
         "label": "Politiques publiques et société"
       },
       "radar_signals": [
-        "publié depuis moins de 12 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population",
         "contrôle, droits ou responsabilité publique"
       ],
       "lexically_related_sources": []
     },
     {
-      "candidate_id": "candidate-078",
+      "candidate_id": "candidate-095",
       "source": {
         "source_id": "rtbf_info",
         "publisher": "RTBF Info",
@@ -2750,130 +3251,14 @@ Contraintes de contenu :
         "label": "Politiques publiques et société"
       },
       "radar_signals": [
-        "publié depuis moins de 12 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "changement, alerte ou échéance"
       ],
       "lexically_related_sources": []
     },
     {
-      "candidate_id": "candidate-079",
-      "source": {
-        "source_id": "la_libre",
-        "publisher": "La Libre Belgique",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Retour au travail des malades de longue durée: de fortes disparités entre les Régions, laquelle s'en sort le mieux?",
-        "url": "https://www.lalibre.be/belgique/societe/2026/11/28/retour-au-travail-des-malades-de-longue-duree-de-fortes-disparites-entre-les-regions-laquelle-sen-sort-le-mieux-PTELIVXEPBAAFENFVXLBLTSK2M/",
-        "published_at": "2026-11-28T06:55:36Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Le système semble donner de meilleurs résultats en Flandre...."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-080",
-      "source": {
-        "source_id": "la_libre",
-        "publisher": "La Libre Belgique",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "”Les gens doivent comprendre que si on ne prend pas ces mesures budgétaires désagréables, c’est la perspective grecque qui nous pend au nez”",
-        "url": "https://www.lalibre.be/belgique/politique-belge/2026/11/28/les-gens-doivent-comprendre-que-si-on-ne-prend-pas-ces-mesures-budgetaires-desagreables-cest-la-perspective-grecque-qui-nous-pend-au-nez-D2WHWHFQJNCSNO2KN7FT362YF4/",
-        "published_at": "2026-11-28T06:15:07Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Le vice-Premier ministre des Engagés, Maxime Prévot, défend les décisions impopulaires du gouvernement Arizona. Il estime aussi qu’il est possible d’assainir les finances publiques tout en améliorant le pouvoir d’achat des travailleurs...."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-081",
-      "source": {
-        "source_id": "lavenir",
-        "publisher": "L'Avenir",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "L’art peut-il nous réconcilier avec les pigeons?",
-        "url": "https://www.lavenir.net/actu/belgique/2026/11/28/lart-peut-il-nous-reconcilier-avec-les-pigeons-VFHFH4TDDNFY5BUHWINFVVNITM/",
-        "published_at": "2026-11-28T06:00:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Wallonie",
-        "summary_from_source": "À Gand, là où d’autres les voient comme des nuisibles, l’artiste Ester met les pigeons au cœur de son travail et milite pour redonner une place à ces mal-aimés dans nos villes...."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-082",
-      "source": {
-        "source_id": "tv_lux",
-        "publisher": "TV Lux",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "L'ODT Martelange réussit ses débuts en division interprovinciale de futsal",
-        "url": "https://www.tvlux.be/actu/sport/futsal/l-odt-martelange-reussit-ses-debuts-en-division-interprovinciale-de-futsal_53248",
-        "published_at": "2026-11-28T06:00:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Wallonie",
-        "summary_from_source": "Après cinq saisons dans les championnats provinciaux, l'ODT Martelange vit sa première année en division interprovinciale. Les Ardoisiers se sont rapidement mis au niveau et figurent dans le top 5 de leur série d'IP3. Retour sur le début de saison encourageant de la bande d'Arthur Hausman."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-083",
+      "candidate_id": "candidate-096",
       "source": {
         "source_id": "apache",
         "publisher": "Apache",
@@ -2902,36 +3287,7 @@ Contraintes de contenu :
       "lexically_related_sources": []
     },
     {
-      "candidate_id": "candidate-084",
-      "source": {
-        "source_id": "lavenir",
-        "publisher": "L'Avenir",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "”Master Plan Proximité”: la Ville de Charleroi veut renforcer la présence des policiers de quartier en les libérant de tâches administratives",
-        "url": "https://www.lavenir.net/regions/charleroi/charleroi/2026/11/28/comment-charleroi-veut-renforcer-la-presence-des-policiers-de-quartier-en-les-liberant-de-taches-administratives-et-operationnelles-6U5DLYEXMNCCRJJTTLV6PX4FYA/",
-        "published_at": "2026-11-28T05:00:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Wallonie",
-        "summary_from_source": "Thomas Dermine a rencontré les agents de proximité des 5 districts de la zone de police. Objectif: améliorer le Master Plan Proximité de la zone...."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-085",
+      "candidate_id": "candidate-097",
       "source": {
         "source_id": "de_standaard",
         "publisher": "De Standaard",
@@ -2960,428 +3316,56 @@ Contraintes de contenu :
       "lexically_related_sources": []
     },
     {
-      "candidate_id": "candidate-086",
-      "source": {
-        "source_id": "de_standaard",
-        "publisher": "De Standaard",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Politiebaas Eric Snoeck: “Met al die hybride dreigingen, drones en spionage moet de politie zich wel heruitvinden”",
-        "url": "https://www.standaard.be/binnenland/politiebaas-eric-snoeck-met-al-die-hybride-dreigingen-drones-en-spionage-moet-de-politie-zich-wel-heruitvinden/165164417.html",
-        "published_at": "2026-11-27T22:59:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "“Er was ons met i-Police een droom beloofd, maar achteraf gezien zijn we veel energie, tijd en geld kwijt.” Het vorige project dat de politie meer bij de tijd moest brengen, werd een fiasco. Toch moet het moderner en efficiënter, zegt politiebaas Eric Snoeck. Ook als het gaat over de terugbetaling van medische kosten."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-087",
-      "source": {
-        "source_id": "de_standaard",
-        "publisher": "De Standaard",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Waarom kunnen Nederlandse vrouwen wél kiezen voor een ‘zelftest’ in plaats van een uitstrijkje?",
-        "url": "https://www.standaard.be/binnenland/waarom-kunnen-nederlandse-vrouwen-wel-kiezen-voor-een-zelftest-in-plaats-van-een-uitstrijkje/165099734.html",
-        "published_at": "2026-11-27T22:59:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "Een uitstrijkje met een stalen eendenbek door een arts om op baarmoederhalskanker te screenen óf zelf thuis een vaginaal staal afnemen. Nederland biedt vrouwen al even de keuze, ons land nog niet. Hoe komt dat? “Hiermee zijn we later, misschien zijn we wel eerst met een test op een urinestaal.”"
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-088",
-      "source": {
-        "source_id": "de_standaard",
-        "publisher": "De Standaard",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Ondanks rattenplaag krijgt Brussel internationale prijs voor datagedreven rattenbeleid",
-        "url": "https://www.standaard.be/binnenland/ondanks-rattenplaag-krijgt-brussel-internationale-prijs-voor-datagedreven-rattenbeleid/165234057.html",
-        "published_at": "2026-11-27T20:05:50Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "Brussel bestrijdt zijn rattenplaag op een innovatieve manier en heeft daarvoor een internationale prijs gewonnen. Slimme vallen monitoren het aantal dieren en verhinderen dat de ratten op straat sterven. Het project komt wel met een stevig prijskaartje."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-089",
-      "source": {
-        "source_id": "de_standaard",
-        "publisher": "De Standaard",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Inwoners van Beveren-Kruibeke-Zwijndrecht kiezen Terwaas als nieuwe gemeentenaam",
-        "url": "https://www.standaard.be/binnenland/inwoners-van-beveren-kruibeke-zwijndrecht-kiezen-terwaas-als-nieuwe-gemeentenaam/165238855.html",
-        "published_at": "2026-11-27T19:43:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "De inwoners van de Oost-Vlaamse fusiegemeente Beveren-Kruibeke-Zwijndrecht hebben Terwaas gekozen als nieuwe gemeentenaam."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-090",
-      "source": {
-        "source_id": "lavenir",
-        "publisher": "L'Avenir",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Fin des devoirs, pause midi allongée: des pistes pour repenser la journée scolaire... mais pas sous cette législature",
-        "url": "https://www.lavenir.net/actu/societe/2026/11/27/fin-des-devoirs-pause-midi-allongee-des-pistes-pour-repenser-la-journee-scolaire-mais-pas-sous-cette-legislature-M73OBQGKQJGRRGBFUGNRCMSU3Q/",
-        "published_at": "2026-11-27T17:49:41Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Wallonie",
-        "summary_from_source": "La Fondation Roi Baudouin a publié ce vendredi 27 novembre 2026 les résultats de son étude sur une réforme des rythmes scolaires journaliers en maternelle et en primaire. Mais ce ne sera pas pour cette législature, précise Valérie Glatigny...."
-      },
-      "radar_selected": true,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "politics",
-        "label": "Politiques publiques et société"
-      },
-      "radar_signals": [
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique",
-        "chiffres, étude ou évaluation"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-091",
-      "source": {
-        "source_id": "tv_lux",
-        "publisher": "TV Lux",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "La Dark romance modifie-t-elle la perception des relations amoureuses?",
-        "url": "https://www.tvlux.be/actu/info/jeunesse/la-dark-romance-modifie-t-elle-la-perception-des-relations-amoureuses_53246",
-        "published_at": "2026-11-27T17:30:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Wallonie",
-        "summary_from_source": "La Dark Romance est ce style littéraire qui dépeint les parts les plus sombres de relations amoureuses, où se mêlent violence, domination, emprise... A l'occasion de la semaine ruban blanc, le Plan de cohésion sociale de Bièvre propose une soirée rencontre avec Aymeric Guillaume, sexologue c..."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-092",
-      "source": {
-        "source_id": "mr_party",
-        "publisher": "Mouvement Réformateur",
-        "source_class": "political_party",
-        "source_role": "political_actor",
-        "access_model": "",
-        "title": "Violences faites aux femmes: des mots aux actes",
-        "url": "https://www.mr.be/actu/actualites-2/violences-faites-aux-femmes-des-mots-aux-actes-2157",
-        "published_at": "2026-11-27T16:55:53Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "À l’occasion de la Journée internationale pour l’élimination de la violence à l’égard des femmes, Viviane Teitelbaum, sénatrice MR, et Loubna Azghoud, cheffe de groupe MR au Parlement bruxellois, sign..."
-      },
-      "radar_selected": true,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "politics",
-        "label": "Politiques publiques et société"
-      },
-      "radar_signals": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type communiqués",
-        "publié depuis moins de 24 heures"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-093",
-      "source": {
-        "source_id": "mr_party",
-        "publisher": "Mouvement Réformateur",
-        "source_class": "political_party",
-        "source_role": "political_actor",
-        "access_model": "",
-        "title": "Moins de paperasse, plus de temps en classe: on l’a dit, on l’a fait!",
-        "url": "https://www.mr.be/actu/actualites-2/moins-de-paperasse-plus-de-temps-en-classe-on-l-a-dit-on-l-a-fait-2156",
-        "published_at": "2026-11-27T16:53:08Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Moins de formulaires à remplir, des outils plus simples et davantage de temps pour travailler au projet de l’école: la simplification administrative portée par Valérie Glatigny, et Jacqueline Galant..."
-      },
-      "radar_selected": true,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "politics",
-        "label": "Politiques publiques et société"
-      },
-      "radar_signals": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type communiqués",
-        "publié depuis moins de 24 heures"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-094",
-      "source": {
-        "source_id": "mr_party",
-        "publisher": "Mouvement Réformateur",
-        "source_class": "political_party",
-        "source_role": "political_actor",
-        "access_model": "",
-        "title": "Protection des consommateurs: David Clarinval renforce les droits des citoyens avec 17 nouvelles mesures",
-        "url": "https://www.mr.be/actu/actualites-2/protection-des-consommateurs-david-clarinval-renforce-les-droits-des-citoyens-avec-17-nouvelles-mesures-2155",
-        "published_at": "2026-11-27T16:42:35Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Mieux protéger les consommateurs contre les arnaques, renforcer la sécurité juridique de leurs contrats et leur garantir davantage de liberté de choix: la Chambre des représentants a adopté une série..."
-      },
-      "radar_selected": true,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "politics",
-        "label": "Politiques publiques et société"
-      },
-      "radar_signals": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type communiqués",
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-095",
-      "source": {
-        "source_id": "qu4tre",
-        "publisher": "Qu4tre",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Retour du covid: le point",
-        "url": "https://www.qu4tre.be/infos/retour-du-covid-le-point/2017824",
-        "published_at": "2026-11-27T14:51:07Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
-        "language": "fr",
-        "geography": "Wallonie",
-        "summary_from_source": "Les médecins constatent une hausse des états fébriles, liés à la grippe et au Covid-19. Une évolution jugée habituelle pour la saison, même si la présence du virus dans les eaux usées atteint un niveau très élevé et place la Belgique en code jaune. À l’approche de l’hiver, les pharmacies liégeoises constatent une augmentation des états fébriles et des symptômes grippaux chez leurs clients. Grippe saisonnière et Covid-19 circulent actuellement, tandis que la présence du coronavirus dans les eaux usées atteint un niveau élevé. Une situation qui n’a toutefois rien d’inhabituel pour une fin…"
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-096",
-      "source": {
-        "source_id": "sudinfo",
-        "publisher": "Sudinfo",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "C’est désormais officiel: les agents Securail sont autorisés à porter une matraque",
-        "url": "https://www.sudinfo.be/id1231961/article/2026-11-27/cest-desormais-officiel-les-agents-securail-sont-autorises-porter-une-matraque",
-        "published_at": "2026-11-27T14:38:03Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Wallonie|Bruxelles",
-        "summary_from_source": "Le Conseil des ministres a approuvé vendredi un renforcement de la coopération entre Securail et la police fédérale, avec un déploiement plus ciblé des patrouilles et l’équipement possible d’une matraque."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-097",
-      "source": {
-        "source_id": "sudinfo",
-        "publisher": "Sudinfo",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Le monde de la musique en deuil: Jean-Claude Vannier, compositeur de Serge Gainsbourg, est décédé",
-        "url": "https://www.sudinfo.be/id1231951/article/2026-11-27/le-monde-de-la-musique-en-deuil-jean-claude-vannier-compositeur-de-serge",
-        "published_at": "2026-11-27T14:19:25Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Wallonie|Bruxelles",
-        "summary_from_source": "Jean-Claude Vannier avait également travaillé avec Johnny Hallyday, Barbara, Michel Polnareff, Mike Brant, Brigitte Fontaine ou encore notre compatriote Maurane."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
       "candidate_id": "candidate-098",
       "source": {
-        "source_id": "dhnet",
-        "publisher": "DH Les Sports+",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Le gouvernement accorde un sursis aux aidants proches: “Il était hors de question de les pénaliser”",
-        "url": "https://www.dhnet.be/actu/belgique/2026/11/27/le-gouvernement-accorde-un-sursis-aux-aidants-proches-il-etait-hors-de-question-de-les-penaliser-ETLEVIAGNZC5JBNQHCGTQKIV6Y/",
-        "published_at": "2026-11-27T14:18:10Z",
+        "source_id": "walloon_parliament",
+        "publisher": "Parlement de Wallonie",
+        "source_class": "parliament",
+        "source_role": "official_public",
+        "access_model": "",
+        "title": "Commission des affaires générales, du budget, des relations internationales et du bien-être animal - 30/11/2026 10:00 - Salle de commission 8",
+        "url": "http://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc58.pdf",
+        "published_at": null,
         "source_published_at": null,
-        "event_at": null,
+        "event_at": "2026-11-30T09:00:00Z",
         "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
+        "first_seen_at": "2026-11-26T14:56:30.766639Z",
         "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Alors que la réforme du chômage prévoit de limiter les allocations dans le temps, les aidants proches bénéficient d’une exception...."
+        "geography": "Wallonie",
+        "summary_from_source": ""
       },
-      "radar_selected": true,
+      "radar_selected": false,
       "primary_source_candidate": false,
-      "agenda_candidate": false,
+      "agenda_candidate": true,
       "radar_section": {
-        "id": "politics",
-        "label": "Politiques publiques et société"
+        "id": "",
+        "label": ""
       },
-      "radar_signals": [
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
-      ],
+      "radar_signals": [],
       "lexically_related_sources": []
     },
     {
       "candidate_id": "candidate-099",
       "source": {
-        "source_id": "qu4tre",
-        "publisher": "Qu4tre",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Une Guide Home pour les chiens de l'asbl Entrevues",
-        "url": "https://www.qu4tre.be/infos/une-guide-home-pour-les-chiens-de-lasbl-entrevues/2017825",
-        "published_at": "2026-11-27T14:17:00Z",
+        "source_id": "walloon_parliament",
+        "publisher": "Parlement de Wallonie",
+        "source_class": "parliament",
+        "source_role": "official_public",
+        "access_model": "",
+        "title": "Commission de la fonction publique et des infrastructures sportives - 30/11/2026 14:00 - Salle 5 du bâtiment Saint-Gilles",
+        "url": "http://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc59.pdf",
+        "published_at": null,
         "source_published_at": null,
-        "event_at": null,
+        "event_at": "2026-11-30T13:00:00Z",
         "date_status": "",
-        "first_seen_at": "2026-11-28T14:01:28.110689Z",
+        "first_seen_at": "2026-11-26T14:56:30.766639Z",
         "language": "fr",
         "geography": "Wallonie",
-        "summary_from_source": "Entrevues forme depuis 1989 des chiens guides pour les personnes déficientes visuelles. Si son école de formation est située rue Monulphe, l’asbl envisage d’aménager un site à Herstal avec des espaces de détente et de repos pour les chiens. C’est ici, rue Monulphe que les chiens guides de l’asbl Entrevues suivent leur formation dès l’âge de 15 mois. Ainsi Néon, jeune labrador débutant, va suivre un écolage de plusieurs mois avec son éducatrice attitrée. \" Le chien, avant de rentrer en formation, il va d'abord aller en famille d'accueil. De ses deux mois à ses quinze mois. En famille…"
+        "summary_from_source": ""
       },
       "radar_selected": false,
       "primary_source_candidate": false,
-      "agenda_candidate": false,
+      "agenda_candidate": true,
       "radar_section": {
         "id": "",
         "label": ""
@@ -3392,921 +3376,54 @@ Contraintes de contenu :
     {
       "candidate_id": "candidate-100",
       "source": {
-        "source_id": "sudinfo",
-        "publisher": "Sudinfo",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Réforme du chômage: le nombre de chômeurs complets indemnisés continue de descendre",
-        "url": "https://www.sudinfo.be/id1231947/article/2026-11-27/reforme-du-chomage-le-nombre-de-chomeurs-complets-indemnises-continue-de",
-        "published_at": "2026-11-27T14:11:41Z",
+        "source_id": "walloon_parliament",
+        "publisher": "Parlement de Wallonie",
+        "source_class": "parliament",
+        "source_role": "official_public",
+        "access_model": "",
+        "title": "Commission du tourisme et du patrimoine - 30/11/2026 14:30 - Salle de commission 7",
+        "url": "http://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc60.pdf",
+        "published_at": null,
         "source_published_at": null,
-        "event_at": null,
+        "event_at": "2026-11-30T13:30:00Z",
         "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
+        "first_seen_at": "2026-11-26T14:56:30.766639Z",
         "language": "fr",
-        "geography": "Wallonie|Bruxelles",
-        "summary_from_source": "Les chômeurs complets indemnisés demandeurs d’emploi sont 177.820 à avoir perçu une allocation en octobre, selon l’Onem. Leur nombre baisse de 105.833 personnes en un an, avec de fortes disparités régionales."
+        "geography": "Wallonie",
+        "summary_from_source": ""
       },
-      "radar_selected": true,
+      "radar_selected": false,
       "primary_source_candidate": false,
-      "agenda_candidate": false,
+      "agenda_candidate": true,
       "radar_section": {
-        "id": "economy",
-        "label": "Économie, emploi et consommateurs"
+        "id": "",
+        "label": ""
       },
-      "radar_signals": [
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population",
-        "changement, alerte ou échéance"
-      ],
+      "radar_signals": [],
       "lexically_related_sources": []
     },
     {
       "candidate_id": "candidate-101",
       "source": {
-        "source_id": "ecb",
-        "publisher": "Banque centrale européenne",
-        "source_class": "regulator",
-        "source_role": "official_public",
-        "access_model": "open",
-        "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-        "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-        "published_at": "2026-11-27T14:00:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "en",
-        "geography": "Union européenne",
-        "summary_from_source": ""
-      },
-      "radar_selected": false,
-      "primary_source_candidate": true,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-102",
-      "source": {
-        "source_id": "le_soir",
-        "publisher": "Le Soir",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Un cycliste meurt percuté par un camion en Flandre",
-        "url": "https://www.lesoir.be/785303/article/2026-11-27/un-cycliste-meurt-percute-par-un-camion-en-flandre",
-        "published_at": "2026-11-27T13:59:03Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Un cycliste décède après une collision avec un camion peu avant midi en Flandre."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-103",
-      "source": {
-        "source_id": "sudinfo",
-        "publisher": "Sudinfo",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Didier Deschamps dans une publicité pour Burger King: combien a été payé l’ancien entraîneur de l’équipe de France?",
-        "url": "https://www.sudinfo.be/id1231939/article/2026-11-27/didier-deschamps-dans-une-publicite-pour-burger-king-combien-ete-paye-lancien",
-        "published_at": "2026-11-27T13:58:30Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Wallonie|Bruxelles",
-        "summary_from_source": "Avec cette publicité, Didier Deschamps a gagné plus que sa rémunération mensuelle en tant qu’entraîneur des Bleus."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-104",
-      "source": {
-        "source_id": "le_soir",
-        "publisher": "Le Soir",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Importante fraude à la TVA: des saisies en Belgique lors d’une opération européenne",
-        "url": "https://www.lesoir.be/785299/article/2026-11-27/importante-fraude-la-tva-des-saisies-en-belgique-lors-dune-operation-europeenne",
-        "published_at": "2026-11-27T13:45:45Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Des saisies ont visé neuf pays européens. En Belgique, la police a agi dans une opération coordonnée autour d’une fraude à la TVA dans les télécommunications."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-105",
-      "source": {
-        "source_id": "apache",
-        "publisher": "Apache",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Een “terugkeerhub” in Rwanda is geen terugkeerbeleid",
-        "url": "https://apache.be/2026/11/27/terugkeerhub-rwanda-geen-terugkeerbeleid",
-        "published_at": "2026-11-27T13:41:37Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "Duurzame terugkeer begint bij perspectief, niet bij een enkeltje Kigali."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-106",
-      "source": {
-        "source_id": "la_libre",
-        "publisher": "La Libre Belgique",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Perquisitions, saisies de biens immobiliers... Vaste opération du parquet européen en Belgique et en Roumanie pour une affaire de fraude aux subsides",
-        "url": "https://www.lalibre.be/belgique/judiciaire/2026/11/27/perquisitions-saisies-de-biens-immobiliers-vaste-operation-du-parquet-europeen-en-belgique-et-roumanie-pour-une-affaire-de-fraude-aux-subsides-BV43HOKQPVECHFKKGSIORKQ7VI/",
-        "published_at": "2026-11-27T13:35:28Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Quatorze perquisitions ont été menées ce jeudi en Roumanie et en Belgique dans le cadre d'une enquête sur une possible fraude aux subventions européennes de près d'un million d'euros. Trois suspects ont été arrêtés en Roumanie, a annoncé vendredi le parquet européen (EPPO)...."
-      },
-      "radar_selected": true,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "justice",
-        "label": "Justice, droits et contrôle"
-      },
-      "radar_signals": [
-        "publié depuis moins de 36 heures",
-        "chiffres, étude ou évaluation",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-107",
-      "source": {
-        "source_id": "lavenir",
-        "publisher": "L'Avenir",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "14 perquisitions en Belgique et Roumanie pour une vaste fraude aux subsides européens, 3 suspects arrêtés",
-        "url": "https://www.lavenir.net/actu/belgique/2026/11/27/14-perquisitions-en-belgique-et-roumanie-pour-une-vaste-fraude-aux-subsides-europeens-3-suspects-arretes-6E67V5DZWRGFTO7DYV6YEBNHPY/",
-        "published_at": "2026-11-27T13:25:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Wallonie",
-        "summary_from_source": "Une dizaine de perquisitions ont été menées ce jeudi 26 novembre 2026 en Belgique et en Roumanie dans le cadre d’une enquête sur une possible fraude aux subventions européennes de près d’un million d’euros...."
-      },
-      "radar_selected": true,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "justice",
-        "label": "Justice, droits et contrôle"
-      },
-      "radar_signals": [
-        "publié depuis moins de 36 heures",
-        "chiffres, étude ou évaluation",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-108",
-      "source": {
-        "source_id": "qu4tre",
-        "publisher": "Qu4tre",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Abou Dhabi Desert Challenge: victoire pour Fabian Lurquin et titre pour Jean-Marc Fortin",
-        "url": "https://www.qu4tre.be/sports/abou-dhabi-desert-challenge-victoire-pour-fabian-lurquin-et-titre-pour-jean-marc-fortin/2017822",
-        "published_at": "2026-11-27T12:58:01Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Wallonie",
-        "summary_from_source": "Nouvelle victoire en rallye-raid pour Fabian Lurquin. Au côté de son pilote Nasser Al-Attiyah (Dacia) il remporte ce vendredi 27 novembre 2026 l'Abou Dhabi Desert Challenge Nouvelle victoire en rallye-raid pour Fabian Lurquin. Au côté de son pilote Nasser Al-Attiyah (Dacia) il remporte l'Abou Dhabi Desert Challenge à l'issue de la 5e et dernière étape que le duo termine à la quatrième place Troisième de l'étape du jour, Quintero triomphe en effet pour devancer de cinq points seulement Al-Attihay et Lurquin. 167 points contre 162. Le Français Sébastien Loeb (Dacia) est 3e avec 161 unités. Au…"
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-109",
-      "source": {
-        "source_id": "eu_commission",
-        "publisher": "Commission européenne",
-        "source_class": "institution",
-        "source_role": "official_public",
-        "access_model": "open",
-        "title": "Keynote speech by Commissioner Albuquerque at the Training Day' of the 10th Anniversary of the ECB Simulation Conference for University Students",
-        "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2613",
-        "published_at": "2026-11-27T12:48:42Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "en",
-        "geography": "Union européenne",
-        "summary_from_source": "European Commission Speech Online, 27 Nov 2026 Good morning, everyone. I am delighted to join you for the opening of the 10th ECB Simulation Conference. Let me begin by congratulating the organisers on a dec..."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": true,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-110",
-      "source": {
-        "source_id": "sudinfo",
-        "publisher": "Sudinfo",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "La Défense belge s’apprête à franchir un nouveau cap: deux décisions majeures viennent d’être prises",
-        "url": "https://www.sudinfo.be/id1231881/article/2026-11-27/la-defense-belge-sapprete-franchir-un-nouveau-cap-deux-decisions-majeures",
-        "published_at": "2026-11-27T12:43:43Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Wallonie|Bruxelles",
-        "summary_from_source": "Le gouvernement fédéral a validé vendredi deux dossiers pour la Défense belge: un accord social pour les militaires et l’achat de dix drones sous-marins pour 20 millions d’euros."
-      },
-      "radar_selected": true,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "politics",
-        "label": "Politiques publiques et société"
-      },
-      "radar_signals": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-111",
-      "source": {
-        "source_id": "le_soir",
-        "publisher": "Le Soir",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Allemagne: la porte de sa chambre se referme et il se rend nu au commissariat",
-        "url": "https://www.lesoir.be/785286/article/2026-11-27/allemagne-la-porte-de-sa-chambre-se-referme-et-il-se-rend-nu-au-commissariat",
-        "published_at": "2026-11-27T12:38:12Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "En pleine nuit, un touriste s’est présenté nu au commissariat de Lübeck. Les policiers lui ont prêté une combinaison de la police scientifique et du thé."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-112",
-      "source": {
-        "source_id": "le_soir",
-        "publisher": "Le Soir",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "L’UGent prolonge de trois mois la mesure disciplinaire à l’encontre du philosophe controversé Nathan Cofnas",
-        "url": "https://www.lesoir.be/785277/article/2026-11-27/lugent-prolonge-de-trois-mois-la-mesure-disciplinaire-lencontre-du-philosophe",
-        "published_at": "2026-11-27T11:36:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "La mesure disciplinaire visant Nathan Cofnas est prolongée de trois mois. Le chercheur postdoctoral de l’UGent reste cantonné au télétravail, sans enseignement."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-113",
-      "source": {
-        "source_id": "stib",
-        "publisher": "STIB",
-        "source_class": "public_company",
+        "source_id": "walloon_parliament",
+        "publisher": "Parlement de Wallonie",
+        "source_class": "parliament",
         "source_role": "official_public",
         "access_model": "",
-        "title": "Le tram 7 circule à nouveau bd Lambermont après des tests concluants",
-        "url": "https://stib.prezly.com/le-tram-7-circule-a-nouveau-bd-lambermont-apres-des-tests-concluants",
-        "published_at": "2026-11-27T11:19:00Z",
+        "title": "Commission de l'agriculture, de la nature et de la ruralité - 30/11/2026 14:30 - Salle de commission 9",
+        "url": "http://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc61.pdf",
+        "published_at": null,
         "source_published_at": null,
-        "event_at": null,
+        "event_at": "2026-11-30T13:30:00Z",
         "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
+        "first_seen_at": "2026-11-26T14:56:30.766639Z",
         "language": "fr",
-        "geography": "Bruxelles",
-        "summary_from_source": ""
-      },
-      "radar_selected": true,
-      "primary_source_candidate": true,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "economy",
-        "label": "Économie, emploi et consommateurs"
-      },
-      "radar_signals": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type communiqués",
-        "publié depuis moins de 36 heures",
-        "changement, alerte ou échéance"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-114",
-      "source": {
-        "source_id": "le_soir",
-        "publisher": "Le Soir",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "« Prix du meilleur mémoire »: Rémy Lejeune (UCLouvain) pitche son travail en vidéo (à vos votes)",
-        "url": "https://www.lesoir.be/785264/article/2026-11-27/prix-du-meilleur-memoire-remy-lejeune-uclouvain-pitche-son-travail-en-video-vos",
-        "published_at": "2026-11-27T11:00:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Belgique",
+        "geography": "Wallonie",
         "summary_from_source": ""
       },
       "radar_selected": false,
       "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-115",
-      "source": {
-        "source_id": "federal_press",
-        "publisher": "Presscenter fédéral",
-        "source_class": "institution",
-        "source_role": "official_public",
-        "access_model": "",
-        "title": "Ordre du jour du Conseil des ministres du 27 novembre 2026",
-        "url": "https://news.belgium.be/fr/ordre-du-jour-du-conseil-des-ministres-du-27-novembre-2026",
-        "published_at": "2026-11-27T10:57:24Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Voici la liste provisoire des points à l'ordre du jour du Conseil des ministres:"
-      },
-      "radar_selected": true,
-      "primary_source_candidate": true,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "politics",
-        "label": "Politiques publiques et société"
-      },
-      "radar_signals": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type communiqués",
-        "publié depuis moins de 36 heures",
-        "agenda institutionnel proche"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-116",
-      "source": {
-        "source_id": "sudinfo",
-        "publisher": "Sudinfo",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "L’inflation en légère baisse à 5,09 % en novembre: des milliers de travailleurs connaissent déjà leur indexation de janvier, voici de combien leur salaire va augmenter",
-        "url": "https://www.sudinfo.be/id1231825/article/2026-11-27/linflation-en-legere-baisse-509-en-novembre-des-milliers-de-travailleurs",
-        "published_at": "2026-11-27T10:54:03Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Wallonie|Bruxelles",
-        "summary_from_source": "L’inflation est passée de 5,26% en octobre à 5,09% en novembre, communique vendredi Statbel, l’office belge de statistique. Elle continue à être portée par la hausse des prix de l’énergie, malgré un recul des prix des carburants."
-      },
-      "radar_selected": true,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "economy",
-        "label": "Économie, emploi et consommateurs"
-      },
-      "radar_signals": [
-        "publié depuis moins de 36 heures",
-        "impact concret pour la population",
-        "chiffres, étude ou évaluation",
-        "changement, alerte ou échéance"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-117",
-      "source": {
-        "source_id": "le_soir",
-        "publisher": "Le Soir",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "Plus de 52.000 euros saisis lors d’un contrôle de police à Bruxelles",
-        "url": "https://www.lesoir.be/785260/article/2026-11-27/plus-de-52000-euros-saisis-lors-dun-controle-de-police-bruxelles",
-        "published_at": "2026-11-27T10:53:24Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "52.275 euros en liquide ont été saisis à Molenbeek-Saint-Jean. L’argent a été découvert lors d’un contrôle qui a conduit à une perquisition du véhicule."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-118",
-      "source": {
-        "source_id": "rtbf_info",
-        "publisher": "RTBF Info",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "L’inflation baisse légèrement en Belgique et s’élève à 5,09% en novembre",
-        "url": "https://www.rtbf.be/article/l-inflation-baisse-legerement-en-belgique-et-s-eleve-a-5-09-en-novembre-11822096",
-        "published_at": "2026-11-27T10:44:13Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Wallonie|Bruxelles",
-        "summary_from_source": "Les principales hausses de prix enregistrées en novembre ont en effet concerné le gaz naturel, l’électricité, le..."
-      },
-      "radar_selected": true,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "economy",
-        "label": "Économie, emploi et consommateurs"
-      },
-      "radar_signals": [
-        "publié depuis moins de 36 heures",
-        "impact concret pour la population",
-        "changement, alerte ou échéance"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-119",
-      "source": {
-        "source_id": "vrt_nws",
-        "publisher": "VRT NWS",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Inflatie in november daalt naar 5,09 procent, vooral energie maakt leven duurder",
-        "url": "https://vrtnws.be/p.RaJ7NXpOX",
-        "published_at": "2026-11-27T10:30:03Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "nl",
-        "geography": "Flandre|Bruxelles",
-        "summary_from_source": "De inflatie in november is gedaald tot 5,09 procent. Dat meldt de FOD Economie. In oktober lag dat cijfer nog op 5,26 procent. Vooral energie vuurt de stijging van de levensduurte aan. Zonder energieproducten bedraagt de kerninflatie voor november 2,47 procent."
-      },
-      "radar_selected": true,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "economy",
-        "label": "Économie, emploi et consommateurs"
-      },
-      "radar_signals": [
-        "publié depuis moins de 36 heures",
-        "chiffres, étude ou évaluation",
-        "changement, alerte ou échéance"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-120",
-      "source": {
-        "source_id": "eu_commission",
-        "publisher": "Commission européenne",
-        "source_class": "institution",
-        "source_role": "official_public",
-        "access_model": "open",
-        "title": "Daily News 27 / 11 / 2026",
-        "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2609",
-        "published_at": "2026-11-27T10:27:23Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "en",
-        "geography": "Union européenne",
-        "summary_from_source": "European Commission Daily news Brussels, 27 Nov 2026 Commission unconditionally approves Deutsche Börse's acquisition of Allfunds The European Commission has unconditionally approved, under the EU Merger Regulatio..."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": true,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-121",
-      "source": {
-        "source_id": "federal_press",
-        "publisher": "Presscenter fédéral",
-        "source_class": "institution",
-        "source_role": "official_public",
-        "access_model": "",
-        "title": "Vingt ans après la Convention des Nations unies relative aux droits des personnes handicapées: la Belgique passe à la vitesse supérieure en matière d’accessibilité",
-        "url": "https://news.belgium.be/fr/vingt-ans-apres-la-convention-des-nations-unies-relative-aux-droits-des-personnes-handicapees-la",
-        "published_at": "2026-11-27T10:23:41Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Les ministres des différents niveaux de pouvoir signent une déclaration d’intention commune fixant des objectifs pour les dix prochaines années. Vingt ans après l’adoption de la Convention des Nations unies relative aux droits des personnes handicapées, les ministres des différents niveaux de pouvoir s’engagent à améliorer de manière structurelle l’accessibilité des espaces publics et des bâtiments ouverts au public. Dans une déclaration d’intention commune, ils expriment leur ambition de réaliser des progrès significatifs d’ici dix ans."
-      },
-      "radar_selected": true,
-      "primary_source_candidate": true,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "politics",
-        "label": "Politiques publiques et société"
-      },
-      "radar_signals": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type communiqués",
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-122",
-      "source": {
-        "source_id": "federal_press",
-        "publisher": "Presscenter fédéral",
-        "source_class": "institution",
-        "source_role": "official_public",
-        "access_model": "",
-        "title": "Bons d'État - émission du 4 décembre 2026 - Résultat intermédiaire - Jour 2",
-        "url": "https://news.belgium.be/fr/bons-detat-emission-du-4-decembre-2026-resultat-intermediaire-jour-2",
-        "published_at": "2026-11-27T10:07:01Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "Campagne des Bons d'État du 4 décembre 2026 - Résultat intermédiaire"
-      },
-      "radar_selected": false,
-      "primary_source_candidate": true,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-123",
-      "source": {
-        "source_id": "lavenir",
-        "publisher": "L'Avenir",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "La Cour des comptes épingle le budget fédéral 2025 de la Belgique, une dette publique en hausse de 48 milliards",
-        "url": "https://www.lavenir.net/actu/belgique/politique/2026/11/27/la-cour-des-comptes-epingle-le-budget-federal-2025-de-la-belgique-une-dette-publique-en-hausse-de-48-milliards-KB53JHHH6ZDAXPQODQAJTY4RSA/",
-        "published_at": "2026-11-27T09:33:20Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Wallonie",
-        "summary_from_source": "Il ressort du Cahier de la Cour des comptes ce vendredi 27 novembre 2026 que les réformes et mesures d’assainissement présentées dans l’accord du gouvernement Arizona présentent plusieurs “incertitudes” quant à leur effet sur le budget d’ici à 2029...."
-      },
-      "radar_selected": true,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "politics",
-        "label": "Politiques publiques et société"
-      },
-      "radar_signals": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-124",
-      "source": {
-        "source_id": "qu4tre",
-        "publisher": "Qu4tre",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "La campagne 2026 de LeTEC pour la sécurité à proximité du Village de Noël",
-        "url": "https://www.qu4tre.be/infos/divers/la-campagne-2026-de-letec-pour-la-securite-a-proximite-du-village-de-noel/2017820",
-        "published_at": "2026-11-27T09:28:07Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Wallonie",
-        "summary_from_source": "Chaque année, le marché de Noël attire de nombreux visiteurs au cœur de Liège. La fréquentation augmente aux abords des voies du tram, un moment d'inattention peut avoir de graves conséquences. Le village de Noel ouvre ses portes ce vendredi 27 novembre et il va encore attirer la toute grande foule. Une foule joyeuse, festive, qui devra composer une fois encore avec la circulation autour du village, dont celle des trams. Durant cette période, la fréquentation augmente aux abords des voies du tram, où piétons, cyclistes, utilisateurs de trottinettes et transports en commun se côtoient. Dans…"
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-125",
-      "source": {
-        "source_id": "qu4tre",
-        "publisher": "Qu4tre",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Les communes opposées à la fermeture du biocentre de Soumagne proposent une reprise privée",
-        "url": "https://www.qu4tre.be/infos/politique/les-communes-opposees-a-la-fermeture-du-biocentre-de-soumagne-proposent-une-reprise-privee/2017819",
-        "published_at": "2026-11-27T09:19:11Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Wallonie",
-        "summary_from_source": "Les huit communes opposées à la fermeture du biocentre de Soumagne proposent de confier la gestion du site à une entreprise privée afin de maintenir le traitement et la valorisation des déchets verts. Dans un courrier adressé jeudi au conseil d'administration d'Intradel, les huit communes opposées à la fermeture du biocentre de Soumagne suggèrent que le terrain soit cédé gratuitement à la commune de Soumagne, qui pourrait ensuite lancer un marché public de concession de service public. Beyne-Heusay, Blegny, Dalhem, Fléron, Herve, Olne, Soumagne et Visé contestent depuis plusieurs semaines la…"
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-126",
-      "source": {
-        "source_id": "federal_press",
-        "publisher": "Presscenter fédéral",
-        "source_class": "institution",
-        "source_role": "official_public",
-        "access_model": "",
-        "title": "Le Black Friday marque le début d’une période intense pour les fraudeurs en ligne. Le Centre pour la Cybersécurité Belgique appelle à s’arrêter, à vérifier et à signaler les fraudes",
-        "url": "https://news.belgium.be/fr/le-black-friday-marque-le-debut-dune-periode-intense-pour-les-fraudeurs-en-ligne-le-centre-pour-la",
-        "published_at": "2026-11-27T09:00:09Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "fr",
-        "geography": "Belgique",
-        "summary_from_source": "La période des achats de fin d’année a commencé. Beaucoup de personnes achètent des cadeaux en ligne, envoient des colis ou attendent des livraisons. Les fraudeurs en profitent pour envoyer des messages de plus en plus convaincants. L’intelligence artificielle leur permet de rendre les messages, les voix et les images plus crédibles. C’est pourquoi le Centre pour la Cybersécurité Belgique (CCB) lance aujourd’hui une nouvelle campagne Safeonweb: arrêtez-vous, prenez le temps et vérifiez auprès d’une source fiable."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": true,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-127",
-      "source": {
-        "source_id": "ecb",
-        "publisher": "Banque centrale européenne",
-        "source_class": "regulator",
-        "source_role": "official_public",
-        "access_model": "open",
-        "title": "ECB Consumer Expectations Survey results – October 2026",
-        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-        "published_at": "2026-11-27T09:00:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "en",
-        "geography": "Union européenne",
-        "summary_from_source": ""
-      },
-      "radar_selected": false,
-      "primary_source_candidate": true,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "",
-        "label": ""
-      },
-      "radar_signals": [],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-128",
-      "source": {
-        "source_id": "bruzz",
-        "publisher": "BRUZZ",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "open",
-        "title": "Kamer vraagt advies deontologische commissie in zaak I-Police",
-        "url": "https://www.bruzz.be/actua/justitie/i-police-kamer-vraagt-advies-deontologische-commissie-2026-11-27",
-        "published_at": "2026-11-27T05:17:19Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "nl|fr|en",
-        "geography": "Bruxelles",
-        "summary_from_source": "De plenaire vergadering van de Kamer heeft donderdag met consensus een motie goedgekeurd om de federale deontologische commissie te vragen naar een advies over de i-Police-zaak."
-      },
-      "radar_selected": true,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
-      "radar_section": {
-        "id": "politics",
-        "label": "Politiques publiques et société"
-      },
-      "radar_signals": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "contrôle, droits ou responsabilité publique",
-        "agenda institutionnel proche"
-      ],
-      "lexically_related_sources": []
-    },
-    {
-      "candidate_id": "candidate-129",
-      "source": {
-        "source_id": "apache",
-        "publisher": "Apache",
-        "source_class": "news_media",
-        "source_role": "editorial_media",
-        "access_model": "mixed_paywall",
-        "title": "“Arbeidsmigranten zijn cruciaal voor de economie, maar worden uitgesloten”",
-        "url": "https://apache.be/2026/11/27/arbeidsmigranten-zijn-cruciaal-voor-economie-maar-worden-uitgesloten",
-        "published_at": "2026-11-27T05:00:00Z",
-        "source_published_at": null,
-        "event_at": null,
-        "date_status": "",
-        "first_seen_at": "2026-11-27T14:53:25.628563Z",
-        "language": "nl",
-        "geography": "Belgique",
-        "summary_from_source": "De geograaf en antropoloog pleit voor meer perspectief op vlak van werk en huisvesting."
-      },
-      "radar_selected": false,
-      "primary_source_candidate": false,
-      "agenda_candidate": false,
+      "agenda_candidate": true,
       "radar_section": {
         "id": "",
         "label": ""
