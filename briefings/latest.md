@@ -1,294 +1,194 @@
-# Veille rédaction belge — 4 décembre 2026
+# Veille rédaction belge — 5 décembre 2026
 
-Générée à **06:50** (heure de Bruxelles) à partir de **3188 éléments collectés**.
+Générée à **15:09** (heure de Bruxelles) à partir de **2843 éléments collectés**.
 
 > Ce document propose des pistes, pas des faits validés pour diffusion. Chaque entrée renvoie à sa source. Le score est déterministe et explicable ; il ne remplace pas le jugement journalistique.
 
 ## À regarder en priorité
 
-### [Ambtenaar Mathieu Gybels (46) vreest dat pensioenhervorming hem geld zal kosten: “Plots wordt mijn pensioen 400 euro minder”](https://www.gva.be/economie/geld/ambtenaar-mathieu-gybels-46-vreest-dat-pensioenhervorming-hem-geld-zal-kosten-plots-wordt-mijn-pensioen-400-euro-minder/165426944.html)
+### [Le PS demande la démission de la ministre de la Justice Annelies Verlinden](http://www.ps.be/le_ps_demande_la_d_mission_de_la_ministre_de_la_justice_annelies_verlinden)
 
-**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 04/12/2026 à 03:00 · score `24`
+**Parti Socialiste** · acteur politique · 04/12/2026 à 16:15 · score `21`
 
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population ; contrôle, droits ou responsabilité publique.
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 24 heures ; chiffres, étude ou évaluation ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : De pensioenhervorming zorgt bij veel mensen voor onrust. Wij houden de loopbaan van enkele lezers tegen het licht, berekenen welke impact de hervorming nu echt heeft en laten een expert advies geven. Vandaag: ambtenaar Mathieu Gybels (46).
+> Extrait fourni par la source : Après la débâcle i-Police, c’est un nouveau scandale qui frappe la ministre de la Justice et son cabinet: la désignation du directeur du SPF Justice est aujourd’hui au cœur d’une enquête qui a amené à une double inculpation, celle d’une directrice adjointe du cabinet Verlinden et celle du directeur en question.
 
-Autres publications rapprochées automatiquement : [Het Nieuwsblad](https://www.nieuwsblad.be/economie/geld/ambtenaar-mathieu-gybels-46-vreest-dat-pensioenhervorming-hem-geld-zal-kosten-plots-wordt-mijn-pensioen-400-euro-minder/165016064.html).
+### [Par la voix de Diana Nikolic, le MR pose ses balises pour le futur décret « Parcours étudiant » dans l'enseignement supérieur](https://www.mr.be/actu/actualites-2/par-la-voix-de-diana-nikolic-le-mr-pose-ses-balises-pour-le-futur-decret-parcours-etudiant-dans-l-enseignement-superieur-2175)
 
-### [Leerkracht Ilse (57) moet plots twee jaar langer werken voor ze met pensioen mag: “Ik weet niet waaraan het ligt”](https://www.gva.be/economie/geld/leerkracht-ilse-57-moet-plots-twee-jaar-langer-werken-voor-ze-met-pensioen-mag-ik-weet-niet-waaraan-het-ligt/165424538.html)
+**Mouvement Réformateur** · acteur politique · 04/12/2026 à 22:07 · score `20`
 
-**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 04/12/2026 à 03:00 · score `24`
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 24 heures ; décision ou réforme publique.
 
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population ; contrôle, droits ou responsabilité publique.
+> Extrait fourni par la source : Diana Nikolic, cheffe de groupe MR au Parlement de la Fédération Wallonie-Bruxelles, a pris la parole au nom du MR dans Le Soir, au sujet de l'avant-projet de la ministre-présidente Elisabeth Degryse...
 
-> Extrait fourni par la source : De pensioenhervorming zorgt bij veel mensen voor onrust. Wij houden de loopbaan van enkele lezers tegen het licht, berekenen welke impact de hervorming nu echt heeft en laten een expert advies geven. Vandaag: leerkracht Ilse Tijsmans (57).
+### [Sauvetage animalier: 200.000 euros pour équiper neuf zones de secours wallonnes](https://www.mr.be/actu/actualites-2/sauvetage-animalier-200-000-euros-pour-equiper-neuf-zones-de-secours-wallonnes-2173)
 
-Autres publications rapprochées automatiquement : [Het Nieuwsblad](https://www.nieuwsblad.be/economie/geld/leerkracht-ilse-57-moet-plots-twee-jaar-langer-werken-voor-ze-met-pensioen-mag-ik-weet-niet-waaraan-het-ligt/165016135.html).
+**Mouvement Réformateur** · acteur politique · 04/12/2026 à 21:52 · score `19`
 
-### [À partir du 1er janvier 2027, la SORA 2.5 devient la norme](http://mobilit.belgium.be/fr/news/partir-du-1er-janvier-2027-la-sora-25-devient-la-norme)
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 24 heures ; décision ou réforme publique.
 
-**SPF Mobilité et Transports** · source publique officielle · 03/12/2026 à 11:17 · score `24`
+> Extrait fourni par la source : Le Ministre-Président et Ministre du bien-être animal, Adrien Dolimont, a décidé d’accorder 200.000 euros à neuf zones de secours pour équiper les pompiers qui interviennent auprès d’animaux en détres...
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; contenu de type actualités ; publié depuis moins de 24 heures ; décision ou réforme publique ; chiffres, étude ou évaluation.
+### [Culture: Georges-Louis Bouchez veut une politique plus libre, plus efficace et ouverte à tous](https://www.mr.be/actu/actualites-2/culture-georges-louis-bouchez-veut-une-politique-plus-libre-plus-efficace-et-ouverte-a-tous-2170)
 
-> Extrait fourni par la source : À partir du 1er janvier 2027, les exploitants d’UAS ne pourront plus introduire de nouvelles demandes sur la base de la SORA 2.0. L’Agence de l’Union européenne pour la sécurité aérienne (EASA) a décidé qu’à partir de cette date, seule la SORA 2.5 sera encore acceptée comme méthode d’évaluation des risques opérationnels dans la catégorie SPECIFIC. Les dossiers déjà en cours de traitement et les autorisations d’exploitation existantes ne sont pas simplement arrêtés.Pourquoi ce changement?Actuellement, la SORA 2.0 et la SORA 2.5 coexistent. Afin d’harmoniser la pratique dans tous les États…
+**Mouvement Réformateur** · acteur politique · 04/12/2026 à 16:07 · score `19`
 
-### [Brevets: David Clarinval met un terme à la fraude aux brevets copiés](https://www.mr.be/actu/actualites-2/brevets-david-clarinval-met-un-terme-à-la-fraude-aux-brevets-copiés-2166)
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 24 heures ; décision ou réforme publique.
 
-**Mouvement Réformateur** · acteur politique · 03/12/2026 à 22:45 · score `22`
+> Extrait fourni par la source : À la veille du colloque sur la culture, le Président du MR a détaillé les propositions du MR dans une interview accordée à La DH. Georges-Louis Bouchez plaide pour une réforme en profondeur de la poli...
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 12 heures ; contrôle, droits ou responsabilité publique ; agenda institutionnel proche.
+### [Vanaf 2027 kan Brussel eigen opleiding voor rijexaminatoren organiseren](https://www.bruzz.be/actua/mobiliteit/vanaf-2027-kan-brussel-eigen-opleiding-voor-rijexaminatoren-organiseren-2026-12-05)
 
-> Extrait fourni par la source : Le projet de loi porté par le ministre de l'Économie David Clarinval a été validé en commission Économie de la Chambre mercredi après-midi. Il permettra à l'Office belge de la Propriété intellectuelle...
+**BRUZZ** · média d'information · 05/12/2026 à 09:18 · score `18`
 
-### [Budget fédéral: la Chambre approuve le deuxième ajustement du budget des dépenses 2026](https://www.lavenir.net/actu/belgique/politique/2026/12/03/budget-federal-la-chambre-approuve-le-deuxieme-ajustement-du-budget-des-depenses-2026-AXHINVGF4FADRH2ZSAIRATRF6Y/)
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; changement, alerte ou échéance.
 
-**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 03/12/2026 à 21:17 · score `21`
+> Extrait fourni par la source : Vanaf januari kan een opleiding voor nieuwe rijexaminatoren georganiseerd worden in het Brussels Gewest. Donderdag moet de Brusselse regering een besluit goedkeuren dat dit mogelijk maakt.
 
-**Signal éditorial :** publié depuis moins de 12 heures ; décision ou réforme publique ; impact concret pour la population ; agenda institutionnel proche.
+### [Nvidia erkent ernstige tekortkomingen in financiële controle: "Beleggers kunnen er niet langer op vertrouwen"](https://vrtnws.be/p.5waRXDlMZ)
 
-> Extrait fourni par la source : La Chambre a adopté jeudi en séance plénière le deuxième ajustement du budget général des dépenses pour l'année 2026. Celui-ci est surtout marqué par l'adaptation du montant prévu pour aider les CPAS face à la réforme du chômage....
+**VRT NWS** · média d'information · 05/12/2026 à 12:42 · score `17`
 
-Autres publications rapprochées automatiquement : [La Libre Belgique](https://www.lalibre.be/belgique/politique-belge/2026/12/03/budget-federal-la-chambre-approuve-le-deuxieme-ajustement-du-budget-des-depenses-2026-H4BHIFBUOVFC3BTEY5MF6QDYKI/).
+**Signal éditorial :** publié depuis moins de 6 heures ; chiffres, étude ou évaluation ; contrôle, droits ou responsabilité publique.
 
-### [Changement important pour les clients de Belfius: Le virement non instantané devient l'option standard](https://www.dhnet.be/actu/belgique/2026/12/03/changement-important-pour-les-clients-de-belfius-le-virement-non-instantane-devient-loption-standard-D3PZBEZ3PNGULLK2DYFYFNKYNM/)
+> Extrait fourni par la source : Nvidia heeft ernstige tekortkomingen vastgesteld in zijn procedures voor financiële controle. Dat zegt de Amerikaanse chipfabrikant zelf. De problemen kwamen aan het licht bij een intern onderzoek naar het spionageschandaal, waarbij de vermoedelijke spionne Alice Huang mogelijk chips doorsluisde naar China.
 
-**DH Les Sports+** · média d'information · article possiblement réservé aux abonnés · 03/12/2026 à 10:34 · score `21`
+### [Nvidia reconnait des faiblesses dans les procédures de contrôle](https://www.lecho.be/r/t/1/id/10708372)
 
-**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; contrôle, droits ou responsabilité publique ; changement, alerte ou échéance.
+**L'Echo** · média d'information · article possiblement réservé aux abonnés · 05/12/2026 à 11:03 · score `16`
 
-> Extrait fourni par la source : Belfius a décidé d'établir le virement non instantané comme option standard dans ses applications bancaires, annonce la banque jeudi. La mesure, qui deviendra effective à partir du 7 décembre, vise à mieux protéger les clients contre la fraude....
+**Signal éditorial :** publié depuis moins de 6 heures ; contrôle, droits ou responsabilité publique ; changement, alerte ou échéance.
 
-### [Jacqueline Galant met fin au privilège du « pot maladie » des fonctionnaires wallons](https://www.mr.be/actu/actualites-2/jacqueline-galant-met-fin-au-privilège-du-pot-maladie-des-fonctionnaires-wallons-2165)
+> Extrait fourni par la source : Dans un document publié par le gendarme américain de la Bourse (SEC), Nvidia dit avoir «identifié des faiblesses importantes» dans ses procédures de contrôle financier. Jensen Huang sera à nouveau entendu par des parlementaires américains le 10 décembre.
 
-**Mouvement Réformateur** · acteur politique · 03/12/2026 à 22:39 · score `20`
+### [Immanquable: une situation jamais-vue lors d'une réunion convoquée par Bart De Wever, un sujet agite le PS ces derniers jours](https://www.lalibre.be/belgique/politique-belge/2026/12/04/immanquable-une-situation-jamais-vue-lors-dune-reunion-convoquee-par-bart-de-wever-des-discussions-agitees-pour-le-ps-sur-limmigration-TGW26BKVXBAJXJGRFACOPPLS6Y/)
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 12 heures ; décision ou réforme publique.
-
-> Extrait fourni par la source : Une nouvelle réforme de la fonction publique portée par Jacqueline Galant! À son initiative, le Gouvernement wallon a adopté en première lecture la suppression du système d’accumulation des jours de...
-
-### [Kan je kind zonder jouw toestemming een fitnessabonnement afsluiten? Wet geeft geen duidelijk antwoord](https://vrtnws.be/p.Gvo9xMjwe)
-
-**VRT NWS** · média d'information · 04/12/2026 à 06:00 · score `19`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; contrôle, droits ou responsabilité publique.
-
-> Extrait fourni par la source : Mogen minderjarigen een fitnessabonnement afsluiten? Het antwoord op die vraag blijkt toch niet zo eenduidig te zijn, ontdekte de redactie van consumentenprogramma WinWin. "Ouderlijk toezicht is essentieel”, zegt sectorfederatie Fitness.be.
-
-### [Se chauffer, un gouffre financier pour beaucoup de foyers belges](https://www.greenpeace.org/belgium/fr/actualites-blog/83124/se-chauffer-un-gouffre-financier-pour-beaucoup-de-foyers-belges/)
-
-**Greenpeace Belgique** · organisation de la société civile · 03/12/2026 à 10:41 · score `19`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type actualités ; publié depuis moins de 24 heures ; impact concret pour la population.
-
-> Extrait fourni par la source : Alors que l’hiver météorologique débute à peine, la Belgique a déjà connu des premières semaines très froides. Et les experts ne cessent d’alerter: les prix du gaz, déjà très hauts ces derniers mois, grimpent encore. Cette combinaison est anxiogène pour les ménages belges, dont une majorité se chauffe toujours au gaz fossile.
-
-### ["Ils avaient promis un taux d'emploi record, on en est loin": le PS dénonce un "échec" de la réforme du chômage](https://www.lavenir.net/actu/belgique/politique/2026/12/03/ils-avaient-promis-un-taux-demploi-record-on-en-est-loin-le-ps-denonce-un-echec-de-la-reforme-du-chomage-FFOEKUB4ARCGHA3Z42NE657GC4/)
-
-**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 03/12/2026 à 19:49 · score `18`
-
-**Signal éditorial :** publié depuis moins de 12 heures ; décision ou réforme publique ; impact concret pour la population.
-
-> Extrait fourni par la source : Le groupe PS à la Chambre a dénoncé jeudi soir un "échec" de la limitation dans le temps des allocations de chômage, après la publication du dernier monitoring de l'Onem....
-
-### [Nieuwe regeling van tewerkstellingssteun voor Brusselse jongeren en senioren](https://www.bruzz.be/actua/samenleving/nieuwe-regeling-van-tewerkstellingssteun-voor-brusselse-jongeren-en-senioren-2026-12-03)
-
-**BRUZZ** · média d'information · 03/12/2026 à 18:16 · score `18`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; impact concret pour la population.
-
-> Extrait fourni par la source : De Brusselse regering heeft donderdag in eerste lezing de nieuwe regeling van tewerkstellingssteun voor jongeren en senioren goedgekeurd. Dat meldt minister van Werk Laurent Hublet (Les Engagés).
-
-### [Recordaantal buitenlandse werknemers actief op Belgische arbeidsmarkt](https://www.gva.be/economie/recordaantal-buitenlandse-werknemers-actief-op-belgische-arbeidsmarkt/165530000.html)
-
-**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 04/12/2026 à 06:15 · score `17`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; chiffres, étude ou évaluation.
-
-> Extrait fourni par la source : Bijna een op de zes werknemers op de Belgische arbeidsmarkt heeft een buitenlandse nationaliteit. Dat aandeel lag nooit eerder zo hoog, zo blijkt uit een analyse van hr-dienstverlener Acerta. Buitenlandse werknemers zijn vooral aan de slag in de bouwsector, logistiek en transport, en de metaal-maakindustrie.
-
-Autres publications rapprochées automatiquement : [Het Nieuwsblad](https://www.nieuwsblad.be/economie/recordaantal-buitenlandse-werknemers-actief-op-belgische-arbeidsmarkt/165529927.html), [Het Laatste Nieuws](https://www.hln.be/economie/recordaantal-buitenlandse-werknemers-actief-op-belgische-arbeidsmarkt~a8b6a8d8/).
-
-## Politiques publiques et société — autres pistes
-
-### [La réforme des aides à l’emploi (APE) menace-t-elle 11.000 jobs, comme le dénonce le PS? Rien ne permet encore de chiffrer les conséquences](https://www.rtbf.be/article/la-reforme-des-aides-a-l-emploi-ape-menace-t-elle-11-000-jobs-comme-le-denonce-le-ps-rien-ne-permet-encore-de-chiffrer-les-consequences-11824361)
-
-**RTBF Info** · média d'information · 03/12/2026 à 13:16 · score `17`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; impact concret pour la population.
-
-> Extrait fourni par la source : Les ministres défendent leur budget devant les députés wallons cette semaine. Ce lundi 30 novembre, c’est Adrien...
-
-### [Le SPF Mobilité et Transports remporte deux Prix fédéraux de l'inclusion pour un atelier immersif consacré au TDAH](http://mobilit.belgium.be/fr/news/le-spf-mobilite-et-transports-remporte-deux-prix-federaux-de-linclusion-pour-un-atelier)
-
-**SPF Mobilité et Transports** · source publique officielle · 03/12/2026 à 19:47 · score `16`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; contenu de type actualités ; publié depuis moins de 12 heures ; impact concret pour la population.
-
-> Extrait fourni par la source : Le SPF Mobilité et Transports a reçu une double distinction lors de la Journée fédérale de l'inclusion 2026. Le projet « Vivre le TDAH: atelier expérientiel » a non seulement remporté le Premier Prix fédéral de l'inclusion, mais aussi le Prix du public.Les Prix fédéraux de l'inclusion, organisés par le SPF BOSA et le réseau fédéral pour l'inclusion, mettent chaque année à l'honneur des projets qui contribuent à rendre l'administration fédérale plus inclusive. Cette année, neuf projets émanant d'autant d'organisations fédérales avaient été nominés.Découvrir ce qu’implique le TDAH au travailCet…
-
-### [Neufchâteau décroche 4 millions d'euros de subsides pour sa rénovation urbaine](https://www.tvlux.be/actu/info/neufchateau-decroche-4-millions-d-euros-de-subsides-pour-sa-renovation-urbaine_53295)
-
-**TV Lux** · média d'information · 03/12/2026 à 17:44 · score `16`
+**La Libre Belgique** · média d'information · article possiblement réservé aux abonnés · 04/12/2026 à 16:16 · score `16`
 
 **Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : Ce jeudi 3 décembre, le gouvernement wallon a approuvé l'octroi de 4 millions d'euros pour la rénovation urbaine de Neufchâteau. Objectifs principaux: recréer une Grand-Place conviviale mais également des liaisons et un nouveau quartier entre le centre et la vallée du lac.
+> Extrait fourni par la source : Ce vendredi, il est question de la semaine d'enfer que Conner Rousseau a fait vivre à Bart De Wever, du bureau du PS où les socialistes n'ont pas réussi à se mettre d'accord sur l'immigration et du soldat Verlinden qui se retrouve à nouveau en terrain miné....
 
-### [Tourisme: tous les hébergements touristiques logés à la même enseigne](https://www.tvlux.be/actu/info/tourisme-tous-les-hebergements-touristiques-loges-a-la-meme-enseigne_53284)
+### [La taxe déchets augmente un peu partout en Wallonie: à contre-courant, une Commune la diminue de 3 euros](https://www.lavenir.net/actu/discover/2026/12/04/la-taxe-dechets-augmente-un-peu-partout-en-wallonie-a-contre-courant-une-commune-la-diminue-de-3-euros-KGKCS2LEYBB43ODNNG65URDK4Y/)
 
-**TV Lux** · média d'information · 03/12/2026 à 11:21 · score `15`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; agenda institutionnel proche.
-
-> Extrait fourni par la source : La Commission du Tourisme du Parlement wallon a adopté le projet de décret adaptant le Code wallon du Tourisme au règlement européen sur les locations de courte durée. Autrement dit, les hébergements touristiques seront désormais tous soumis à la même réglementation afin de lutter contre une...
-
-### [Moederbedrijf kan rekening krijgen voor sanering grote vervuiling: “Niet meer op belastingbetaler afwentelen”](https://www.hbvl.be/regio/limburg/tongeren-borgloon/moederbedrijf-kan-rekening-krijgen-voor-sanering-grote-vervuiling-niet-meer-op-belastingbetaler-afwentelen/165478253.html)
-
-**Het Belang van Limburg** · média d'information · article possiblement réservé aux abonnés · 03/12/2026 à 23:59 · score `14`
-
-**Signal éditorial :** publié depuis moins de 12 heures ; décision ou réforme publique.
-
-> Extrait fourni par la source : Het Vlaams Parlement heeft een decreet goedgekeurd dat moedervennootschappen van bedrijven mede-saneringsplichtig maakt bij grote vervuilingen. Op die manier kunnen bedrijven de vaak hoge kosten van zo’n sanering niet meer op de maatschappij afwentelen.
-
-### [7,5 millions d'euros pour renouveler l'équipement informatique de plus de 4.000 policiers et collaborateurs de la Police fédérale](https://www.mr.be/actu/actualites-2/7-5-millions-d-euros-pour-renouveler-l-équipement-informatique-de-plus-de-4-000-policiers-et-collaborateurs-de-la-police-fédérale-2162)
-
-**Mouvement Réformateur** · acteur politique · 03/12/2026 à 22:21 · score `14`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 12 heures.
-
-> Extrait fourni par la source : Bernard Quintin, ministre de la Sécurité et de l'Intérieur, annonce aujourd’hui que grâce à un investissement de 7,5 millions d'euros, plus de 4.000 policiers et collaborateurs bénéficient d’un matéri...
-
-### [La police pourra accéder plus facilement aux images des caméras en temps réel](https://www.lalibre.be/belgique/societe/2026/12/03/la-police-pourra-acceder-plus-facilement-aux-images-des-cameras-en-temps-reel-TRBKSMWND5CJZJG5LFHWSFBW2U/)
-
-**La Libre Belgique** · média d'information · article possiblement réservé aux abonnés · 03/12/2026 à 21:31 · score `14`
-
-**Signal éditorial :** publié depuis moins de 12 heures ; décision ou réforme publique ; agenda institutionnel proche.
-
-> Extrait fourni par la source : La Chambre a adopté jeudi en séance plénière un projet de loi modifiant diverses dispositions relatives aux services de police....
-
-### [”C’est une manipulation totale”: arrêter de fumer grâce à un laser dans l’oreille, une mode qui coûte cher et ne repose sur aucune étude sérieuse](https://www.dhnet.be/actu/sante/2026/12/03/cest-une-manipulation-totale-arreter-de-fumer-grace-a-un-laser-dans-loreille-une-mode-qui-coute-cher-et-ne-repose-sur-aucune-etude-serieuse-HZX4FXABONHRNINQRGSX7AKRDM/)
-
-**DH Les Sports+** · média d'information · article possiblement réservé aux abonnés · 03/12/2026 à 13:00 · score `14`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; impact concret pour la population ; chiffres, étude ou évaluation.
-
-> Extrait fourni par la source : De plus en plus de centres promettent le sevrage au laser. Pour les tabacologues, aucune preuve, mais une facture bien réelle....
-
-### [Joint statement following the first MERCOSUR-European Union Trade Council](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2693)
-
-**Commission européenne** · source publique officielle · 03/12/2026 à 20:43 · score `13`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 12 heures ; agenda institutionnel proche.
-
-> Extrait fourni par la source : European Commission Statement Montevideo, 03 Dec 2026 1. The first MERCOSUR–European Union Trade Council, established under the Interim Trade Agreement (ITA), met on 3 December 2026, in Montevideo, with the partici...
-
-### [IDMS: Additions and Deductions dans une devise autre que l'EUR](https://finances.belgium.be/fr/Actualites/idms-additions-and-deductions-dans-une-devise-autre-que-leur)
-
-**SPF Finances** · source publique officielle · 03/12/2026 à 01:00 · score `13`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; contenu de type actualités ; publié depuis moins de 36 heures ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Ce qui change: À partir du 15/12/26, le champ amountNotEur dans AdditionsAndDeductions ne sera plus utilisé. Les montants dans une devise autre que l'EUR doivent être déclarés dans le champ amount, avec le code devise correspondant dans currency. IDMS convertit le montant en EUR. Impact pour vous: Déclarez le montant dans sa devise d'origine dans amount et complétez currency. À partir de cette date, les déclarations contenant amountNotEur seront rejetées. L'IE429 reprend le montant tel que vous l'avez déclaré.
-
-### [Pourquoi nos militaires sont présents sur le flanc est](https://www.mil.be/fr/news/pourquoi-nos-militaires-sont-presents-sur-le-flanc-est/)
-
-**Défense belge** · source publique officielle · 04/12/2026 à 00:33 · score `12`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; contenu de type actualités ; publié depuis moins de 12 heures.
-
-> Extrait fourni par la source : De la mer Baltique à la mer Noire, la Belgique contribue, avec ses alliés, à la sécurité du flanc est de l’OTAN. Des militaires de la Force Terrestre sont déployés en Roumanie et en Lituanie, des avions de chasse de la Force Aérienne surveillent l’espace aérien d’alliés et des navires de la Marine protègent des infrastructures critiques en mer. Pourquoi sont-ils là, et que signifie cet engagement pour notre sécurité?
-
-### [Les trésors de Bernard De Leye](https://www.province.namur.be/2026/12/03/les-tresors-de-bernard-de-leye/)
-
-**Province de Namur** · source publique officielle · 03/12/2026 à 12:37 · score `12`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type terrain ; contenu de type actualités ; publié depuis moins de 24 heures.
-
-> Extrait fourni par la source : Avec La Quête du rare, le TreM.a-musée provincial des Arts anciens du Namurois invite le public à la découverte d’un travail, […]
-
-### [Video message by President von der Leyen at the Adopt AI Summit 2026](https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2683)
-
-**Commission européenne** · source publique officielle · 03/12/2026 à 12:35 · score `12`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 24 heures ; agenda institutionnel proche.
-
-> Extrait fourni par la source : European Commission Speech Brussels, 03 Dec 2026 President Macron, dear Emmanuel, Ladies and gentlemen, Welcome to the 2026 Adopt AI Summit. You have come together from different countries, industries, and dis...
-
-### [Valencia and Regensburg win European Capital of Innovation Awards 2027](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2679)
-
-**Commission européenne** · source publique officielle · 03/12/2026 à 11:36 · score `12`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 24 heures ; agenda institutionnel proche.
-
-> Extrait fourni par la source : European Commission Press release Brussels, 03 Dec 2026 Today, the European Commission announced the winners of the 2027 European Capital of Innovation Awards (iCapital), marking the twelfth edition of a competition which recognises cities using innovation to improve the lives of their residents.
-
-### [Vision 2040 – Vers un réseau belge ferroviaire accessible à tous](http://mobilit.belgium.be/fr/news/vision-2040-vers-un-reseau-belge-ferroviaire-accessible-tous)
-
-**SPF Mobilité et Transports** · source publique officielle · 03/12/2026 à 14:56 · score `11`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; contenu de type actualités ; publié depuis moins de 24 heures.
-
-> Extrait fourni par la source : Ce jeudi 3 décembre 2026, à l’occasion de la Journée internationale des personnes handicapées, le ministre de la Mobilité, Jean-Luc Crucke, et le ministre chargé des Personnes handicapées, Rob Beenders, ont signé le document intitulé « Vision 2040 – Vers un réseau ferroviaire belge accessible à tous ». Cette vision a également été présentée à la presse. Ce document essentiel a été en grande partie élaboré et développé au sein de la Direction générale Mobilité durable et Politique ferroviaire du SPF Mobilité et Transports. Quels sont les objectifs à l’horizon 2040? Cette « …
-
-### [Un jeune détachement franchit la dernière étape avant la Roumanie](https://www.mil.be/fr/news/un-jeune-detachement-franchit-la-derniere-etape-avant-la-roumanie/)
-
-**Défense belge** · source publique officielle · 03/12/2026 à 02:29 · score `10`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; contenu de type actualités ; publié depuis moins de 36 heures.
-
-> Extrait fourni par la source : À Mailly-le-Camp, en France, le détachement belge qui partira prochainement pour la Roumanie a passé son exercice de certification (CERTEX). Les militaires, âgés de 25 ans en moyenne, ont ainsi achevé leur préparation en vue de leur mission OTAN de cinq mois sur le flanc est. Pour la première fois, l’Armée de Terre française y a évalué un détachement belge sous la forme d’une compagnie interarmes.
-
-## Justice, droits et contrôle — autres pistes
-
-### [Nieuw onderzoek toont: wie gewerkt heeft, is soms slechter af dan wie leefloon krijgt](https://vrtnws.be/p.11pOpaJb7)
-
-**VRT NWS** · média d'information · 03/12/2026 à 05:20 · score `17`
-
-**Signal éditorial :** publié depuis moins de 36 heures ; impact concret pour la population ; chiffres, étude ou évaluation ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Wie zijn job verliest en terugvalt op een minimumwerkloosheidsuitkering, is soms slechter af dan iemand met een leefloon. Dat blijkt uit onderzoek van Thomas More-hogeschool en de overheidsdienst Sociale zekerheid. Omdat sommige werklozen niet rondkomen met hun uitkering, moeten ze toch nog aankloppen bij het OCMW voor extra steun. Dat ondergraaft het systeem van onze sociale zekerheid, zegt onderzoekster Marieke Frederickx.
-
-### [Executie van Nidal Hasan mag dan toch doorgaan, beslist Amerikaans hof van beroep](https://vrtnws.be/p.pAxlQB19Y)
-
-**VRT NWS** · média d'information · 03/12/2026 à 05:33 · score `16`
-
-**Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; contrôle, droits ou responsabilité publique.
-
-> Extrait fourni par la source : De executie van Nidal Hasan, de man die in 2009 13 mensen doodschoot op een militaire basis in de Amerikaanse staat Texas, mag dan toch doorgaan. Dat heeft een Amerikaans hof van beroep beslist. De executie van de man zou vandaag plaatsvinden, maar werd eerder deze week nog tegengehouden door een lagere rechter.
-
-## Économie, emploi et consommateurs — autres pistes
-
-### [Collega getuigt hoe Jean Claude Ledegen in 1998 meisje (15) verkrachtte aan station van Leuven: “Hij kwam terug en zei: ‘Dat was plezant’”](https://www.hln.be/binnenland/collega-getuigt-hoe-jean-claude-ledegen-in-1998-meisje-15-verkrachtte-aan-station-van-leuven-hij-kwam-terug-en-zei-dat-was-plezant~af954c00/)
-
-**Het Laatste Nieuws** · média d'information · article possiblement réservé aux abonnés · 04/12/2026 à 06:00 · score `17`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; contrôle, droits ou responsabilité publique.
-
-> Extrait fourni par la source : Jean Claude Ledegen werd in 2000 veroordeeld voor zedenfeiten. Volgens zijn toenmalige collega Wesley Van Tichelt (48) houdt de veroordeling verband met feiten van twee jaar eerder. Ledegen zou op een ochtend in oktober 1998 een minderjarig meisje aan het station van Leuven hebben verkracht. Ledegen was daar aan het werk als bulldozerchauffeur; het meisje wachtte er aan de bushalte op haar vervoer naar school. “Hij was niet eens verbaasd toen een politiecombi op de werf arriveerde.”
-
-### [Une personne sur huit exclue du chômage a retrouvé de l'emploi, mais un sur trois a disparu des radars, selon l'Onem](https://www.lavenir.net/actu/belgique/2026/12/03/une-personne-sur-huit-exclue-du-chomage-a-retrouve-de-lemploi-mais-un-sur-trois-a-disparu-des-radars-selon-lonem-GDMXQTVGNFB5JDGGQA4RCLBQNE/)
-
-**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 03/12/2026 à 18:23 · score `17`
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 04/12/2026 à 15:21 · score `16`
 
 **Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; impact concret pour la population.
 
-> Extrait fourni par la source : Le nombre de chômeurs percevant une allocation a été divisé par deux, à la suite de la réforme du chômage. Si certains ont retrouvé du travail, 30 % ont disparu des radars....
+> Extrait fourni par la source : La gestion des déchets coûte cher et de nombreuses Communes wallonnes ont dû se résoudre à augmenter la taxe forfaitaire pour 2027. En province de Liège, une Commune a décidé de la réduire de 3 euros....
 
-### [Energie: zoom sur le modèle coopératif](https://www.greenpeace.org/belgium/fr/actualites-blog/83159/energie-zoom-sur-le-modele-cooperatif/)
+### [Gérald Hibert definitief overkop: koopt steenrijke Fransman zijn winkelpanden in Brussel?](https://www.bruzz.be/actua/economie/gerald-hibert-definitief-overkop-koopt-steenrijke-fransman-zijn-winkelpanden-brussel-2026-12-04)
 
-**Greenpeace Belgique** · organisation de la société civile · 03/12/2026 à 11:38 · score `14`
+**BRUZZ** · média d'information · 04/12/2026 à 14:17 · score `16`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type actualités ; publié depuis moins de 24 heures.
+**Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; contrôle, droits ou responsabilité publique.
 
-> Extrait fourni par la source : Depuis plusieurs années, les coopératives citoyennes occupent les premières places de notre classement des fournisseurs d’énergie. Leur note de 20/20 récompense un modèle qui va bien au-delà de la simple fourniture d’électricité verte: il permet aux citoyen·nes de reprendre la main sur leur énergie et d’être protégé·es d’un marché de l’énergie incontrôlable.
+> Extrait fourni par la source : Het faillissement van vastgoedmagnaat Gérald Hibert is definitief. Dat heeft het Brussels hof van beroep beslist. Hiberts winkelpanden in de Louizawijk en zijn kasteel in Ukkel blijven dus te koop.
 
-### [Een op de vijf gezinnen kan onverwachte uitgave van 1.000 euro niet betalen](https://nieuws.gezinsbond.be/een-op-de-vijf-gezinnen-kan-onverwachte-uitgave-van-1000-euro-niet-betalen-tv6jtz)
+### [Kan je kind zonder jouw toestemming een fitnessabonnement afsluiten? Wet geeft geen duidelijk antwoord](https://vrtnws.be/p.Gvo9xMjwe)
 
-**Gezinsbond** · organisation de la société civile · 04/12/2026 à 06:00 · score `12`
+**VRT NWS** · média d'information · 04/12/2026 à 06:00 · score `16`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 6 heures.
+**Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; contrôle, droits ou responsabilité publique.
+
+> Extrait fourni par la source : Mogen minderjarigen een fitnessabonnement afsluiten? Het antwoord op die vraag blijkt toch niet zo eenduidig te zijn, ontdekte de redactie van consumentenprogramma WinWin. "Ouderlijk toezicht is essentieel”, zegt sectorfederatie Fitness.be.
+
+### [Réforme des rythmes académiques dans l’enseignement supérieur à travers le décret “Parcours étudiant”: les jeunes sont inquiets et le font savoir](https://www.lavenir.net/actu/societe/2026/12/05/reforme-des-rythmes-academiques-dans-lenseignement-superieur-a-travers-le-decret-parcours-etudiant-les-jeunes-sont-inquiets-et-le-font-savoir-Y7UZKFOF7VDVVBS3FFNIFS33T4/)
+
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 05/12/2026 à 12:00 · score `15`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique.
+
+> Extrait fourni par la source : Pourtant encore au stade d’avant-projet, le décret “Parcours étudiant” suscite son lot d’inquiétudes auprès, précisément, des étudiants de l’enseignement supérieur....
+
+## Politiques publiques et société — autres pistes
+
+### [Le budget wallon 2027 finalement adopté en commission: “Une grosse louche de factures pour les ménages” selon l’opposition socialiste](https://www.lavenir.net/actu/belgique/2026/12/04/le-budget-wallon-2027-finalement-adopte-en-commission-une-grosse-louche-de-factures-pour-les-menages-selon-lopposition-socialiste-KOYBCNF5TVDMNAWMDX4SMRSRBA/)
+
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 04/12/2026 à 12:53 · score `15`
+
+**Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; agenda institutionnel proche.
+
+> Extrait fourni par la source : Les projets de décret portant sur le budget wallon 2027 ont été approuvés majorité contre opposition, ce vendredi 4 décembre 2026, en commission des Affaires générales et du Budget du parlement régional....
+
+### [Recordaantal buitenlandse werknemers actief op Belgische arbeidsmarkt](https://www.gva.be/economie/recordaantal-buitenlandse-werknemers-actief-op-belgische-arbeidsmarkt/165530000.html)
+
+**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 04/12/2026 à 06:15 · score `14`
+
+**Signal éditorial :** publié depuis moins de 36 heures ; impact concret pour la population ; chiffres, étude ou évaluation.
+
+> Extrait fourni par la source : Bijna een op de zes werknemers op de Belgische arbeidsmarkt heeft een buitenlandse nationaliteit. Dat aandeel lag nooit eerder zo hoog, zo blijkt uit een analyse van hr-dienstverlener Acerta. Buitenlandse werknemers zijn vooral aan de slag in de bouwsector, logistiek en transport, en de metaal-maakindustrie.
+
+Autres publications rapprochées automatiquement : [Het Nieuwsblad](https://www.nieuwsblad.be/economie/recordaantal-buitenlandse-werknemers-actief-op-belgische-arbeidsmarkt/165529927.html).
+
+### [Commissioner Hansen's remarks at the 9th European Food Security Crisis preparedness and response Mechanism (EFSCM) Focus meeting on the feed market situation](https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2702)
+
+**Commission européenne** · source publique officielle · 04/12/2026 à 13:15 · score `11`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 36 heures ; agenda institutionnel proche.
+
+> Extrait fourni par la source : European Commission Speech Brussels, 04 Dec 2026 Ladies and gentlemen, Thank you for joining us to the European Food Security Crisis Preparedness and Response Mechanism, also known by its acronym EFSCM. The na...
+
+### [Commission disburses nearly €1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699)
+
+**Commission européenne** · source publique officielle · 04/12/2026 à 10:19 · score `11`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 36 heures ; agenda institutionnel proche.
+
+> Extrait fourni par la source : European Commission Press release Brussels, 04 Dec 2026 Today, the European Commission disbursed €1.79 billion to Ukraine, under €90 billion Ukraine Support Loan. The funding is provided in response to Ukraine's urgent military needs, as it continues to require capability support to defend itself against Russia's war of aggression.
+
+### [Madrid wins 2027 Access City Award for leading the way in accessibility for persons with disabilities](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2698)
+
+**Commission européenne** · source publique officielle · 04/12/2026 à 10:15 · score `11`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 36 heures ; agenda institutionnel proche.
+
+> Extrait fourni par la source : European Commission Press release Brussels, 04 Dec 2026 Madrid, Spain's capital, won the 2027 Access City Award, for its outstanding efforts to make the city accessible for persons with disabilities, backed by significant planning and investment. Through its Accessibility 3.0 model and Strategic Plan for Universal Accessibility, Madrid embeds accessibility across municipal policies and services with a dedicated department to oversee coordination. The city invested almost €1 billion in accessibility between 2020 and 2025.
+
+## Justice, droits et contrôle — autres pistes
+
+### [Gerecht onderzoekt mogelijke fraude en corruptie bij aanstelling topman FOD Justitie, die werd voorgedragen door minister Verlinden](https://www.standaard.be/binnenland/gerecht-onderzoekt-mogelijke-fraude-en-corruptie-bij-aanstelling-topman-fod-justitie-die-werd-voorgedragen-door-minister-verlinden/165519400.html)
+
+**De Standaard** · média d'information · article possiblement réservé aux abonnés · 04/12/2026 à 12:10 · score `14`
+
+**Signal éditorial :** publié depuis moins de 36 heures ; chiffres, étude ou évaluation ; contrôle, droits ou responsabilité publique.
+
+> Extrait fourni par la source : Het parket van Brussel heeft een gerechtelijk onderzoek geopend naar de voorzitter van de federale overheidsdienst Justitie en de adjunct-kabinetschef van minister Annelies Verlinden (CD&V). Er is sprake van mogelijke fraude en corruptie bij de recente benoeming van de topman van Justitie.
+
+## Économie, emploi et consommateurs — autres pistes
+
+### [Strengere voorwaarden gaan op 1 januari in: dit betekent de pensioenhervorming voor jouw pensioen](https://www.hbvl.be/economie/strengere-voorwaarden-gaan-op-1-januari-in-dit-betekent-de-pensioenhervorming-voor-jouw-pensioen/165588735.html)
+
+**Het Belang van Limburg** · média d'information · article possiblement réservé aux abonnés · 05/12/2026 à 03:00 · score `15`
+
+**Signal éditorial :** publié depuis moins de 24 heures ; impact concret pour la population ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : Kan je nog op je 63ste stoppen? Wat kost een malus? En wat verandert aan je pensioenbedrag? Vanaf 1 januari gelden nieuwe regels. Wij scheppen duidelijkheid in het kluwen van de pensioenhervorming.
+
+### [Cheminées en surchauffe à cause du bois de mauvaise qualité: l’hiver et les prix de l’énergie font flamber les risques](https://www.rtbf.be/article/cheminees-en-surchauffe-a-cause-du-bois-de-mauvaise-qualite-l-hiver-et-les-prix-de-l-energie-font-flamber-les-risques-11825326)
+
+**RTBF Info** · média d'information · 05/12/2026 à 10:15 · score `14`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population.
+
+> Extrait fourni par la source : Quelques planches de palette dans la cheminée, une belle flamme et la température qui augmente de quelques degrés. Quand...
+
+### [Énergie: faut-il encore passer à un contrat fixe cet hiver?](https://www.lecho.be/r/t/1/id/10708156)
+
+**L'Echo** · média d'information · article possiblement réservé aux abonnés · 05/12/2026 à 05:02 · score `14`
+
+**Signal éditorial :** publié depuis moins de 12 heures ; impact concret pour la population.
+
+> Extrait fourni par la source : Les tarifs fixes diminuent en décembre, mais l’énergie reste chère. Faut-il bloquer son tarif, attendre ou changer de fournisseur? Nos conseils.
+
+### [Collega getuigt hoe Jean Claude Ledegen in 1998 meisje (15) verkrachtte aan station van Leuven: “Hij kwam terug en zei: ‘Dat was plezant’”](https://www.hln.be/binnenland/collega-getuigt-hoe-jean-claude-ledegen-in-1998-meisje-15-verkrachtte-aan-station-van-leuven-hij-kwam-terug-en-zei-dat-was-plezant~af954c00/)
+
+**Het Laatste Nieuws** · média d'information · article possiblement réservé aux abonnés · 04/12/2026 à 06:00 · score `14`
+
+**Signal éditorial :** publié depuis moins de 36 heures ; impact concret pour la population ; contrôle, droits ou responsabilité publique.
+
+> Extrait fourni par la source : Jean Claude Ledegen werd in 2000 veroordeeld voor zedenfeiten. Volgens zijn toenmalige collega Wesley Van Tichelt (48) houdt de veroordeling verband met feiten van twee jaar eerder. Ledegen zou op een ochtend in oktober 1998 een minderjarig meisje aan het station van Leuven hebben verkracht. Ledegen was daar aan het werk als bulldozerchauffeur; het meisje wachtte er aan de bushalte op haar vervoer naar school. “Hij was niet eens verbaasd toen een politiecombi op de werf arriveerde.”
 
 ## Méthode et limites
 

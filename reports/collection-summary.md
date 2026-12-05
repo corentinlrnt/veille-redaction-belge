@@ -1,12 +1,12 @@
 # Collecte des contenus structurés
 
-Généré le `2026-12-04T05:50:21.761508Z` par `veille-redaction-belge/collector-0.1.0`.
+Généré le `2026-12-05T14:09:46.837397Z` par `veille-redaction-belge/collector-0.1.0`.
 
 - Flux configurés : **63**
-- Flux collectés : **59**
-- Flux en erreur : **4**
-- Éléments conservés : **3188**
-- Sources contributrices : **44**
+- Flux collectés : **58**
+- Flux en erreur : **5**
+- Éléments conservés : **2843**
+- Sources contributrices : **42**
 
 | Source | Flux | Statut | Format | Éléments | Erreur |
 | --- | --- | --- | --- | ---: | --- |
@@ -23,7 +23,7 @@ Généré le `2026-12-04T05:50:21.761508Z` par `veille-redaction-belge/collector
 | `csp_dg_party` | `csp_dg_party_rss` | `ok` | `rss` | 20 | — |
 | `cwape` | `cwape_rss` | `ok` | `rss` | 10 | — |
 | `de_lijn` | `de_lijn_press_rss` | `ok` | `rss` | 10 | — |
-| `de_morgen` | `de_morgen_rss` | `ok` | `rss` | 30 | — |
+| `de_morgen` | `de_morgen_rss` | `ok` | `rss` | 29 | — |
 | `de_standaard` | `de_standaard_rss` | `ok` | `rss` | 50 | — |
 | `de_tijd` | `de_tijd_rss` | `ok` | `rss` | 10 | — |
 | `defence` | `defence_rss` | `ok` | `rss` | 256 | — |
@@ -32,7 +32,7 @@ Généré le `2026-12-04T05:50:21.761508Z` par `veille-redaction-belge/collector
 | `ecolo_party` | `ecolo_party_rss` | `ok` | `rss` | 10 | — |
 | `eu_commission` | `eu_commission_press_rss` | `ok` | `rss` | 10 | — |
 | `federal_press` | `federal_rss` | `http_error` | `unknown` | 0 | HTTP 403: Forbidden |
-| `focus_wtv` | `focus_wtv_rss` | `ok` | `rss` | 10 | — |
+| `focus_wtv` | `focus_wtv_rss` | `network_error` | `unknown` | 0 | Connexion impossible: The read operation timed out |
 | `fps_economy` | `economy_atom` | `ok` | `atom` | 20 | — |
 | `fps_finance` | `finance_rss` | `ok` | `rss` | 10 | — |
 | `fps_mobility` | `mobility_rss` | `ok` | `rss` | 10 | — |
@@ -70,6 +70,6 @@ Généré le `2026-12-04T05:50:21.761508Z` par `veille-redaction-belge/collector
 | `tv_lux` | `tv_lux_rss` | `ok` | `rss` | 24 | — |
 | `vivant_dg_party` | `vivant_dg_party_rss` | `ok` | `rss` | 10 | — |
 | `vrt_nws` | `vrt_nws_rss` | `ok` | `atom` | 50 | — |
-| `walloon_parliament` | `walloon_parliament_calendar_rss` | `ok` | `rss` | 2 | — |
+| `walloon_parliament` | `walloon_parliament_calendar_rss` | `ok` | `rss` | 1 | — |
 | `walloon_parliament` | `walloon_parliament_current_questions_rss` | `ok` | `rss` | 6 | — |
 | `walloon_parliament` | `walloon_parliament_written_questions_rss` | `ok` | `rss` | 6 | — |
