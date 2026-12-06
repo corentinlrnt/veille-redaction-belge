@@ -1,16 +1,16 @@
 # Santé des accès
 
-Généré le `2026-12-05T14:18:32.176958Z` par `veille-redaction-belge/0.1.0`.
+Généré le `2026-12-06T14:23:23.289823Z` par `veille-redaction-belge/0.1.0`.
 
 - Accès configurés et actifs : **286**
 - Accès testés : **286**
-- Accès opérationnels : **219**
-- Accès en erreur ou bloqués : **67**
-- Flux candidats découverts : **75**
+- Accès opérationnels : **220**
+- Accès en erreur ou bloqués : **66**
+- Flux candidats découverts : **80**
 
 | Source | Accès | Statut | HTTP | Format attendu → reçu | Robots | Flux trouvés |
 | --- | --- | --- | ---: | --- | --- | ---: |
-| Académie de recherche et d'enseignement supérieur | Actualités | `network_error` | — | `html → unknown` | `allowed` | 0 |
+| Académie de recherche et d'enseignement supérieur | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Actiris | Actualités | `ok` | 200 | `html → html` | `missing` | 0 |
 | Administration de la Fédération Wallonie-Bruxelles | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Administration flamande | Nieuwsberichten | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -36,7 +36,7 @@ Généré le `2026-12-05T14:18:32.176958Z` par `veille-redaction-belge/0.1.0`.
 | AVS | Regionaal nieuws | `ok` | 200 | `html → html` | `allowed` | 1 |
 | Banque centrale européenne | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 1 |
 | Banque centrale européenne | Communiqués de presse RSS | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| Banque nationale de Belgique | Communiqués de presse | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
+| Banque nationale de Belgique | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 3 |
 | Bond Beter Leefmilieu | Nieuws | `http_error` | 403 | `html → unknown` | `allowed` | 0 |
 | Boukè | Actualités régionales | `ok` | 200 | `html → html` | `allowed` | 0 |
 | BRF Nachrichten | BRF Nachrichten | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -91,7 +91,7 @@ Généré le `2026-12-05T14:18:32.176958Z` par `veille-redaction-belge/0.1.0`.
 | Cour des comptes | Actualités | `ok` | 200 | `html → html` | `allowed` | 1 |
 | Cour des comptes | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Cour des comptes européenne | Portail et actualités | `ok` | 200 | `html → html` | `missing` | 1 |
-| CSC | Actualités et communiqués | `network_error` | — | `html → unknown` | `allowed` | 0 |
+| CSC | Actualités et communiqués | `ok` | 200 | `html → html` | `allowed` | 0 |
 | CSP Ostbelgien | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | De Lijn | Espace presse | `ok` | 200 | `html → html` | `allowed` | 1 |
 | De Lijn | Flux presse | `ok` | 200 | `rss → rss` | `allowed` | 0 |
@@ -113,11 +113,11 @@ Généré le `2026-12-05T14:18:32.176958Z` par `veille-redaction-belge/0.1.0`.
 | FGTB | Presse | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Focus & WTV | Focus en WTV RSS | `parse_error` | 200 | `rss → rss` | `allowed` | 0 |
 | Focus & WTV | Regionaal nieuws | `ok` | 200 | `html → html` | `allowed` | 1 |
-| Fédération des Entreprises de Belgique | Presse | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
+| Fédération des Entreprises de Belgique | Presse | `ok` | 200 | `html → html` | `allowed` | 2 |
 | Gazet van Antwerpen | Nieuwsfeed | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Gezinsbond | Persberichten | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Gouvernement de la Fédération Wallonie-Bruxelles | Communiqués de presse | `ok` | 200 | `html → html` | `missing` | 0 |
-| Gouvernement de la Fédération Wallonie-Bruxelles | Ordres du jour | `network_error` | — | `html → unknown` | `missing` | 0 |
+| Gouvernement de la Fédération Wallonie-Bruxelles | Ordres du jour | `ok` | 200 | `html → html` | `missing` | 0 |
 | Gouvernement flamand | Décisions du gouvernement | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Gouvernement wallon | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Greenpeace Belgique | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
@@ -179,7 +179,7 @@ Généré le `2026-12-05T14:18:32.176958Z` par `veille-redaction-belge/0.1.0`.
 | Office national de sécurité sociale | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Orde van Vlaamse Balies | Nieuws en events | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Ostbelgien Statistik | Aktuelles | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Parlement de la Communauté germanophone | Termine | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Parlement de la Communauté germanophone | Termine | `network_error` | — | `html → unknown` | `allowed` | 0 |
 | Parlement de la Fédération Wallonie-Bruxelles | Agenda | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Parlement de la Région de Bruxelles-Capitale | Agenda | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Parlement de Wallonie | Actualités et travaux | `ok` | 200 | `html → html` | `allowed` | 10 |
@@ -252,7 +252,7 @@ Généré le `2026-12-05T14:18:32.176958Z` par `veille-redaction-belge/0.1.0`.
 | STIB | Flux presse | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Sudinfo | Accueil et actualités | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | Sudinfo | Flux principal | `http_error` | 403 | `rss → unknown` | `unknown` | 0 |
-| Sénat de Belgique | Actualités institutionnelles | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Sénat de Belgique | Actualités institutionnelles | `network_error` | — | `html → unknown` | `allowed` | 0 |
 | Team Fouad Ahidar | Page publique Instagram | `blocked_by_robots` | — | `html → unknown` | `disallowed` | 0 |
 | TEC | Espace presse | `ok` | 200 | `html → html` | `allowed` | 1 |
 | TEC | Flux presse | `ok` | 200 | `rss → rss` | `allowed` | 0 |
@@ -273,7 +273,7 @@ Généré le `2026-12-05T14:18:32.176958Z` par `veille-redaction-belge/0.1.0`.
 | UCM | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Unia | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Union nationale des Mutualités Libres | Actualités | `ok` | 200 | `html_articles → html` | `allowed` | 0 |
-| Union nationale des Mutualités Libérales | Actualités | `ok` | 200 | `html_articles → html` | `allowed` | 0 |
+| Union nationale des Mutualités Libérales | Actualités | `http_error` | 503 | `html_articles → unknown` | `allowed` | 0 |
 | Union nationale des mutualités neutres | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Union nationale des mutualités socialistes Solidaris | Actualités Solidaris Wallonie | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Union nationale des mutualités socialistes Solidaris | Nieuws Solidaris Vlaanderen | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -293,6 +293,6 @@ Généré le `2026-12-05T14:18:32.176958Z` par `veille-redaction-belge/0.1.0`.
 | VRT NWS | VRT NWS | `ok` | 200 | `html → html` | `allowed` | 2 |
 | VTM NIEUWS | VTM NIEUWS | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | Wallonie Entreprendre | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Wallonie-Bruxelles Enseignement | Actualités | `blocked_by_robots` | — | `html → unknown` | `disallowed` | 0 |
+| Wallonie-Bruxelles Enseignement | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Wirtschafts- und Sozialrat der Deutschsprachigen Gemeinschaft | Aktuelles | `ok` | 200 | `html → html` | `allowed` | 1 |
 | Wonen in Vlaanderen | Nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
