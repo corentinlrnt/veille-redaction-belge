@@ -1,179 +1,22 @@
 {
   "schema_version": 1,
   "generator": "veille-redaction-belge/briefing-0.1.0",
-  "generated_at": "2026-12-05T14:09:47.108921Z",
+  "generated_at": "2026-12-06T14:17:46.984206Z",
   "summary": {
-    "collected_items": 2843,
-    "selected_items": 22,
-    "excluded_items": 1,
-    "excluded_by_rule": {
-      "agrégat institutionnel sans sujet unique": 1
-    },
+    "collected_items": 2842,
+    "selected_items": 3,
+    "excluded_items": 0,
+    "excluded_by_rule": {},
     "minimum_score": 10,
     "minimum_score_by_source_class": {
       "news_media": 14
     },
     "by_section": {
-      "politics": 14,
-      "justice": 3,
-      "economy": 5
+      "politics": 2,
+      "justice": 1
     }
   },
   "items": [
-    {
-      "item_id": "735ac612b2f843d27c6a8852",
-      "source_id": "ps_party",
-      "source_name": "Parti Socialiste",
-      "source_class": "political_party",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "political_actor",
-      "access_model": "",
-      "endpoint_id": "ps_party_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|communiqués|réformes",
-      "language": "fr",
-      "title": "Le PS demande la démission de la ministre de la Justice Annelies Verlinden",
-      "url": "http://www.ps.be/le_ps_demande_la_d_mission_de_la_ministre_de_la_justice_annelies_verlinden",
-      "summary": "Après la débâcle i-Police, c’est un nouveau scandale qui frappe la ministre de la Justice et son cabinet: la désignation du directeur du SPF Justice est aujourd’hui au cœur d’une enquête qui a amené à une double inculpation, celle d’une directrice adjointe du cabinet Verlinden et celle du directeur en question.",
-      "published_at": "2026-12-04T15:15:09Z",
-      "retrieved_at": "2026-12-05T14:09:00.957045Z",
-      "categories": [],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 21,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 8,
-      "matched_signals": [
-        "evidence",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type communiqués",
-        "publié depuis moins de 24 heures",
-        "chiffres, étude ou évaluation",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "527ed2672646c165d59d487b",
-      "source_id": "mr_party",
-      "source_name": "Mouvement Réformateur",
-      "source_class": "political_party",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "political_actor",
-      "access_model": "",
-      "endpoint_id": "mr_party_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|communiqués|réformes",
-      "language": "fr",
-      "title": "Par la voix de Diana Nikolic, le MR pose ses balises pour le futur décret « Parcours étudiant » dans l'enseignement supérieur",
-      "url": "https://www.mr.be/actu/actualites-2/par-la-voix-de-diana-nikolic-le-mr-pose-ses-balises-pour-le-futur-decret-parcours-etudiant-dans-l-enseignement-superieur-2175",
-      "summary": "Diana Nikolic, cheffe de groupe MR au Parlement de la Fédération Wallonie-Bruxelles, a pris la parole au nom du MR dans Le Soir, au sujet de l'avant-projet de la ministre-présidente Elisabeth Degryse...",
-      "published_at": "2026-12-04T21:07:10Z",
-      "retrieved_at": "2026-12-05T14:09:02.208913Z",
-      "categories": [],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 20,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 16,
-      "matched_signals": [
-        "public_decision"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type communiqués",
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "e036e28f10d4a9e298ace27b",
-      "source_id": "mr_party",
-      "source_name": "Mouvement Réformateur",
-      "source_class": "political_party",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "political_actor",
-      "access_model": "",
-      "endpoint_id": "mr_party_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|communiqués|réformes",
-      "language": "fr",
-      "title": "Sauvetage animalier: 200.000 euros pour équiper neuf zones de secours wallonnes",
-      "url": "https://www.mr.be/actu/actualites-2/sauvetage-animalier-200-000-euros-pour-equiper-neuf-zones-de-secours-wallonnes-2173",
-      "summary": "Le Ministre-Président et Ministre du bien-être animal, Adrien Dolimont, a décidé d’accorder 200.000 euros à neuf zones de secours pour équiper les pompiers qui interviennent auprès d’animaux en détres...",
-      "published_at": "2026-12-04T20:52:09Z",
-      "retrieved_at": "2026-12-05T14:09:02.208913Z",
-      "categories": [],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 19,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 8,
-      "matched_signals": [
-        "public_decision"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type communiqués",
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "8ca654445a4dcd120471a325",
-      "source_id": "mr_party",
-      "source_name": "Mouvement Réformateur",
-      "source_class": "political_party",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "political_actor",
-      "access_model": "",
-      "endpoint_id": "mr_party_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|communiqués|réformes",
-      "language": "fr",
-      "title": "Culture: Georges-Louis Bouchez veut une politique plus libre, plus efficace et ouverte à tous",
-      "url": "https://www.mr.be/actu/actualites-2/culture-georges-louis-bouchez-veut-une-politique-plus-libre-plus-efficace-et-ouverte-a-tous-2170",
-      "summary": "À la veille du colloque sur la culture, le Président du MR a détaillé les propositions du MR dans une interview accordée à La DH. Georges-Louis Bouchez plaide pour une réforme en profondeur de la poli...",
-      "published_at": "2026-12-04T15:07:15Z",
-      "retrieved_at": "2026-12-05T14:09:02.208913Z",
-      "categories": [],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 19,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 10,
-      "matched_signals": [
-        "public_decision"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type communiqués",
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique"
-      ],
-      "related_items": []
-    },
     {
       "item_id": "9c7f5843d7eeb4a5e8e1f823",
       "source_id": "bruzz",
@@ -191,14 +34,14 @@
       "url": "https://www.bruzz.be/actua/mobiliteit/vanaf-2027-kan-brussel-eigen-opleiding-voor-rijexaminatoren-organiseren-2026-12-05",
       "summary": "Vanaf januari kan een opleiding voor nieuwe rijexaminatoren georganiseerd worden in het Brussels Gewest. Donderdag moet de Brusselse regering een besluit goedkeuren dat dit mogelijk maakt.",
       "published_at": "2026-12-05T08:18:30Z",
-      "retrieved_at": "2026-12-05T14:09:05.588915Z",
+      "retrieved_at": "2026-12-06T14:17:38.815073Z",
       "categories": [
         "Mobiliteit"
       ],
       "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 18,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 15,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 6,
@@ -207,8 +50,47 @@
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "051437aa889e245747a6292c",
+      "source_id": "dhnet",
+      "source_name": "DH Les Sports+",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "dhnet_rss",
+      "endpoint_label": "Flux actualités",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "fr",
+      "title": "Téléthon 2026: le nombre de promesses de dons en hausse par rapport à 2025, mais le record n'a pas été battu",
+      "url": "https://www.dhnet.be/actu/sante/2026/12/06/telethon-2026-le-nombre-de-promesses-de-dons-en-hausse-par-rapport-a-2025-mais-le-record-na-pas-ete-battu-AD5ACCW46ZCXVEAIDEY2CWEPTQ/",
+      "summary": "Au terme des 30 heures de marathon télévisé sur les chaînes de France Télévisions, le compteur a affiché très exactement 83.819.032 euros, ont annoncé les organisateurs....",
+      "published_at": "2026-12-06T07:12:58Z",
+      "retrieved_at": "2026-12-06T14:17:37.504761Z",
+      "categories": [
+        "Santé"
+      ],
+      "first_seen_at": "2026-12-06T14:17:46.554127Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 14,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 2,
+      "matched_signals": [
+        "evidence",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 12 heures",
+        "chiffres, étude ou évaluation",
         "changement, alerte ou échéance"
       ],
       "related_items": []
@@ -233,9 +115,9 @@
       "retrieved_at": "2026-12-05T14:09:05.211862Z",
       "categories": [],
       "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 17,
+      "score": 14,
       "section_id": "justice",
       "section_label": "Justice, droits et contrôle",
       "section_strength": 4,
@@ -244,630 +126,9 @@
         "accountability"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "chiffres, étude ou évaluation",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "dd7dd7c5908778fb68f25a29",
-      "source_id": "lecho",
-      "source_name": "L'Echo",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lecho_rss",
-      "endpoint_label": "Flux actualité",
-      "content_scope": "actualités|presse|économie|Belgique",
-      "language": "fr",
-      "title": "Nvidia reconnait des faiblesses dans les procédures de contrôle",
-      "url": "https://www.lecho.be/r/t/1/id/10708372",
-      "summary": "Dans un document publié par le gendarme américain de la Bourse (SEC), Nvidia dit avoir «identifié des faiblesses importantes» dans ses procédures de contrôle financier. Jensen Huang sera à nouveau entendu par des parlementaires américains le 10 décembre.",
-      "published_at": "2026-12-05T10:03:48Z",
-      "retrieved_at": "2026-12-05T14:09:05.658999Z",
-      "categories": [
-        "Dossiers"
-      ],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "justice",
-      "section_label": "Justice, droits et contrôle",
-      "section_strength": 2,
-      "matched_signals": [
-        "accountability",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "contrôle, droits ou responsabilité publique",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "8a5b5971363262dbb9d365f5",
-      "source_id": "la_libre",
-      "source_name": "La Libre Belgique",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "la_libre_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Immanquable: une situation jamais-vue lors d'une réunion convoquée par Bart De Wever, un sujet agite le PS ces derniers jours",
-      "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/04/immanquable-une-situation-jamais-vue-lors-dune-reunion-convoquee-par-bart-de-wever-des-discussions-agitees-pour-le-ps-sur-limmigration-TGW26BKVXBAJXJGRFACOPPLS6Y/",
-      "summary": "Ce vendredi, il est question de la semaine d'enfer que Conner Rousseau a fait vivre à Bart De Wever, du bureau du PS où les socialistes n'ont pas réussi à se mettre d'accord sur l'immigration et du soldat Verlinden qui se retrouve à nouveau en terrain miné....",
-      "published_at": "2026-12-04T15:16:14Z",
-      "retrieved_at": "2026-12-05T14:09:04.204647Z",
-      "categories": [
-        "Politique belge"
-      ],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "6c401d5bda704cf05f60bcb1",
-      "source_id": "lavenir",
-      "source_name": "L'Avenir",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lavenir_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique|terrain",
-      "language": "fr",
-      "title": "La taxe déchets augmente un peu partout en Wallonie: à contre-courant, une Commune la diminue de 3 euros",
-      "url": "https://www.lavenir.net/actu/discover/2026/12/04/la-taxe-dechets-augmente-un-peu-partout-en-wallonie-a-contre-courant-une-commune-la-diminue-de-3-euros-KGKCS2LEYBB43ODNNG65URDK4Y/",
-      "summary": "La gestion des déchets coûte cher et de nombreuses Communes wallonnes ont dû se résoudre à augmenter la taxe forfaitaire pour 2027. En province de Liège, une Commune a décidé de la réduire de 3 euros....",
-      "published_at": "2026-12-04T14:21:41Z",
-      "retrieved_at": "2026-12-05T14:09:05.623107Z",
-      "categories": [
-        "Discover"
-      ],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 2,
-      "matched_signals": [
-        "public_decision",
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "d5e5cac55dbb5200cf1f5dce",
-      "source_id": "bruzz",
-      "source_name": "BRUZZ",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "bruzz_rss",
-      "endpoint_label": "Flux général",
-      "content_scope": "actualités|presse|terrain|Bruxelles",
-      "language": "nl|fr|en",
-      "title": "Gérald Hibert definitief overkop: koopt steenrijke Fransman zijn winkelpanden in Brussel?",
-      "url": "https://www.bruzz.be/actua/economie/gerald-hibert-definitief-overkop-koopt-steenrijke-fransman-zijn-winkelpanden-brussel-2026-12-04",
-      "summary": "Het faillissement van vastgoedmagnaat Gérald Hibert is definitief. Dat heeft het Brussels hof van beroep beslist. Hiberts winkelpanden in de Louizawijk en zijn kasteel in Ukkel blijven dus te koop.",
-      "published_at": "2026-12-04T13:17:18Z",
-      "retrieved_at": "2026-12-05T14:09:05.588915Z",
-      "categories": [
-        "Economie"
-      ],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 6,
-      "matched_signals": [
-        "public_decision",
-        "accountability"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "45c31ad863a5ee7e199dd96b",
-      "source_id": "vrt_nws",
-      "source_name": "VRT NWS",
-      "source_class": "news_media",
-      "institution_level": "communauté",
-      "geography": "Flandre|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "vrt_nws_rss",
-      "endpoint_label": "Flux VRT NWS",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Kan je kind zonder jouw toestemming een fitnessabonnement afsluiten? Wet geeft geen duidelijk antwoord",
-      "url": "https://vrtnws.be/p.Gvo9xMjwe",
-      "summary": "Mogen minderjarigen een fitnessabonnement afsluiten? Het antwoord op die vraag blijkt toch niet zo eenduidig te zijn, ontdekte de redactie van consumentenprogramma WinWin. \"Ouderlijk toezicht is essentieel”, zegt sectorfederatie Fitness.be.",
-      "published_at": "2026-12-04T05:00:00Z",
-      "retrieved_at": "2026-12-04T05:50:19.080805Z",
-      "categories": [],
-      "first_seen_at": "2026-12-04T05:50:21.702600Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "accountability"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "71f114930887fc1789dd5060",
-      "source_id": "lavenir",
-      "source_name": "L'Avenir",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lavenir_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique|terrain",
-      "language": "fr",
-      "title": "Réforme des rythmes académiques dans l’enseignement supérieur à travers le décret “Parcours étudiant”: les jeunes sont inquiets et le font savoir",
-      "url": "https://www.lavenir.net/actu/societe/2026/12/05/reforme-des-rythmes-academiques-dans-lenseignement-superieur-a-travers-le-decret-parcours-etudiant-les-jeunes-sont-inquiets-et-le-font-savoir-Y7UZKFOF7VDVVBS3FFNIFS33T4/",
-      "summary": "Pourtant encore au stade d’avant-projet, le décret “Parcours étudiant” suscite son lot d’inquiétudes auprès, précisément, des étudiants de l’enseignement supérieur....",
-      "published_at": "2026-12-05T11:00:00Z",
-      "retrieved_at": "2026-12-05T14:09:05.623107Z",
-      "categories": [
-        "Société"
-      ],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 8,
-      "matched_signals": [
-        "public_decision"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "8cc6802befbc65a6ae95a35c",
-      "source_id": "hbvl",
-      "source_name": "Het Belang van Limburg",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Flandre",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "hbvl_rss",
-      "endpoint_label": "Nieuwsfeed",
-      "content_scope": "actualités|presse|terrain",
-      "language": "nl",
-      "title": "Strengere voorwaarden gaan op 1 januari in: dit betekent de pensioenhervorming voor jouw pensioen",
-      "url": "https://www.hbvl.be/economie/strengere-voorwaarden-gaan-op-1-januari-in-dit-betekent-de-pensioenhervorming-voor-jouw-pensioen/165588735.html",
-      "summary": "Kan je nog op je 63ste stoppen? Wat kost een malus? En wat verandert aan je pensioenbedrag? Vanaf 1 januari gelden nieuwe regels. Wij scheppen duidelijkheid in het kluwen van de pensioenhervorming.",
-      "published_at": "2026-12-05T02:00:00Z",
-      "retrieved_at": "2026-12-05T14:09:05.393790Z",
-      "categories": [
-        "Economie"
-      ],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 6,
-      "matched_signals": [
-        "citizen_impact",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "impact concret pour la population",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "4e04d621f0594801054ea4eb",
-      "source_id": "lavenir",
-      "source_name": "L'Avenir",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lavenir_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique|terrain",
-      "language": "fr",
-      "title": "Le budget wallon 2027 finalement adopté en commission: “Une grosse louche de factures pour les ménages” selon l’opposition socialiste",
-      "url": "https://www.lavenir.net/actu/belgique/2026/12/04/le-budget-wallon-2027-finalement-adopte-en-commission-une-grosse-louche-de-factures-pour-les-menages-selon-lopposition-socialiste-KOYBCNF5TVDMNAWMDX4SMRSRBA/",
-      "summary": "Les projets de décret portant sur le budget wallon 2027 ont été approuvés majorité contre opposition, ce vendredi 4 décembre 2026, en commission des Affaires générales et du Budget du parlement régional....",
-      "published_at": "2026-12-04T11:53:52Z",
-      "retrieved_at": "2026-12-05T14:09:05.623107Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 12,
-      "matched_signals": [
-        "public_decision",
-        "agenda"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "agenda institutionnel proche"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "d6270653d13df414ea518598",
-      "source_id": "rtbf_info",
-      "source_name": "RTBF Info",
-      "source_class": "news_media",
-      "institution_level": "communauté",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "rtbf_info_rss",
-      "endpoint_label": "Flux RTBF Info",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Cheminées en surchauffe à cause du bois de mauvaise qualité: l’hiver et les prix de l’énergie font flamber les risques",
-      "url": "https://www.rtbf.be/article/cheminees-en-surchauffe-a-cause-du-bois-de-mauvaise-qualite-l-hiver-et-les-prix-de-l-energie-font-flamber-les-risques-11825326",
-      "summary": "Quelques planches de palette dans la cheminée, une belle flamme et la température qui augmente de quelques degrés. Quand...",
-      "published_at": "2026-12-05T09:15:40Z",
-      "retrieved_at": "2026-12-05T14:09:05.753223Z",
-      "categories": [
-        "REGIONS"
-      ],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 8,
-      "matched_signals": [
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "impact concret pour la population"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "2d40057bc96f5eaf2bb80be5",
-      "source_id": "lecho",
-      "source_name": "L'Echo",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lecho_rss",
-      "endpoint_label": "Flux actualité",
-      "content_scope": "actualités|presse|économie|Belgique",
-      "language": "fr",
-      "title": "Énergie: faut-il encore passer à un contrat fixe cet hiver?",
-      "url": "https://www.lecho.be/r/t/1/id/10708156",
-      "summary": "Les tarifs fixes diminuent en décembre, mais l’énergie reste chère. Faut-il bloquer son tarif, attendre ou changer de fournisseur? Nos conseils.",
-      "published_at": "2026-12-05T04:02:17Z",
-      "retrieved_at": "2026-12-05T14:09:05.658999Z",
-      "categories": [
-        "Mon Argent"
-      ],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 12,
-      "matched_signals": [
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 12 heures",
-        "impact concret pour la population"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "c1bf287c7199a80f31b9bf97",
-      "source_id": "de_standaard",
-      "source_name": "De Standaard",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "de_standaard_rss",
-      "endpoint_label": "Binnenland",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Gerecht onderzoekt mogelijke fraude en corruptie bij aanstelling topman FOD Justitie, die werd voorgedragen door minister Verlinden",
-      "url": "https://www.standaard.be/binnenland/gerecht-onderzoekt-mogelijke-fraude-en-corruptie-bij-aanstelling-topman-fod-justitie-die-werd-voorgedragen-door-minister-verlinden/165519400.html",
-      "summary": "Het parket van Brussel heeft een gerechtelijk onderzoek geopend naar de voorzitter van de federale overheidsdienst Justitie en de adjunct-kabinetschef van minister Annelies Verlinden (CD&V). Er is sprake van mogelijke fraude en corruptie bij de recente benoeming van de topman van Justitie.",
-      "published_at": "2026-12-04T11:10:00Z",
-      "retrieved_at": "2026-12-05T14:09:04.890518Z",
-      "categories": [
-        "Binnenland"
-      ],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "justice",
-      "section_label": "Justice, droits et contrôle",
-      "section_strength": 6,
-      "matched_signals": [
-        "evidence",
-        "accountability"
-      ],
-      "score_reasons": [
         "publié depuis moins de 36 heures",
         "chiffres, étude ou évaluation",
         "contrôle, droits ou responsabilité publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "3fbb50fbd1e97367d54c4e7a",
-      "source_id": "gva",
-      "source_name": "Gazet van Antwerpen",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Flandre",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "gva_rss",
-      "endpoint_label": "Nieuwsfeed",
-      "content_scope": "actualités|presse|terrain",
-      "language": "nl",
-      "title": "Recordaantal buitenlandse werknemers actief op Belgische arbeidsmarkt",
-      "url": "https://www.gva.be/economie/recordaantal-buitenlandse-werknemers-actief-op-belgische-arbeidsmarkt/165530000.html",
-      "summary": "Bijna een op de zes werknemers op de Belgische arbeidsmarkt heeft een buitenlandse nationaliteit. Dat aandeel lag nooit eerder zo hoog, zo blijkt uit een analyse van hr-dienstverlener Acerta. Buitenlandse werknemers zijn vooral aan de slag in de bouwsector, logistiek en transport, en de metaal-maakindustrie.",
-      "published_at": "2026-12-04T05:15:06Z",
-      "retrieved_at": "2026-12-04T05:50:19.174051Z",
-      "categories": [
-        "Economie"
-      ],
-      "first_seen_at": "2026-12-04T05:50:21.702600Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "citizen_impact",
-        "evidence"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "impact concret pour la population",
-        "chiffres, étude ou évaluation"
-      ],
-      "related_items": [
-        {
-          "source_id": "het_nieuwsblad",
-          "source_name": "Het Nieuwsblad",
-          "title": "Recordaantal buitenlandse werknemers actief op Belgische arbeidsmarkt",
-          "url": "https://www.nieuwsblad.be/economie/recordaantal-buitenlandse-werknemers-actief-op-belgische-arbeidsmarkt/165529927.html"
-        }
-      ]
-    },
-    {
-      "item_id": "080092fe66a263baf84e51a8",
-      "source_id": "hln",
-      "source_name": "Het Laatste Nieuws",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "hln_rss",
-      "endpoint_label": "Nieuwsfeed",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Collega getuigt hoe Jean Claude Ledegen in 1998 meisje (15) verkrachtte aan station van Leuven: “Hij kwam terug en zei: ‘Dat was plezant’”",
-      "url": "https://www.hln.be/binnenland/collega-getuigt-hoe-jean-claude-ledegen-in-1998-meisje-15-verkrachtte-aan-station-van-leuven-hij-kwam-terug-en-zei-dat-was-plezant~af954c00/",
-      "summary": "Jean Claude Ledegen werd in 2000 veroordeeld voor zedenfeiten. Volgens zijn toenmalige collega Wesley Van Tichelt (48) houdt de veroordeling verband met feiten van twee jaar eerder. Ledegen zou op een ochtend in oktober 1998 een minderjarig meisje aan het station van Leuven hebben verkracht. Ledegen was daar aan het werk als bulldozerchauffeur; het meisje wachtte er aan de bushalte op haar vervoer naar school. “Hij was niet eens verbaasd toen een politiecombi op de werf arriveerde.”",
-      "published_at": "2026-12-04T05:00:00Z",
-      "retrieved_at": "2026-12-04T05:50:18.271115Z",
-      "categories": [],
-      "first_seen_at": "2026-12-04T05:50:21.702600Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 2,
-      "matched_signals": [
-        "citizen_impact",
-        "accountability"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "impact concret pour la population",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "1221714643bc32a322849377",
-      "source_id": "eu_commission",
-      "source_name": "Commission européenne",
-      "source_class": "institution",
-      "institution_level": "européen",
-      "geography": "Union européenne",
-      "official_status": "official_public",
-      "access_model": "open",
-      "endpoint_id": "eu_commission_press_rss",
-      "endpoint_label": "Press Corner RSS",
-      "content_scope": "communiqués|politique|économie|justice",
-      "language": "en",
-      "title": "Commissioner Hansen's remarks at the 9th European Food Security Crisis preparedness and response Mechanism (EFSCM) Focus meeting on the feed market situation",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2702",
-      "summary": "European Commission Speech Brussels, 04 Dec 2026 Ladies and gentlemen, Thank you for joining us to the European Food Security Crisis Preparedness and Response Mechanism, also known by its acronym EFSCM. The na...",
-      "published_at": "2026-12-04T12:15:22Z",
-      "retrieved_at": "2026-12-05T14:09:07.408057Z",
-      "categories": [
-        "POLICY_AREA=AGRURAL"
-      ],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 11,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [
-        "agenda"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type communiqués",
-        "publié depuis moins de 36 heures",
-        "agenda institutionnel proche"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "f8457562aaf4adbdd7c16a00",
-      "source_id": "eu_commission",
-      "source_name": "Commission européenne",
-      "source_class": "institution",
-      "institution_level": "européen",
-      "geography": "Union européenne",
-      "official_status": "official_public",
-      "access_model": "open",
-      "endpoint_id": "eu_commission_press_rss",
-      "endpoint_label": "Press Corner RSS",
-      "content_scope": "communiqués|politique|économie|justice",
-      "language": "en",
-      "title": "Commission disburses nearly €1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699",
-      "summary": "European Commission Press release Brussels, 04 Dec 2026 Today, the European Commission disbursed €1.79 billion to Ukraine, under €90 billion Ukraine Support Loan. The funding is provided in response to Ukraine's urgent military needs, as it continues to require capability support to defend itself against Russia's war of aggression.",
-      "published_at": "2026-12-04T09:19:31Z",
-      "retrieved_at": "2026-12-05T14:09:07.408057Z",
-      "categories": [
-        "POLICY_AREA=UKRAINE,DEFENCE"
-      ],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 11,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [
-        "agenda"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type communiqués",
-        "publié depuis moins de 36 heures",
-        "agenda institutionnel proche"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "6fad69db8217ea6081f43062",
-      "source_id": "eu_commission",
-      "source_name": "Commission européenne",
-      "source_class": "institution",
-      "institution_level": "européen",
-      "geography": "Union européenne",
-      "official_status": "official_public",
-      "access_model": "open",
-      "endpoint_id": "eu_commission_press_rss",
-      "endpoint_label": "Press Corner RSS",
-      "content_scope": "communiqués|politique|économie|justice",
-      "language": "en",
-      "title": "Madrid wins 2027 Access City Award for leading the way in accessibility for persons with disabilities",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2698",
-      "summary": "European Commission Press release Brussels, 04 Dec 2026 Madrid, Spain's capital, won the 2027 Access City Award, for its outstanding efforts to make the city accessible for persons with disabilities, backed by significant planning and investment. Through its Accessibility 3.0 model and Strategic Plan for Universal Accessibility, Madrid embeds accessibility across municipal policies and services with a dedicated department to oversee coordination. The city invested almost €1 billion in accessibility between 2020 and 2025.",
-      "published_at": "2026-12-04T09:15:30Z",
-      "retrieved_at": "2026-12-05T14:09:07.408057Z",
-      "categories": [
-        "POLICY_AREA=EQUALITY"
-      ],
-      "first_seen_at": "2026-12-05T14:09:46.751730Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 11,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [
-        "agenda"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type communiqués",
-        "publié depuis moins de 36 heures",
-        "agenda institutionnel proche"
       ],
       "related_items": []
     }

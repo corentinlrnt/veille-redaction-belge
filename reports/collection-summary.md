@@ -1,11 +1,11 @@
 # Collecte des contenus structurés
 
-Généré le `2026-12-05T14:09:46.837397Z` par `veille-redaction-belge/collector-0.1.0`.
+Généré le `2026-12-06T14:17:46.657537Z` par `veille-redaction-belge/collector-0.1.0`.
 
 - Flux configurés : **63**
 - Flux collectés : **58**
 - Flux en erreur : **5**
-- Éléments conservés : **2843**
+- Éléments conservés : **2842**
 - Sources contributrices : **42**
 
 | Source | Flux | Statut | Format | Éléments | Erreur |
@@ -23,7 +23,7 @@ Généré le `2026-12-05T14:09:46.837397Z` par `veille-redaction-belge/collector
 | `csp_dg_party` | `csp_dg_party_rss` | `ok` | `rss` | 20 | — |
 | `cwape` | `cwape_rss` | `ok` | `rss` | 10 | — |
 | `de_lijn` | `de_lijn_press_rss` | `ok` | `rss` | 10 | — |
-| `de_morgen` | `de_morgen_rss` | `ok` | `rss` | 29 | — |
+| `de_morgen` | `de_morgen_rss` | `ok` | `rss` | 26 | — |
 | `de_standaard` | `de_standaard_rss` | `ok` | `rss` | 50 | — |
 | `de_tijd` | `de_tijd_rss` | `ok` | `rss` | 10 | — |
 | `defence` | `defence_rss` | `ok` | `rss` | 256 | — |
@@ -32,7 +32,7 @@ Généré le `2026-12-05T14:09:46.837397Z` par `veille-redaction-belge/collector
 | `ecolo_party` | `ecolo_party_rss` | `ok` | `rss` | 10 | — |
 | `eu_commission` | `eu_commission_press_rss` | `ok` | `rss` | 10 | — |
 | `federal_press` | `federal_rss` | `http_error` | `unknown` | 0 | HTTP 403: Forbidden |
-| `focus_wtv` | `focus_wtv_rss` | `network_error` | `unknown` | 0 | Connexion impossible: The read operation timed out |
+| `focus_wtv` | `focus_wtv_rss` | `ok` | `rss` | 10 | — |
 | `fps_economy` | `economy_atom` | `ok` | `atom` | 20 | — |
 | `fps_finance` | `finance_rss` | `ok` | `rss` | 10 | — |
 | `fps_mobility` | `mobility_rss` | `ok` | `rss` | 10 | — |
@@ -56,7 +56,7 @@ Généré le `2026-12-05T14:09:46.837397Z` par `veille-redaction-belge/collector
 | `medor` | `medor_rss` | `ok` | `rss` | 30 | — |
 | `mr_party` | `mr_party_rss` | `ok` | `atom` | 15 | — |
 | `mutualities_free` | `free_mutualities_news` | `ok` | `html` | 1 | — |
-| `mutualities_liberal` | `liberal_mutualities_news` | `ok` | `html` | 1 | — |
+| `mutualities_liberal` | `liberal_mutualities_news` | `http_error` | `unknown` | 0 | HTTP 503: Service Unavailable |
 | `province_namur` | `province_namur_rss` | `ok` | `rss` | 10 | — |
 | `ps_party` | `ps_party_rss` | `ok` | `rss` | 20 | — |
 | `qu4tre` | `qu4tre_rss` | `ok` | `rss` | 30 | — |
