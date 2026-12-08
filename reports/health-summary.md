@@ -1,18 +1,18 @@
 # Santé des accès
 
-Généré le `2026-12-07T16:56:39.216532Z` par `veille-redaction-belge/0.1.0`.
+Généré le `2026-12-08T16:38:51.639679Z` par `veille-redaction-belge/0.1.0`.
 
 - Accès configurés et actifs : **286**
 - Accès testés : **286**
-- Accès opérationnels : **224**
-- Accès en erreur ou bloqués : **62**
+- Accès opérationnels : **220**
+- Accès en erreur ou bloqués : **66**
 - Flux candidats découverts : **79**
 
 | Source | Accès | Statut | HTTP | Format attendu → reçu | Robots | Flux trouvés |
 | --- | --- | --- | ---: | --- | --- | ---: |
 | Académie de recherche et d'enseignement supérieur | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Actiris | Actualités | `ok` | 200 | `html → html` | `missing` | 0 |
-| Administration de la Fédération Wallonie-Bruxelles | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Administration de la Fédération Wallonie-Bruxelles | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Administration flamande | Nieuwsberichten | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Agence fédérale des médicaments et des produits de santé | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Agence fédérale pour la sécurité de la chaîne alimentaire | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -61,7 +61,7 @@ Généré le `2026-12-07T16:56:39.216532Z` par `veille-redaction-belge/0.1.0`.
 | Chambre des représentants | Réunions vidéo planifiées | `ok` | 200 | `chamber_live → json` | `unknown` | 0 |
 | CIRÉ | Communiqués de presse | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Collectif Accessibilité Wallonie Bruxelles | Actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| Collège des cours et tribunaux | Publications | `http_error` | 404 | `html → unknown` | `allowed` | 0 |
+| Collège des cours et tribunaux | Publications | `network_error` | — | `html → unknown` | `allowed` | 0 |
 | Comité permanent de contrôle des services de police | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Comité permanent de contrôle des services de police | Publications | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Commission de Régulation de l'Électricité et du Gaz | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -135,7 +135,7 @@ Généré le `2026-12-07T16:56:39.216532Z` par `veille-redaction-belge/0.1.0`.
 | Institut Bruxellois de Statistique et d'Analyse | Actualités | `ok` | 200 | `html → html` | `allowed` | 2 |
 | Institut Bruxellois de Statistique et d'Analyse | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Institut Bruxellois de Statistique et d'Analyse | Flux des publications | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| Institut fédéral des droits humains | Actualités | `ok` | 200 | `html → html` | `unknown` | 0 |
+| Institut fédéral des droits humains | Actualités | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | Institut fédéral des droits humains | Publications | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | Institut national d'assurance maladie-invalidité | Communiqués de presse | `ok` | 200 | `html_articles → html` | `allowed` | 0 |
 | Institut national d'assurance maladie-invalidité | Nouvelles | `ok` | 200 | `html_articles → html` | `allowed` | 0 |
@@ -166,7 +166,7 @@ Généré le `2026-12-07T16:56:39.216532Z` par `veille-redaction-belge/0.1.0`.
 | Moustique | Accueil et actualités | `ok` | 200 | `html → html` | `allowed` | 1 |
 | Mouvement Réformateur | Flux des actualités | `ok` | 200 | `rss → atom` | `allowed` | 0 |
 | Myria | Actualités | `ok` | 200 | `html → html` | `missing` | 0 |
-| Médiateur fédéral | Pour la presse | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Médiateur fédéral | Pour la presse | `network_error` | — | `html → unknown` | `allowed` | 0 |
 | Médor | Derniers articles | `ok` | 200 | `html → html` | `missing` | 1 |
 | Médor | Flux des derniers articles | `ok` | 200 | `rss → rss` | `missing` | 0 |
 | N-VA | Nieuws | `http_error` | 403 | `html → unknown` | `allowed` | 0 |
@@ -240,7 +240,7 @@ Généré le `2026-12-07T16:56:39.216532Z` par `veille-redaction-belge/0.1.0`.
 | SPF Justice | Nouvelles | `ok` | 200 | `html → html` | `allowed` | 1 |
 | SPF Mobilité et Transports | Actualités | `ok` | 200 | `html → html` | `allowed` | 1 |
 | SPF Mobilité et Transports | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| SPF Santé publique Sécurité de la Chaîne alimentaire et Environnement | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
+| SPF Santé publique Sécurité de la Chaîne alimentaire et Environnement | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | SPF Stratégie et Appui | Actualités | `ok` | 200 | `html → html` | `allowed` | 1 |
 | SPF Sécurité sociale | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | SPF Économie | Flux des communiqués | `ok` | 200 | `atom → atom` | `allowed` | 0 |
@@ -252,12 +252,12 @@ Généré le `2026-12-07T16:56:39.216532Z` par `veille-redaction-belge/0.1.0`.
 | STIB | Flux presse | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Sudinfo | Accueil et actualités | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | Sudinfo | Flux principal | `http_error` | 403 | `rss → unknown` | `unknown` | 0 |
-| Sénat de Belgique | Actualités institutionnelles | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Sénat de Belgique | Actualités institutionnelles | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | Team Fouad Ahidar | Page publique Instagram | `blocked_by_robots` | — | `html → unknown` | `disallowed` | 0 |
 | TEC | Espace presse | `ok` | 200 | `html → html` | `allowed` | 1 |
 | TEC | Flux presse | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Testachats | Communiqués | `ok` | 200 | `html → html` | `allowed` | 1 |
-| Trends | Home en economisch nieuws | `http_error` | 405 | `html → unknown` | `allowed` | 0 |
+| Trends | Home en economisch nieuws | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Trends Data News | AI en technologie | `http_error` | 405 | `html → unknown` | `allowed` | 0 |
 | Trends Data News | IA et technologies | `http_error` | 405 | `html → unknown` | `allowed` | 0 |
 | Trends Z | Trends Z francophone | `http_error` | 405 | `html → unknown` | `allowed` | 0 |
@@ -266,7 +266,7 @@ Généré le `2026-12-07T16:56:39.216532Z` par `veille-redaction-belge/0.1.0`.
 | TV Com | Actualités régionales | `ok` | 200 | `html → html` | `allowed` | 0 |
 | TV Limburg | Regionaal nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
 | TV Lux | Actualités régionales | `ok` | 200 | `html → html` | `allowed` | 1 |
-| TV Lux | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
+| TV Lux | Flux des actualités | `parse_error` | 200 | `rss → rss` | `allowed` | 0 |
 | TV Oost | Regionaal nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Télé MB | Actualités régionales | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Télésambre | Actualités régionales | `ok` | 200 | `html → html` | `allowed` | 0 |
