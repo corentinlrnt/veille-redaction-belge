@@ -1,12 +1,12 @@
 # Collecte des contenus structurés
 
-Généré le `2026-12-08T16:29:58.247187Z` par `veille-redaction-belge/collector-0.1.0`.
+Généré le `2026-12-09T18:46:25.560567Z` par `veille-redaction-belge/collector-0.1.0`.
 
 - Flux configurés : **63**
 - Flux collectés : **58**
 - Flux en erreur : **5**
-- Éléments conservés : **3078**
-- Sources contributrices : **39**
+- Éléments conservés : **3047**
+- Sources contributrices : **40**
 
 | Source | Flux | Statut | Format | Éléments | Erreur |
 | --- | --- | --- | --- | ---: | --- |
@@ -16,14 +16,14 @@ Généré le `2026-12-08T16:29:58.247187Z` par `veille-redaction-belge/collector
 | `bx1` | `bx1_rss` | `http_error` | `unknown` | 0 | HTTP 403: Forbidden |
 | `cawab` | `cawab_news` | `ok` | `rss` | 10 | — |
 | `cdv_party` | `cdv_party_rss` | `ok` | `rss` | 20 | — |
-| `chamber` | `chamber_live` | `ok` | `json` | 18 | — |
+| `chamber` | `chamber_live` | `ok` | `json` | 2 | — |
 | `cire` | `cire_press` | `ok` | `rss` | 8 | — |
 | `court_of_audit` | `court_audit_rss` | `ok` | `rss` | 20 | — |
 | `csa` | `csa_press_rss` | `ok` | `rss` | 10 | — |
 | `csp_dg_party` | `csp_dg_party_rss` | `ok` | `rss` | 20 | — |
 | `cwape` | `cwape_rss` | `ok` | `rss` | 10 | — |
 | `de_lijn` | `de_lijn_press_rss` | `ok` | `rss` | 10 | — |
-| `de_morgen` | `de_morgen_rss` | `ok` | `rss` | 27 | — |
+| `de_morgen` | `de_morgen_rss` | `ok` | `rss` | 28 | — |
 | `de_standaard` | `de_standaard_rss` | `ok` | `rss` | 50 | — |
 | `de_tijd` | `de_tijd_rss` | `ok` | `rss` | 10 | — |
 | `defence` | `defence_rss` | `ok` | `rss` | 257 | — |
@@ -67,7 +67,7 @@ Généré le `2026-12-08T16:29:58.247187Z` par `veille-redaction-belge/collector
 | `stib` | `stib_press_rss` | `ok` | `rss` | 10 | — |
 | `sudinfo` | `sudinfo_rss` | `http_error` | `unknown` | 0 | HTTP 403: Forbidden |
 | `tec` | `tec_press_rss` | `ok` | `rss` | 0 | — |
-| `tv_lux` | `tv_lux_rss` | `parse_error` | `unknown` | 0 | not well-formed (invalid token): line 44, column 313 |
+| `tv_lux` | `tv_lux_rss` | `parse_error` | `unknown` | 0 | not well-formed (invalid token): line 161, column 313 |
 | `vivant_dg_party` | `vivant_dg_party_rss` | `ok` | `rss` | 10 | — |
 | `vrt_nws` | `vrt_nws_rss` | `ok` | `atom` | 50 | — |
 | `walloon_parliament` | `walloon_parliament_calendar_rss` | `ok` | `rss` | 1 | — |
