@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "generator": "veille-redaction-belge/briefing-0.1.0",
-  "generated_at": "2026-12-11T21:51:07.349395Z",
+  "generated_at": "2026-12-12T20:33:44.470810Z",
   "summary": {
-    "collected_items": 3126,
-    "selected_items": 36,
-    "excluded_items": 3,
+    "collected_items": 3216,
+    "selected_items": 26,
+    "excluded_items": 2,
     "excluded_by_rule": {
       "actualité étrangère sans angle belge ou effet concret identifié": 1,
-      "agrégat institutionnel sans sujet unique": 2
+      "agrégat institutionnel sans sujet unique": 1
     },
     "minimum_score": 10,
     "minimum_score_by_source_class": {
       "news_media": 14
     },
     "by_section": {
-      "politics": 29,
-      "justice": 3,
-      "economy": 4
+      "politics": 22,
+      "economy": 3,
+      "justice": 1
     }
   },
   "items": [
@@ -38,14 +38,14 @@
       "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/11/reforme-ape-un-nouveau-report-du-vote-en-commission-E7YDRGMBXNEQNOVYMFRI7ONQZE/",
       "summary": "La commission Emploi du Parlement wallon a été réunie en urgence ce matin pour permettre aux députés de voter le décret chapeau de la réforme sur les APE, avant le vote final en plénière la semaine prochaine. L’opposition tente le tout pour le tout, sur fond de crispations. Et d’appels à respecter le règlement....",
       "published_at": "2026-12-11T10:14:45Z",
-      "retrieved_at": "2026-12-11T21:51:05.104885Z",
+      "retrieved_at": "2026-12-12T20:33:34.926961Z",
       "categories": [
         "Politique"
       ],
       "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 26,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 24,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 14,
@@ -56,7 +56,7 @@
         "agenda"
       ],
       "score_reasons": [
-        "publié depuis moins de 12 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "impact concret pour la population",
         "changement, alerte ou échéance",
@@ -84,9 +84,9 @@
       "retrieved_at": "2026-12-11T21:51:01.331769Z",
       "categories": [],
       "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 23,
+      "score": 20,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 6,
@@ -98,11 +98,18 @@
         "producteur institutionnel ou collectif identifié",
         "contenu de type réformes",
         "contenu de type communiqués",
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population",
         "changement, alerte ou échéance"
       ],
-      "related_items": []
+      "related_items": [
+        {
+          "source_id": "mr_party",
+          "source_name": "Mouvement Réformateur",
+          "title": "À Bruxelles, l’emploi doit être accessible à tout âge!",
+          "url": "https://www.mr.be/actu/actualites-2/a-bruxelles-l-emploi-doit-etre-accessible-a-tout-age-2469"
+        }
+      ]
     },
     {
       "item_id": "a8d2d97a3ecba841bc8e1d0d",
@@ -121,12 +128,12 @@
       "url": "https://www.mr.be/actu/actualites-2/un-audit-c-est-trop-peu-il-faut-agir-maintenant-2471",
       "summary": "En séance plénière de la Chambre, la députée fédérale MR Victoria Vandeberg a interrogé la Ministre de la justice sur la rocambolesque évasion de ce début de semaine. Quatre ans après son inauguration...",
       "published_at": "2026-12-11T17:16:39Z",
-      "retrieved_at": "2026-12-11T21:51:01.331769Z",
+      "retrieved_at": "2026-12-12T20:33:29.425619Z",
       "categories": [],
       "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 22,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 19,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 8,
@@ -138,11 +145,94 @@
         "producteur institutionnel ou collectif identifié",
         "contenu de type réformes",
         "contenu de type communiqués",
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "contrôle, droits ou responsabilité publique",
         "agenda institutionnel proche"
       ],
       "related_items": []
+    },
+    {
+      "item_id": "6d45071e390dfde6d229cc54",
+      "source_id": "vrt_nws",
+      "source_name": "VRT NWS",
+      "source_class": "news_media",
+      "institution_level": "communauté",
+      "geography": "Flandre|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "open",
+      "endpoint_id": "vrt_nws_rss",
+      "endpoint_label": "Flux VRT NWS",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "nl",
+      "title": "Nieuwe datum om tot akkoord te komen over overname kernreactoren na verstrijken van deadline",
+      "url": "https://vrtnws.be/p.lOb4AjXBk",
+      "summary": "De ontslagnemende federale regering en energieproducent Engie verlengen de termijn om tot een akkoord te komen over de overname van de Belgische kerncentrales door de staat tot 30 juni 2027. Dat delen de kabinetten van ontslagnemend premier Bart De Wever (N-VA) en minister van Energie Mathieu Bihet (MR) mee in een gezamenlijk persbericht met Engie. De huidige politieke context laat niet toe om vandaag een akkoord te sluiten, maar de partijen willen het geleverde werk niet opgeven, klinkt het.",
+      "published_at": "2026-12-12T18:54:42Z",
+      "retrieved_at": "2026-12-12T20:33:34.763224Z",
+      "categories": [],
+      "first_seen_at": "2026-12-12T20:33:44.152006Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 18,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 8,
+      "matched_signals": [
+        "citizen_impact",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "e8b502bec0f9cc19898ba6c6",
+      "source_id": "gva",
+      "source_name": "Gazet van Antwerpen",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Flandre",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "gva_rss",
+      "endpoint_label": "Nieuwsfeed",
+      "content_scope": "actualités|presse|terrain",
+      "language": "nl",
+      "title": "Federale regering en Engie leggen nieuwe deadline vast om tot akkoord te komen over overname kernreactoren",
+      "url": "https://www.gva.be/binnenland/federale-regering-en-engie-leggen-nieuwe-deadline-vast-om-tot-akkoord-te-komen-over-overname-kernreactoren/166056607.html",
+      "summary": "De aftredende federale regering en de Franse energieproducent Engie verlengen de termijn om tot een akkoord te komen over de overname van de Belgische kerncentrales door de staat tot 30 juni 2027. Dat delen de kabinetten van ontslagnemend premier Bart De Wever (N-VA) en minister van Energie Mathieu Bihet (MR) zaterdag mee in een gezamenlijk persbericht met Engie. De huidige politieke context laat niet toe om vandaag een akkoord te sluiten, maar de partijen willen het geleverde werk niet opgeven, klinkt het.",
+      "published_at": "2026-12-12T18:54:19Z",
+      "retrieved_at": "2026-12-12T20:33:34.071484Z",
+      "categories": [
+        "Binnenland"
+      ],
+      "first_seen_at": "2026-12-12T20:33:44.152006Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 18,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 8,
+      "matched_signals": [
+        "citizen_impact",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": [
+        {
+          "source_id": "hbvl",
+          "source_name": "Het Belang van Limburg",
+          "title": "Federale regering en Engie leggen nieuwe deadline vast om tot akkoord te komen over overname kernreactoren",
+          "url": "https://www.hbvl.be/binnenland/federale-regering-en-engie-leggen-nieuwe-deadline-vast-om-tot-akkoord-te-komen-over-overname-kernreactoren/166056876.html"
+        }
+      ]
     },
     {
       "item_id": "317a48d9ac0e8df9b99a122e",
@@ -164,9 +254,9 @@
       "retrieved_at": "2026-12-11T21:51:01.331769Z",
       "categories": [],
       "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 21,
+      "score": 18,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 8,
@@ -177,51 +267,17 @@
         "producteur institutionnel ou collectif identifié",
         "contenu de type réformes",
         "contenu de type communiqués",
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique"
       ],
-      "related_items": []
-    },
-    {
-      "item_id": "082195949c6ad6f8e5da34c2",
-      "source_id": "csa",
-      "source_name": "Conseil supérieur de l'audiovisuel",
-      "source_class": "regulator",
-      "institution_level": "communauté",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "official_public",
-      "access_model": "",
-      "endpoint_id": "csa_press_rss",
-      "endpoint_label": "Flux des communiqués de presse",
-      "content_scope": "communiqués|décisions|régulation",
-      "language": "fr",
-      "title": "Contrôle annuel de la RTBF: L’éditeur public remplit la très grande majorité de ses obligations et confirme son statut d’acteur central en matière d’information, de promotion culturelle et de soutien à la production indépendante",
-      "url": "https://www.csa.be/302124/controle-annuel-de-la-rtbf-lediteur-public-remplit-la-tres-grande-majorite-de-ses-obligations-et-confirme-son-statut-dacteur-central-en-matiere-dinformation-de-promotion/",
-      "summary": "Le Conseil supérieur de l’audiovisuel publie son avis annuel relatif au contrôle des obligations de la RTBF. Ces obligations sont reprises dans le 6 ème contrat de gestion de l’éditeur. La RTBF doit être en mesure de développer et de proposer une offre de services capable de toucher une grande partie de la population en Fédération Wallonie-Bruxelles, dans toute sa diversité, avec des indicateurs d’application pour la première fois, tels que le quota d’artistes féminines. Elle doit, entre autres, assurer des missions d’intérêt général en matière d’information, valoriser la culture et les…",
-      "published_at": "2026-12-11T07:44:20Z",
-      "retrieved_at": "2026-12-11T21:51:00.571688Z",
-      "categories": [
-        "Actualités générales",
-        "Communiqués de presse"
-      ],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 21,
-      "section_id": "justice",
-      "section_label": "Justice, droits et contrôle",
-      "section_strength": 4,
-      "matched_signals": [
-        "accountability"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type décisions",
-        "contenu de type communiqués",
-        "publié depuis moins de 24 heures",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "related_items": []
+      "related_items": [
+        {
+          "source_id": "mr_party",
+          "source_name": "Mouvement Réformateur",
+          "title": "La Wallonie renforce son réseau de réserves naturelles: plus de 20 000 hectares désormais protégés",
+          "url": "https://www.mr.be/actu/actualites-2/la-wallonie-renforce-son-reseau-de-reserves-naturelles-plus-de-20-000-hectares-desormais-proteges-2474"
+        }
+      ]
     },
     {
       "item_id": "3d9506892094e9ea7d7d0e93",
@@ -245,9 +301,9 @@
         "Wallonie"
       ],
       "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 20,
+      "score": 18,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 6,
@@ -257,10 +313,86 @@
         "agenda"
       ],
       "score_reasons": [
-        "publié depuis moins de 12 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "impact concret pour la population",
         "agenda institutionnel proche"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "6c7f507ef07384fa031abc32",
+      "source_id": "la_libre",
+      "source_name": "La Libre Belgique",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "la_libre_rss",
+      "endpoint_label": "Flux Belgique",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "fr",
+      "title": "Réforme des APE: \"Nous n'abandonnerons pas\", les syndicats poursuivent leur mobilisation",
+      "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/11/reforme-des-ape-nous-nabandonnerons-pas-les-syndicats-poursuivent-leur-mobilisation-7UOZCYQV2NFMLLWUX7XS7MVDJ4/",
+      "summary": "Les syndicats et la société civile se rassembleront jeudi prochain devant le parlement wallon à Namur pour réclamer le report de la réforme des aides à la promotion de l'emploi (APE), prévue au 1er janvier. Dénonçant un manque de transparence et d'informations, ils alertent sur des coupes budgétaires qui pourraient menacer jusqu'à 8.600 emplois dans le secteur non marchand....",
+      "published_at": "2026-12-11T13:23:24Z",
+      "retrieved_at": "2026-12-12T20:33:33.287523Z",
+      "categories": [
+        "Politique belge"
+      ],
+      "first_seen_at": "2026-12-11T21:51:06.901671Z",
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 17,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 8,
+      "matched_signals": [
+        "public_decision",
+        "citizen_impact"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 36 heures",
+        "décision ou réforme publique",
+        "impact concret pour la population"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "1dfbc379ec2058c194909922",
+      "source_id": "hln",
+      "source_name": "Het Laatste Nieuws",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "hln_rss",
+      "endpoint_label": "Nieuwsfeed",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "nl",
+      "title": "Geen nucleaire deal met Engie, wel nieuwe deadline: “Politieke context laat niet toe om akkoord te sluiten”",
+      "url": "https://www.hln.be/binnenland/geen-nucleaire-deal-met-engie-wel-nieuwe-deadline-politieke-context-laat-niet-toe-om-akkoord-te-sluiten~a36306f4/",
+      "summary": "De gevallen federale regering en de Franse energieproducent Engie verlengen de termijn om tot een akkoord te komen over de overname van de Belgische kerncentrales door de staat. De politieke context laat niet toe om vandaag een akkoord te sluiten, maar de partijen willen het geleverde werk niet opgeven, klinkt het in een gezamenlijk persbericht.",
+      "published_at": "2026-12-12T19:27:33Z",
+      "retrieved_at": "2026-12-12T20:33:33.494191Z",
+      "categories": [],
+      "first_seen_at": "2026-12-12T20:33:44.152006Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 16,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 2,
+      "matched_signals": [
+        "citizen_impact",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "changement, alerte ou échéance"
       ],
       "related_items": []
     },
@@ -281,14 +413,14 @@
       "url": "https://www.lavenir.net/regions/namur/rochefort/2026/12/11/trafic-de-stupefiants-un-suspect-arrete-a-rochefort-75HKQL5U2JDNNBD4QR2NRJZINU/",
       "summary": "Le conducteur d'un véhicule qui tentait de fuir un contrôle policier transportait de la cocaïne et de l'héroïne à Rochefort. Il a été privé de liberté, annoncent la police et le parquet ce vendredi 11 décembre 2026....",
       "published_at": "2026-12-11T20:23:57Z",
-      "retrieved_at": "2026-12-11T21:51:05.104885Z",
+      "retrieved_at": "2026-12-12T20:33:34.926961Z",
       "categories": [
         "Rochefort"
       ],
       "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 19,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 16,
       "section_id": "justice",
       "section_label": "Justice, droits et contrôle",
       "section_strength": 4,
@@ -297,7 +429,7 @@
         "accountability"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "contrôle, droits ou responsabilité publique"
       ],
@@ -325,9 +457,9 @@
         "Dossiers"
       ],
       "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 19,
+      "score": 16,
       "section_id": "economy",
       "section_label": "Économie, emploi et consommateurs",
       "section_strength": 8,
@@ -336,7 +468,7 @@
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "changement, alerte ou échéance"
       ],
@@ -364,9 +496,9 @@
         "Belgique"
       ],
       "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 19,
+      "score": 16,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 8,
@@ -375,48 +507,9 @@
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "6c7f507ef07384fa031abc32",
-      "source_id": "la_libre",
-      "source_name": "La Libre Belgique",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "la_libre_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Réforme des APE: \"Nous n'abandonnerons pas\", les syndicats poursuivent leur mobilisation",
-      "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/11/reforme-des-ape-nous-nabandonnerons-pas-les-syndicats-poursuivent-leur-mobilisation-7UOZCYQV2NFMLLWUX7XS7MVDJ4/",
-      "summary": "Les syndicats et la société civile se rassembleront jeudi prochain devant le parlement wallon à Namur pour réclamer le report de la réforme des aides à la promotion de l'emploi (APE), prévue au 1er janvier. Dénonçant un manque de transparence et d'informations, ils alertent sur des coupes budgétaires qui pourraient menacer jusqu'à 8.600 emplois dans le secteur non marchand....",
-      "published_at": "2026-12-11T13:23:24Z",
-      "retrieved_at": "2026-12-11T21:51:02.889077Z",
-      "categories": [
-        "Politique belge"
-      ],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 19,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 8,
-      "matched_signals": [
-        "public_decision",
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 12 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
       ],
       "related_items": []
     },
@@ -437,14 +530,14 @@
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2811",
       "summary": "European Commission Questions and answers Brussels, 11 Dec 2026 Why is the EU issuing green bonds? NextGenerationEU (NGEU) Green Bonds give investors the opportunity to support the financing of climate and environmental acti...",
       "published_at": "2026-12-11T09:55:41Z",
-      "retrieved_at": "2026-12-11T21:51:06.561607Z",
+      "retrieved_at": "2026-12-12T20:33:36.440614Z",
       "categories": [
         "POLICY_AREA=BUDFINPROG"
       ],
       "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 18,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 16,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 6,
@@ -455,7 +548,7 @@
       "score_reasons": [
         "producteur institutionnel ou collectif identifié",
         "contenu de type communiqués",
-        "publié depuis moins de 12 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population",
         "agenda institutionnel proche"
       ],
@@ -478,14 +571,14 @@
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810",
       "summary": "European Commission Press release Brussels, 11 Dec 2026 The 2026 edition of the NextGenerationEU (NGEU) Green Bonds Annual Allocation and Impact Report published yesterday shows that funds raised via NGEU Green Bonds are contributing to an estimated 21.8 million tonnes of CO2 equivalent avoided per year, up from 14 million tonnes the previous year. This is roughly equivalent to the annual carbon footprint of 2.4 million Europeans.",
       "published_at": "2026-12-11T09:52:35Z",
-      "retrieved_at": "2026-12-11T21:51:06.561607Z",
+      "retrieved_at": "2026-12-12T20:33:36.440614Z",
       "categories": [
         "POLICY_AREA=BUDFINPROG"
       ],
       "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 18,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 16,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 6,
@@ -496,49 +589,283 @@
       "score_reasons": [
         "producteur institutionnel ou collectif identifié",
         "contenu de type communiqués",
-        "publié depuis moins de 12 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population",
         "agenda institutionnel proche"
       ],
       "related_items": []
     },
     {
-      "item_id": "06e46ee9c998aec40e256910",
-      "source_id": "csp_dg_party",
-      "source_name": "CSP Ostbelgien",
-      "source_class": "political_party",
-      "institution_level": "communauté",
-      "geography": "Communauté germanophone",
-      "official_status": "political_actor",
-      "access_model": "",
-      "endpoint_id": "csp_dg_party_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|communiqués|réformes",
-      "language": "de",
-      "title": "„Datenschutz und gute Gesundheitsversorgung dürfen wir nicht gegeneinander ausspielen“ - Lukas Teller",
-      "url": "https://www.csp-dg.be/single-post/datenschutz-und-gute-gesundheitsversorgung-d%C3%BCrfen-wir-nicht-gegeneinander-ausspielen-lukas-telle",
-      "summary": "Die Regierung hat Wort gehalten: Der vorliegende Programmdekretentwurf wurde vom Staatsrat geprüft und von verschiedenen Einrichtungen begutachtet. Auch unserem Parlament blieb ausreichend Zeit für eine sorgfältige Beratung. Das ist mehr als eine Frage des Zeitplans. Gerade bei einem Text, der so viele unterschiedliche Lebensbereiche berührt, braucht gute Gesetzgebung Zeit, Transparenz und eine gründliche parlamentarische Prüfung.",
-      "published_at": "2026-12-10T23:00:00Z",
-      "retrieved_at": "2026-12-11T21:51:00.758215Z",
-      "categories": [],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
+      "item_id": "c878c27ba337a47872e5957b",
+      "source_id": "le_soir",
+      "source_name": "Le Soir",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "le_soir_rss",
+      "endpoint_label": "Flux principal",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "fr",
+      "title": "Trois mois de négociations pour un échec: comment le gouvernement De Wever s’est crashé",
+      "url": "https://www.lesoir.be/788164/article/2026-12-12/trois-mois-de-negociations-pour-un-echec-comment-le-gouvernement-de-wever-sest",
+      "summary": "Bart De Wever a remis la démission de son gouvernement au Roi, ce samedi. Retour sur cette interminable saga, où l’Arizona n’est jamais parvenue à se mettre d’accord sur un budget pluriannuel. Jusqu’à tomber.",
+      "published_at": "2026-12-12T18:18:20Z",
+      "retrieved_at": "2026-12-12T20:33:32.367971Z",
+      "categories": [
+        "Politique"
+      ],
+      "first_seen_at": "2026-12-12T20:33:44.152006Z",
       "observation_status": "new",
       "seen_count": 1,
-      "score": 18,
+      "score": 15,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 8,
+      "matched_signals": [
+        "public_decision"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "6380483174dcdf0d9e8be1f2",
+      "source_id": "sudinfo",
+      "source_name": "Sudinfo",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "sudinfo_rss",
+      "endpoint_label": "Flux principal",
+      "content_scope": "actualités|presse|terrain",
+      "language": "fr",
+      "title": "« Chers concitoyens... »: Bart de Wever sort du silence et s’adresse aux Belges après la chute de l’Arizona (vidéo)",
+      "url": "https://www.sudinfo.be/id1239566/article/2026-12-12/chers-concitoyens-bart-de-wever-sort-du-silence-et-sadresse-aux-belges-apres-la",
+      "summary": "Au lendemain de la démission de son gouvernement, Bart De Wever a pris la parole pour expliquer les raisons de cet échec. Le Premier ministre démissionnaire regrette l’absence de volonté politique pour conclure un accord budgétaire et dénonce une crise qui survient « au pire moment ».",
+      "published_at": "2026-12-12T17:48:10Z",
+      "retrieved_at": "2026-12-12T20:33:33.584277Z",
+      "categories": [
+        "Politique"
+      ],
+      "first_seen_at": "2026-12-12T20:33:44.152006Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 15,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 10,
       "matched_signals": [
-        "accountability"
+        "public_decision"
       ],
       "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type communiqués",
-        "publié depuis moins de 24 heures",
-        "contrôle, droits ou responsabilité publique"
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique"
       ],
       "related_items": []
+    },
+    {
+      "item_id": "6fdfe72940a2516204ee1b21",
+      "source_id": "sudinfo",
+      "source_name": "Sudinfo",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "sudinfo_rss",
+      "endpoint_label": "Flux principal",
+      "content_scope": "actualités|presse|terrain",
+      "language": "fr",
+      "title": "Nucléaire belge: la chute du gouvernement De Wever repousse les négociations avec Engie, mais le dossier reste ouvert!",
+      "url": "https://www.sudinfo.be/id1239565/article/2026-12-12/nucleaire-belge-la-chute-du-gouvernement-de-wever-repousse-les-negociations-avec",
+      "summary": "La chute du gouvernement fédéral bouleverse le calendrier des négociations entre l’État belge et Engie concernant une éventuelle reprise des activités nucléaires. Alors qu’un accord semblait se rapprocher ces derniers jours, les discussions vont devoir se poursuivre dans un contexte politique incertain.",
+      "published_at": "2026-12-12T17:46:00Z",
+      "retrieved_at": "2026-12-12T20:33:33.584277Z",
+      "categories": [
+        "Politique"
+      ],
+      "first_seen_at": "2026-12-12T20:33:44.152006Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 15,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 8,
+      "matched_signals": [
+        "public_decision"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "bd4e30551c9b1987c0b484df",
+      "source_id": "lavenir",
+      "source_name": "L'Avenir",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "lavenir_rss",
+      "endpoint_label": "Flux Belgique",
+      "content_scope": "actualités|presse|Belgique|terrain",
+      "language": "fr",
+      "title": "Le Récap': L'Arizona échoue à soutenir Verlinden | Un engin explosif retrouvé | Réforme APE: nouveau report du vote",
+      "url": "https://www.lavenir.net/actu/belgique/2026/12/11/le-recap-larizona-echoue-a-soutenir-verlinden-un-engin-explosif-retrouve-reforme-ape-nouveau-report-du-vote-LCKG6DN3LZALJJTUWCHMR55TFA/",
+      "summary": "L'Arizona échoue à soutenir Verlinden; un engin explosif dans un recyparc; nouveau report du vote sur la réforme APE: les infos à ne pas manquer ce vendredi 11 décembre 2026....",
+      "published_at": "2026-12-11T15:26:24Z",
+      "retrieved_at": "2026-12-12T20:33:34.926961Z",
+      "categories": [
+        "Belgique"
+      ],
+      "first_seen_at": "2026-12-11T21:51:06.901671Z",
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 15,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 4,
+      "matched_signals": [
+        "public_decision",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 36 heures",
+        "décision ou réforme publique",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "e91e617427e14a170acaaf91",
+      "source_id": "de_standaard",
+      "source_name": "De Standaard",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "de_standaard_rss",
+      "endpoint_label": "Binnenland",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "nl",
+      "title": "Gennez voert ‘zelftest’ baarmoederhalskanker in voor ongescreende vrouwen tussen 50 en 64",
+      "url": "https://www.standaard.be/binnenland/gennez-voert-zelftest-baarmoederhalskanker-in-voor-ongescreende-vrouwen-tussen-50-en-64/166011504.html",
+      "summary": "Vanaf de zomer van 2027 kunnen vrouwen tussen 50 en 64 jaar die nog nooit een uitstrijkje lieten nemen, thuis zelf een vaginaal staal afnemen voor baarmoederhalskankerscreening. Bedoeling is zo deelname te verhogen. Dat heeft de Vlaamse regering beslist op initiatief van minister Gennez.",
+      "published_at": "2026-12-11T14:54:17Z",
+      "retrieved_at": "2026-12-12T20:33:33.823619Z",
+      "categories": [
+        "Binnenland"
+      ],
+      "first_seen_at": "2026-12-11T21:51:06.901671Z",
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 15,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 6,
+      "matched_signals": [
+        "public_decision",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 36 heures",
+        "décision ou réforme publique",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "96254708479477fe941abf45",
+      "source_id": "qu4tre",
+      "source_name": "Qu4tre",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie",
+      "official_status": "editorial_media",
+      "access_model": "open",
+      "endpoint_id": "qu4tre_rss",
+      "endpoint_label": "Flux des actualités",
+      "content_scope": "actualités|presse|terrain|politique|économie",
+      "language": "fr",
+      "title": "Liège: la rue du Moulin à Bressoux bientôt à sens unique",
+      "url": "https://www.qu4tre.be/infos/mobilite/liege-la-rue-du-moulin-a-bressoux-bientot-a-sens-unique/2017962",
+      "summary": "L’information a son importance pour les habitants de Bressoux-Droixhe: à partir du mardi 15 décembre 2026, la rue du Moulin passera en sens unique, entre la rue Foidart et la rue Dieudonné Defrance. La ville de Liège a décidé de la mise en sens unique, dès le 15 décembre prochain, de la rue du Moulin à Bressoux-Droixhe, entre la rue Foidart et la rue Dieudonné Defrance. Cette mesure vise notamment à faciliter la circulation, le passage des véhicules de secours et des bus du TEC, régulièrement gênés par le stationnement sauvage. Il n’y a pas bien longtemps, une ambulance a perdu de précieuses…",
+      "published_at": "2026-12-11T11:33:02Z",
+      "retrieved_at": "2026-12-12T20:33:36.402748Z",
+      "categories": [
+        "Mobilité"
+      ],
+      "first_seen_at": "2026-12-11T21:51:06.901671Z",
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 15,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 4,
+      "matched_signals": [
+        "public_decision",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 36 heures",
+        "décision ou réforme publique",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "3cbbf210cb92deb835d1ef1b",
+      "source_id": "la_libre",
+      "source_name": "La Libre Belgique",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "la_libre_rss",
+      "endpoint_label": "Flux Belgique",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "fr",
+      "title": "Conner Rousseau s'exprime après la chute du gouvernement: \"Prendre ses responsabilités signifie parfois aussi oser dire non\"",
+      "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/12/conner-rousseau-sexprime-apres-la-chute-du-gouvernement-prendre-ses-responsabilites-signifie-parfois-aussi-oser-dire-non-D5FXIUF3UZCQ5PXSBIEUHWOG2E/",
+      "summary": "Après la démission du gouvernement fédéral, Conner Rousseau justifie son refus du compromis budgétaire, dénonçant les économies dans les soins de santé et les atteintes à l'index....",
+      "published_at": "2026-12-12T17:34:05Z",
+      "retrieved_at": "2026-12-12T20:33:33.287523Z",
+      "categories": [
+        "Politique belge"
+      ],
+      "first_seen_at": "2026-12-12T20:33:44.152006Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 14,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 8,
+      "matched_signals": [
+        "citizen_impact"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population"
+      ],
+      "related_items": [
+        {
+          "source_id": "le_soir",
+          "source_name": "Le Soir",
+          "title": "« Prendre ses responsabilités, c’est aussi oser dire non »: Conner Rousseau après la chute du gouvernement",
+          "url": "https://www.lesoir.be/788162/article/2026-12-12/prendre-ses-responsabilites-cest-aussi-oser-dire-non-conner-rousseau-apres-la"
+        }
+      ]
     },
     {
       "item_id": "2f02d611c80d886495975383",
@@ -560,9 +887,9 @@
       "retrieved_at": "2026-12-11T21:51:04.627318Z",
       "categories": [],
       "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 17,
+      "score": 14,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 0,
@@ -571,7 +898,7 @@
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "changement, alerte ou échéance"
       ],
@@ -599,9 +926,9 @@
         "Politiek & Economie"
       ],
       "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 17,
+      "score": 14,
       "section_id": "economy",
       "section_label": "Économie, emploi et consommateurs",
       "section_strength": 6,
@@ -610,7 +937,7 @@
         "accountability"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "chiffres, étude ou évaluation",
         "contrôle, droits ou responsabilité publique"
       ],
@@ -636,9 +963,9 @@
       "retrieved_at": "2026-12-11T21:51:04.627318Z",
       "categories": [],
       "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 17,
+      "score": 14,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 2,
@@ -647,360 +974,9 @@
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "bd4e30551c9b1987c0b484df",
-      "source_id": "lavenir",
-      "source_name": "L'Avenir",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lavenir_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique|terrain",
-      "language": "fr",
-      "title": "Le Récap': L'Arizona échoue à soutenir Verlinden | Un engin explosif retrouvé | Réforme APE: nouveau report du vote",
-      "url": "https://www.lavenir.net/actu/belgique/2026/12/11/le-recap-larizona-echoue-a-soutenir-verlinden-un-engin-explosif-retrouve-reforme-ape-nouveau-report-du-vote-LCKG6DN3LZALJJTUWCHMR55TFA/",
-      "summary": "L'Arizona échoue à soutenir Verlinden; un engin explosif dans un recyparc; nouveau report du vote sur la réforme APE: les infos à ne pas manquer ce vendredi 11 décembre 2026....",
-      "published_at": "2026-12-11T15:26:24Z",
-      "retrieved_at": "2026-12-11T21:51:05.104885Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 17,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 12 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "e91e617427e14a170acaaf91",
-      "source_id": "de_standaard",
-      "source_name": "De Standaard",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "de_standaard_rss",
-      "endpoint_label": "Binnenland",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Gennez voert ‘zelftest’ baarmoederhalskanker in voor ongescreende vrouwen tussen 50 en 64",
-      "url": "https://www.standaard.be/binnenland/gennez-voert-zelftest-baarmoederhalskanker-in-voor-ongescreende-vrouwen-tussen-50-en-64/166011504.html",
-      "summary": "Vanaf de zomer van 2027 kunnen vrouwen tussen 50 en 64 jaar die nog nooit een uitstrijkje lieten nemen, thuis zelf een vaginaal staal afnemen voor baarmoederhalskankerscreening. Bedoeling is zo deelname te verhogen. Dat heeft de Vlaamse regering beslist op initiatief van minister Gennez.",
-      "published_at": "2026-12-11T14:54:17Z",
-      "retrieved_at": "2026-12-11T21:51:04.137393Z",
-      "categories": [
-        "Binnenland"
-      ],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 17,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [
-        "public_decision",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 12 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "df423bfe55326126d8f26073",
-      "source_id": "sudinfo",
-      "source_name": "Sudinfo",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "sudinfo_rss",
-      "endpoint_label": "Flux principal",
-      "content_scope": "actualités|presse|terrain",
-      "language": "fr",
-      "title": "« Engagement à durée indéterminé » pour les profs: les syndicats fustigent la nouvelle réforme de Valérie Glatigny",
-      "url": "https://www.sudinfo.be/id1239069/article/2026-12-11/engagement-duree-indetermine-pour-les-profs-les-syndicats-fustigent-la-nouvelle",
-      "summary": "Un nouveau statut attendu pour les enseignants change encore de nom. La ministre de l’Éducation en Fédération Wallonie-Bruxelles le présentera aux syndicats le 15 décembre.",
-      "published_at": "2026-12-11T14:05:26Z",
-      "retrieved_at": "2026-12-11T21:51:03.706997Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 17,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [
-        "public_decision",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 12 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "96254708479477fe941abf45",
-      "source_id": "qu4tre",
-      "source_name": "Qu4tre",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "qu4tre_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|presse|terrain|politique|économie",
-      "language": "fr",
-      "title": "Liège: la rue du Moulin à Bressoux bientôt à sens unique",
-      "url": "https://www.qu4tre.be/infos/mobilite/liege-la-rue-du-moulin-a-bressoux-bientot-a-sens-unique/2017962",
-      "summary": "L’information a son importance pour les habitants de Bressoux-Droixhe: à partir du mardi 15 décembre 2026, la rue du Moulin passera en sens unique, entre la rue Foidart et la rue Dieudonné Defrance. La ville de Liège a décidé de la mise en sens unique, dès le 15 décembre prochain, de la rue du Moulin à Bressoux-Droixhe, entre la rue Foidart et la rue Dieudonné Defrance. Cette mesure vise notamment à faciliter la circulation, le passage des véhicules de secours et des bus du TEC, régulièrement gênés par le stationnement sauvage. Il n’y a pas bien longtemps, une ambulance a perdu de précieuses…",
-      "published_at": "2026-12-11T11:33:02Z",
-      "retrieved_at": "2026-12-11T21:51:06.000388Z",
-      "categories": [
-        "Mobilité"
-      ],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 17,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 12 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "3e80e2c346526a68154e9580",
-      "source_id": "sudinfo",
-      "source_name": "Sudinfo",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "sudinfo_rss",
-      "endpoint_label": "Flux principal",
-      "content_scope": "actualités|presse|terrain",
-      "language": "fr",
-      "title": "Voici pourquoi BYD baisse les prix de ses hybrides rechargeables",
-      "url": "https://www.sudinfo.be/id1239234/article/2026-12-11/voici-pourquoi-byd-baisse-les-prix-de-ses-hybrides-rechargeables",
-      "summary": "Nous ne sommes pas encore au Salon de l’auto et pourtant, le constructeur chinois accorde déjà un beau rabais sur la Seal 6 DM-i. Explications.",
-      "published_at": "2026-12-11T18:51:00Z",
-      "retrieved_at": "2026-12-11T21:51:03.706997Z",
-      "categories": [
-        "Auto-moto"
-      ],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 2,
-      "matched_signals": [
-        "citizen_impact",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "impact concret pour la population",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "7dec06220f85a0fca64b48e2",
-      "source_id": "de_tijd",
-      "source_name": "De Tijd",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "de_tijd_rss",
-      "endpoint_label": "Algemeen nieuws",
-      "content_scope": "actualités|presse|économie",
-      "language": "nl",
-      "title": "Uitstel Europese top bemoeilijkt akkoord over hervorming emissiehandel",
-      "url": "https://www.tijd.be/r/t/1/id/10709228",
-      "summary": "De lidstaten van de Europese Unie houden vrijdag een fel debat over de hervorming van de handel in CO2-uitstootrechten voor de industrie. De vergadering gaat mogelijk de nacht in, maar het ziet er alvast niet naar uit dat Italië en Polen een akkoord zullen goedkeuren.",
-      "published_at": "2026-12-11T18:34:07Z",
-      "retrieved_at": "2026-12-11T21:51:04.633866Z",
-      "categories": [
-        "Politiek & Economie"
-      ],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 6,
-      "matched_signals": [
-        "public_decision",
-        "agenda"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique",
-        "agenda institutionnel proche"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "c97e0cebff1411e96063bc24",
-      "source_id": "lecho",
-      "source_name": "L'Echo",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lecho_rss",
-      "endpoint_label": "Flux actualité",
-      "content_scope": "actualités|presse|économie|Belgique",
-      "language": "fr",
-      "title": "Les infractions routières en forte hausse à Bruxelles",
-      "url": "https://www.lecho.be/r/t/1/id/10709223",
-      "summary": "Le nombre d’infractions routières a dépassé le cap du million à Bruxelles en 2025, en hausse de 24% sur un an, selon le rapport annuel de safe.Brussels. Les faits de stupéfiants sont également en hausse dans la capitale.",
-      "published_at": "2026-12-11T18:01:10Z",
-      "retrieved_at": "2026-12-11T21:51:05.231006Z",
-      "categories": [
-        "Economie & Politique"
-      ],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 6,
-      "matched_signals": [
-        "evidence",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "chiffres, étude ou évaluation",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "c1137b16fa137618892daef7",
-      "source_id": "dhnet",
-      "source_name": "DH Les Sports+",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "dhnet_rss",
-      "endpoint_label": "Flux actualités",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "”Je ne change pas d’avis un jour sur deux”: L’ombre d’Annelies Verlinden pèse sur un conclave sous très haute tension",
-      "url": "https://www.dhnet.be/actu/belgique/2026/12/11/je-ne-change-pas-davis-un-jour-sur-deux-lombre-dannelies-verlinden-pese-sur-un-conclave-sous-tres-haute-tension-BGBVKACCQVHVZEX524SXVFZAUU/",
-      "summary": "Ce vendredi, les présidents de parti ont entamé un nouveau round de négociations budgétaires dans les bureaux du Premier ministre Bart De Wever. Après une nuit de crise de majorité sur le dossier Verlinden, la tension était encore très palpable....",
-      "published_at": "2026-12-11T17:12:18Z",
-      "retrieved_at": "2026-12-11T21:51:03.316627Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 2,
-      "matched_signals": [
-        "accountability",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "contrôle, droits ou responsabilité publique",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "b61b453fee4ea1f9db06c98c",
-      "source_id": "la_libre",
-      "source_name": "La Libre Belgique",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "la_libre_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Le budget 2027 de la Cocof a été adopté à majorité contre opposition: \"Il annonce de nouvelles économies\"",
-      "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/11/le-budget-2027-de-la-cocof-a-ete-adopte-a-majorite-contre-opposition-il-annonce-de-nouvelles-economies-Q6GFCX7GERCNPLQTV77TGXMJC4/",
-      "summary": "Les députés francophones bruxellois ont adopté vendredi à majorité contre opposition le projet de budget de la Commission Communautaire française (Cocof) de Bruxelles pour 2027....",
-      "published_at": "2026-12-11T16:10:47Z",
-      "retrieved_at": "2026-12-11T21:51:02.889077Z",
-      "categories": [
-        "Politique belge"
-      ],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [
-        "public_decision",
-        "agenda"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique",
-        "agenda institutionnel proche"
       ],
       "related_items": []
     },
@@ -1021,14 +997,14 @@
       "url": "https://www.qu4tre.be/infos/politique/oupeye-lelue-ptb-laure-lekane-est-decedee/2017963",
       "summary": "La conseillère communale PTB d’Oupeye, Laure Lekane, est décédée ce jeudi Assistante sociale de formation, en 2018, un an après le lancement de la section PTB d’Oupeye, elle fait partie des premiers élus dans la commune, elle sera même la cheffe de groupe, renouvelée après les élections de 2024. En 2019, Laure Lekane est élue députée au Parlement wallon et à la Fédération Wallonie-Bruxelles, sénatrice et vice-présidente de la Commission Emploi et action sociale ainsi que de la commission pour l’Égalité des chances entre les hommes et les femmes. Lors du Congrès provincial du PTB de…",
       "published_at": "2026-12-11T11:53:31Z",
-      "retrieved_at": "2026-12-11T21:51:06.000388Z",
+      "retrieved_at": "2026-12-12T20:33:36.402748Z",
       "categories": [
         "Politique"
       ],
       "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 14,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 12,
@@ -1037,393 +1013,48 @@
         "agenda"
       ],
       "score_reasons": [
-        "publié depuis moins de 12 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population",
         "agenda institutionnel proche"
       ],
       "related_items": []
     },
     {
-      "item_id": "83586d1dd0ab9f5950aad785",
-      "source_id": "la_libre",
-      "source_name": "La Libre Belgique",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "la_libre_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "La Belgique renforce sa position stratégique pour le transport de troupes et de matériel militaires",
-      "url": "https://www.lalibre.be/belgique/societe/2026/12/10/la-belgique-renforce-sa-position-strategique-pour-le-transport-de-troupes-et-de-materiel-militaires-NAT6PHWBPBBOFPLMHGPTQMVJQA/",
-      "summary": "La Défense et Infrabel ont signé jeudi un protocole d’accord prévoyant, entre autres, une série d’investissements sur le rail....",
-      "published_at": "2026-12-10T17:01:24Z",
-      "retrieved_at": "2026-12-11T21:51:02.889077Z",
+      "item_id": "aba5bd3188886c6a5798b8e9",
+      "source_id": "eu_commission",
+      "source_name": "Commission européenne",
+      "source_class": "institution",
+      "institution_level": "européen",
+      "geography": "Union européenne",
+      "official_status": "official_public",
+      "access_model": "open",
+      "endpoint_id": "eu_commission_press_rss",
+      "endpoint_label": "Press Corner RSS",
+      "content_scope": "communiqués|politique|économie|justice",
+      "language": "en",
+      "title": "Commission will add two ship recycling facilities in India to the European List",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
+      "summary": "European Commission Press release Brussels, 11 Dec 2026 Member States today backed the European Commission's proposal to add two ship recycling facilities in India to the European List of ship recycling facilities.",
+      "published_at": "2026-12-11T15:44:56Z",
+      "retrieved_at": "2026-12-12T20:33:36.440614Z",
       "categories": [
-        "Société"
+        "POLICY_AREA=ENVIRO"
       ],
-      "first_seen_at": "2026-12-10T20:43:58.979097Z",
+      "first_seen_at": "2026-12-11T21:51:06.901671Z",
       "observation_status": "existing",
       "seen_count": 2,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "0d8462b2f25f1de0b1ac39fe",
-      "source_id": "tv_lux",
-      "source_name": "TV Lux",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "tv_lux_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|presse|terrain|politique|économie",
-      "language": "fr",
-      "title": "La réforme des points APE va coûter à Idélux 600.000 €/an cumulatifs durant quatre ans",
-      "url": "https://www.tvlux.be/actu/info/economie/la-reforme-des-points-ape-va-couter-a-idelux-600-000-an-cumulatifs-durant-quatre-ans_53330",
-      "summary": "Chez Idélux, face à la réforme des points APE (Aides à la Promotion de l’Emploi coûtera 600.000 euros par an soit 2.4 millions en 2029. L’essentiel de ces sommes se concentre sur le secteur Environnement: 500.000 €/an dont 400.000 € pour le réseau de parcs à conteneurs. Et qui dit déchet,...",
-      "published_at": "2026-12-10T10:36:00Z",
-      "retrieved_at": "2026-12-11T21:51:06.344235Z",
-      "categories": [
-        "info"
-      ],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
+      "score": 11,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 6,
-      "matched_signals": [
-        "public_decision",
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "d5d4642783ecf8d663c5d350",
-      "source_id": "de_standaard",
-      "source_name": "De Standaard",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "de_standaard_rss",
-      "endpoint_label": "Binnenland",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Minister Zuhal Demir over nieuw onderwijspact: “Ik wil ouders en leerlingen geen Waalse toestanden aandoen”",
-      "url": "https://www.standaard.be/binnenland/minister-zuhal-demir-over-nieuw-onderwijspact-ik-wil-ouders-en-leerlingen-geen-waalse-toestanden-aandoen/166002122.html",
-      "summary": "“Een leraar is geen sociaal werker”, zegt Vlaams minister van Onderwijs Zuhal Demir (N-VA). In het nieuwe onderwijspact dat ze vandaag heeft voorgesteld, staat daarom dat er extra studie- en tuchtmeesters moeten komen. Daarmee, en met 181 andere maatregelen, hoopt Demir het onderwijs te verbeteren.",
-      "published_at": "2026-12-11T14:26:06Z",
-      "retrieved_at": "2026-12-11T21:51:04.137393Z",
-      "categories": [
-        "Binnenland"
-      ],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [
-        "evidence",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 12 heures",
-        "chiffres, étude ou évaluation",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "bf743cf88a740cb7bb86e9a4",
-      "source_id": "de_standaard",
-      "source_name": "De Standaard",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "de_standaard_rss",
-      "endpoint_label": "Binnenland",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Wat als je als nieuwe patiënt geen tandarts vindt?",
-      "url": "https://www.standaard.be/binnenland/wat-als-je-als-nieuwe-patient-geen-tandarts-vindt/165928630.html",
-      "summary": "Bij twee op de drie Vlaamse tandartsen kunnen nieuwe patiënten geen afspraak maken voor een jaarlijkse controle. Wat kun je dan doen? “Blijf rondbellen en laat je op de wachtlijst zetten. Voor urgente zorg is altijd ruimte.”",
-      "published_at": "2026-12-10T22:59:00Z",
-      "retrieved_at": "2026-12-11T21:51:04.137393Z",
-      "categories": [
-        "Binnenland"
-      ],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 2,
-      "matched_signals": [
-        "citizen_impact",
-        "accountability"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "impact concret pour la population",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "800f8b82b3994de1779d899e",
-      "source_id": "chamber",
-      "source_name": "Chambre des représentants",
-      "source_class": "parliament",
-      "institution_level": "fédéral",
-      "geography": "Belgique",
-      "official_status": "official_public",
-      "access_model": "",
-      "endpoint_id": "chamber_live",
-      "endpoint_label": "Réunions vidéo planifiées",
-      "content_scope": "agenda|travaux",
-      "language": "fr",
-      "title": "Plénière - Proposition de loi, interpellations, scrutins secrets, votes",
-      "url": "https://media.dekamer.be/meeting/56-20640-P155",
-      "summary": "Plénière - Plenaire · Plénière - Plenum · STARTED",
-      "published_at": "2026-12-10T20:00:23Z",
-      "retrieved_at": "2026-12-10T20:43:49.182301Z",
-      "categories": [
-        "agenda",
-        "Chambre"
-      ],
-      "first_seen_at": "2026-12-10T20:43:58.979097Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 10,
       "matched_signals": [
         "agenda"
       ],
       "score_reasons": [
         "producteur institutionnel ou collectif identifié",
-        "contenu de type travaux",
-        "contenu de type agenda",
+        "contenu de type communiqués",
         "publié depuis moins de 36 heures",
         "agenda institutionnel proche"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "050a72273c7126be7b27c48b",
-      "source_id": "lecho",
-      "source_name": "L'Echo",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lecho_rss",
-      "endpoint_label": "Flux actualité",
-      "content_scope": "actualités|presse|économie|Belgique",
-      "language": "fr",
-      "title": "Édito | L’euro numérique est ce dont nous avons besoin aujourd’hui",
-      "url": "https://www.lecho.be/r/t/1/id/10709039",
-      "summary": "Malgré les réticences des banques, l’UE a trouvé un accord sur l’euro numérique. Une bonne nouvelle pour les consommateurs et commerçants de la zone euro, qui reprendront enfin le contrôle sur leurs paiements.",
-      "published_at": "2026-12-10T17:34:31Z",
-      "retrieved_at": "2026-12-10T20:43:56.443815Z",
-      "categories": [
-        "Opinions"
-      ],
-      "first_seen_at": "2026-12-10T20:43:58.979097Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 2,
-      "matched_signals": [
-        "public_decision",
-        "accountability"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "7214c303fbde3d6e35a7528f",
-      "source_id": "chamber",
-      "source_name": "Chambre des représentants",
-      "source_class": "parliament",
-      "institution_level": "fédéral",
-      "geography": "Belgique",
-      "official_status": "official_public",
-      "access_model": "",
-      "endpoint_id": "chamber_live",
-      "endpoint_label": "Réunions vidéo planifiées",
-      "content_scope": "agenda|travaux",
-      "language": "fr",
-      "title": "Plénière - Questions, projets et propositions de loi, interpellations, scrutin secret, votes",
-      "url": "https://media.dekamer.be/meeting/56-20638-P154",
-      "summary": "Plénière - Plenaire · Plénière - Plenum · FINISHED",
-      "published_at": "2026-12-10T13:12:55Z",
-      "retrieved_at": "2026-12-10T20:43:49.182301Z",
-      "categories": [
-        "agenda",
-        "Chambre"
-      ],
-      "first_seen_at": "2026-12-10T20:43:58.979097Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 10,
-      "matched_signals": [
-        "agenda"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type travaux",
-        "contenu de type agenda",
-        "publié depuis moins de 36 heures",
-        "agenda institutionnel proche"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "2ae3f019d7c5ce2ba721e935",
-      "source_id": "dhnet",
-      "source_name": "DH Les Sports+",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "dhnet_rss",
-      "endpoint_label": "Flux actualités",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Affaire RESA: Arnaud Dumont attaque en calomnie et diffamation Gil Simon et Stéphane Moreau",
-      "url": "https://www.dhnet.be/regions/2026/12/11/affaire-resa-arnaud-dumont-attaque-en-calomnie-et-diffamation-gil-simon-et-stephane-moreau-FWIN6WTZC5FJHA2ZXQZ6LA3MHQ/",
-      "summary": "La chambre du conseil a renvoyé certains protagonistes devant le tribunal pour des soupçons de corruption lors de l’attribution de marchés publics chez RESA, mais l’ordonnance a été frappée d’appel....",
-      "published_at": "2026-12-11T20:00:00Z",
-      "retrieved_at": "2026-12-11T21:51:03.316627Z",
-      "categories": [
-        "Régions"
-      ],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "justice",
-      "section_label": "Justice, droits et contrôle",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "3ecfd222fc18771a8ce8432f",
-      "source_id": "rtbf_info",
-      "source_name": "RTBF Info",
-      "source_class": "news_media",
-      "institution_level": "communauté",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "rtbf_info_rss",
-      "endpoint_label": "Flux RTBF Info",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Fini le décret paysage, voici le décret parcours: quelles sont les pistes de cette nouvelle réforme de l’enseignement supérieur",
-      "url": "https://www.rtbf.be/article/fini-le-decret-paysage-voici-le-decret-parcours-quelles-sont-les-pistes-de-cette-nouvelle-reforme-de-l-enseignement-superieur-11828759",
-      "summary": "Le texte du décret 'parcours', qui remplacera le décret 'paysage' n’en est aujourd’hui qu’au stade de discussions...",
-      "published_at": "2026-12-11T17:07:09Z",
-      "retrieved_at": "2026-12-11T21:51:04.919415Z",
-      "categories": [],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [
-        "public_decision"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "df4253204cccb00e0680f00b",
-      "source_id": "vrt_nws",
-      "source_name": "VRT NWS",
-      "source_class": "news_media",
-      "institution_level": "communauté",
-      "geography": "Flandre|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "vrt_nws_rss",
-      "endpoint_label": "Flux VRT NWS",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Seks tijdens het huwelijk is niet langer verplicht in Frankrijk, maar hoe zit het bij ons?",
-      "url": "https://vrtnws.be/p.w70XyKYDX",
-      "summary": "In Frankrijk zullen koppels die trouwen in de toekomst tijdens hun huwelijksceremonie horen dat ze niet verplicht zijn om seks met elkaar te hebben. Het Franse parlement heeft daar vandaag een wet over aangenomen. Die schrapt de impliciete huwelijksplicht dat koppels het bed met elkaar moeten delen.",
-      "published_at": "2026-12-11T16:52:50Z",
-      "retrieved_at": "2026-12-11T21:51:04.627318Z",
-      "categories": [],
-      "first_seen_at": "2026-12-11T21:51:06.901671Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique"
       ],
       "related_items": []
     }
