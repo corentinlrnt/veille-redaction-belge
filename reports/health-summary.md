@@ -1,12 +1,12 @@
 # Santé des accès
 
-Généré le `2026-12-11T21:56:42.935291Z` par `veille-redaction-belge/0.1.0`.
+Généré le `2026-12-12T20:43:03.590816Z` par `veille-redaction-belge/0.1.0`.
 
 - Accès configurés et actifs : **286**
 - Accès testés : **286**
-- Accès opérationnels : **243**
-- Accès en erreur ou bloqués : **43**
-- Flux candidats découverts : **100**
+- Accès opérationnels : **239**
+- Accès en erreur ou bloqués : **47**
+- Flux candidats découverts : **101**
 
 | Source | Accès | Statut | HTTP | Format attendu → reçu | Robots | Flux trouvés |
 | --- | --- | --- | ---: | --- | --- | ---: |
@@ -43,7 +43,7 @@ Généré le `2026-12-11T21:56:42.935291Z` par `veille-redaction-belge/0.1.0`.
 | BRF Nachrichten | Flux BRF Nachrichten | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | BRUGEL | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Brupartners | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Bruxelles Environnement | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Bruxelles Environnement | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | BRUZZ | Flux général | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | BRUZZ | Recent nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Bureau fédéral du Plan | Calendrier | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -84,7 +84,7 @@ Généré le `2026-12-11T21:56:42.935291Z` par `veille-redaction-belge/0.1.0`.
 | Conseil supérieur de l'audiovisuel | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 4 |
 | Conseil supérieur de l'audiovisuel | Flux des communiqués de presse | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Conseil supérieur de la Justice | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Conseil économique social et environnemental de Wallonie | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Conseil économique social et environnemental de Wallonie | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Cour constitutionnelle | Communiqués sur les arrêts | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Cour de cassation | Actualités et publications | `ok` | 200 | `html → html` | `missing` | 0 |
 | Cour de justice de l'Union européenne | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -104,8 +104,8 @@ Généré le `2026-12-11T21:56:42.935291Z` par `veille-redaction-belge/0.1.0`.
 | Departement Zorg | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | DH Les Sports+ | Accueil et actualités | `ok` | 200 | `html → html` | `allowed` | 1 |
 | DH Les Sports+ | Flux actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| Défense belge | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Défense belge | Flux des actualités | `ok` | 200 | `rss → html` | `allowed` | 0 |
+| Défense belge | Actualités | `ok` | 200 | `html → html` | `allowed` | 1 |
+| Défense belge | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Défenseur des droits de l'enfant | Actualités et publications | `ok` | 200 | `html → html` | `allowed` | 0 |
 | DéFI | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Ecolo | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
@@ -203,7 +203,7 @@ Généré le `2026-12-11T21:56:42.935291Z` par `veille-redaction-belge/0.1.0`.
 | Province de Hainaut | Actualités et administration provinciales | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Province de Limbourg | Actualités et administration provinciales | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Province de Liège | Actualités et administration provinciales | `network_error` | — | `html → unknown` | `unknown` | 0 |
-| Province de Luxembourg | Actualités et administration provinciales | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Province de Luxembourg | Actualités et administration provinciales | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Province de Namur | Actualités et administration provinciales | `ok` | 200 | `html → html` | `allowed` | 1 |
 | Province de Namur | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Province du Brabant flamand | Actualités et administration provinciales | `network_error` | — | `html → unknown` | `unknown` | 0 |
@@ -240,7 +240,7 @@ Généré le `2026-12-11T21:56:42.935291Z` par `veille-redaction-belge/0.1.0`.
 | SPF Justice | Nouvelles | `ok` | 200 | `html → html` | `allowed` | 1 |
 | SPF Mobilité et Transports | Actualités | `ok` | 200 | `html → html` | `allowed` | 1 |
 | SPF Mobilité et Transports | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| SPF Santé publique Sécurité de la Chaîne alimentaire et Environnement | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
+| SPF Santé publique Sécurité de la Chaîne alimentaire et Environnement | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | SPF Stratégie et Appui | Actualités | `ok` | 200 | `html → html` | `allowed` | 1 |
 | SPF Sécurité sociale | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | SPF Économie | Flux des communiqués | `ok` | 200 | `atom → atom` | `allowed` | 0 |
@@ -293,6 +293,6 @@ Généré le `2026-12-11T21:56:42.935291Z` par `veille-redaction-belge/0.1.0`.
 | VRT NWS | VRT NWS | `ok` | 200 | `html → html` | `allowed` | 2 |
 | VTM NIEUWS | VTM NIEUWS | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Wallonie Entreprendre | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Wallonie-Bruxelles Enseignement | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
+| Wallonie-Bruxelles Enseignement | Actualités | `blocked_by_robots` | — | `html → unknown` | `disallowed` | 0 |
 | Wirtschafts- und Sozialrat der Deutschsprachigen Gemeinschaft | Aktuelles | `ok` | 200 | `html → html` | `allowed` | 1 |
 | Wonen in Vlaanderen | Nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
