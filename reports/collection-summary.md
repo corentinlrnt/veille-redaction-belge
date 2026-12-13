@@ -1,12 +1,12 @@
 # Collecte des contenus structurés
 
-Généré le `2026-12-12T20:33:44.221162Z` par `veille-redaction-belge/collector-0.1.0`.
+Généré le `2026-12-13T19:50:12.828229Z` par `veille-redaction-belge/collector-0.1.0`.
 
 - Flux configurés : **63**
-- Flux collectés : **61**
-- Flux en erreur : **2**
-- Éléments conservés : **3216**
-- Sources contributrices : **41**
+- Flux collectés : **62**
+- Flux en erreur : **1**
+- Éléments conservés : **3327**
+- Sources contributrices : **42**
 
 | Source | Flux | Statut | Format | Éléments | Erreur |
 | --- | --- | --- | --- | ---: | --- |
@@ -23,7 +23,7 @@ Généré le `2026-12-12T20:33:44.221162Z` par `veille-redaction-belge/collector
 | `csp_dg_party` | `csp_dg_party_rss` | `ok` | `rss` | 20 | — |
 | `cwape` | `cwape_rss` | `ok` | `rss` | 10 | — |
 | `de_lijn` | `de_lijn_press_rss` | `ok` | `rss` | 10 | — |
-| `de_morgen` | `de_morgen_rss` | `ok` | `rss` | 26 | — |
+| `de_morgen` | `de_morgen_rss` | `ok` | `rss` | 25 | — |
 | `de_standaard` | `de_standaard_rss` | `ok` | `rss` | 50 | — |
 | `de_tijd` | `de_tijd_rss` | `ok` | `rss` | 10 | — |
 | `defence` | `defence_rss` | `ok` | `rss` | 258 | — |
@@ -34,7 +34,7 @@ Généré le `2026-12-12T20:33:44.221162Z` par `veille-redaction-belge/collector
 | `federal_press` | `federal_rss` | `ok` | `rss` | 10 | — |
 | `focus_wtv` | `focus_wtv_rss` | `ok` | `rss` | 10 | — |
 | `fps_economy` | `economy_atom` | `ok` | `atom` | 20 | — |
-| `fps_finance` | `finance_rss` | `network_error` | `unknown` | 0 | Connexion impossible: The read operation timed out |
+| `fps_finance` | `finance_rss` | `ok` | `rss` | 10 | — |
 | `fps_mobility` | `mobility_rss` | `ok` | `rss` | 10 | — |
 | `gezinsbond` | `gezinsbond_press` | `ok` | `rss` | 10 | — |
 | `greenpeace_be` | `greenpeace_be_rss` | `ok` | `rss` | 10 | — |
@@ -49,7 +49,7 @@ Généré le `2026-12-12T20:33:44.221162Z` par `veille-redaction-belge/collector
 | `inami` | `inami_news` | `ok` | `html` | 15 | — |
 | `inami` | `inami_press` | `ok` | `html` | 15 | — |
 | `la_libre` | `la_libre_rss` | `ok` | `rss` | 100 | — |
-| `lavenir` | `lavenir_rss` | `ok` | `rss` | 100 | — |
+| `lavenir` | `lavenir_rss` | `ok` | `rss` | 99 | — |
 | `le_soir` | `le_soir_rss` | `ok` | `rss` | 10 | — |
 | `lecho` | `lecho_rss` | `ok` | `rss` | 10 | — |
 | `ligue_droits_humains` | `ldh_wp` | `ok` | `rss` | 9 | — |
