@@ -1,12 +1,12 @@
 # Santé des accès
 
-Généré le `2026-12-12T20:43:03.590816Z` par `veille-redaction-belge/0.1.0`.
+Généré le `2026-12-13T19:55:04.154035Z` par `veille-redaction-belge/0.1.0`.
 
 - Accès configurés et actifs : **286**
 - Accès testés : **286**
-- Accès opérationnels : **239**
-- Accès en erreur ou bloqués : **47**
-- Flux candidats découverts : **101**
+- Accès opérationnels : **237**
+- Accès en erreur ou bloqués : **49**
+- Flux candidats découverts : **100**
 
 | Source | Accès | Statut | HTTP | Format attendu → reçu | Robots | Flux trouvés |
 | --- | --- | --- | ---: | --- | --- | ---: |
@@ -43,7 +43,7 @@ Généré le `2026-12-12T20:43:03.590816Z` par `veille-redaction-belge/0.1.0`.
 | BRF Nachrichten | Flux BRF Nachrichten | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | BRUGEL | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Brupartners | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Bruxelles Environnement | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
+| Bruxelles Environnement | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | BRUZZ | Flux général | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | BRUZZ | Recent nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Bureau fédéral du Plan | Calendrier | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -135,7 +135,7 @@ Généré le `2026-12-12T20:43:03.590816Z` par `veille-redaction-belge/0.1.0`.
 | Institut Bruxellois de Statistique et d'Analyse | Actualités | `ok` | 200 | `html → html` | `allowed` | 2 |
 | Institut Bruxellois de Statistique et d'Analyse | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Institut Bruxellois de Statistique et d'Analyse | Flux des publications | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| Institut fédéral des droits humains | Actualités | `ok` | 200 | `html → html` | `unknown` | 0 |
+| Institut fédéral des droits humains | Actualités | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | Institut fédéral des droits humains | Publications | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | Institut national d'assurance maladie-invalidité | Communiqués de presse | `ok` | 200 | `html_articles → html` | `allowed` | 0 |
 | Institut national d'assurance maladie-invalidité | Nouvelles | `ok` | 200 | `html_articles → html` | `allowed` | 0 |
@@ -157,7 +157,7 @@ Généré le `2026-12-12T20:43:03.590816Z` par `veille-redaction-belge/0.1.0`.
 | Le Soir | Flux principal | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Le Vif | Accueil et actualités | `http_error` | 405 | `html → unknown` | `allowed` | 0 |
 | Les Engagés | Actualités du parti | `ok` | 200 | `html → html` | `allowed` | 1 |
-| Liga voor Mensenrechten | Mensenrechtennieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Liga voor Mensenrechten | Mensenrechtennieuws | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Ligue des droits humains | Flux des publications | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Ligue des familles | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Matélé | Actualités régionales | `ok` | 200 | `html → html` | `allowed` | 2 |
@@ -282,7 +282,7 @@ Généré le `2026-12-12T20:43:03.590816Z` par `veille-redaction-belge/0.1.0`.
 | VEDIA | Actualités régionales | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Vivalis | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Vivant Ostbelgien | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| Vlaams Belang | Nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Vlaams Belang | Nieuws | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Vlaams Huurdersplatform | Actualiteit | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Vlaamse Milieumaatschappij | Nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Vlaamse Nutsregulator | Nieuws en persoverzicht | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -290,7 +290,7 @@ Généré le `2026-12-12T20:43:03.590816Z` par `veille-redaction-belge/0.1.0`.
 | Voka | Nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Vooruit | Nieuws | `http_error` | 403 | `html → unknown` | `allowed` | 0 |
 | VRT NWS | Flux VRT NWS | `ok` | 200 | `atom → atom` | `allowed` | 0 |
-| VRT NWS | VRT NWS | `ok` | 200 | `html → html` | `allowed` | 2 |
+| VRT NWS | VRT NWS | `ok` | 200 | `html → html` | `allowed` | 1 |
 | VTM NIEUWS | VTM NIEUWS | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Wallonie Entreprendre | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Wallonie-Bruxelles Enseignement | Actualités | `blocked_by_robots` | — | `html → unknown` | `disallowed` | 0 |

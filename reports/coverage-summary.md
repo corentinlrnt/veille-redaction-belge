@@ -1,6 +1,6 @@
 # Couverture déclarée
 
-Généré le `2026-12-12T20:40:29.041163Z` par `veille-redaction-belge/coverage-0.1.0`.
+Généré le `2026-12-13T19:52:04.360690Z` par `veille-redaction-belge/coverage-0.1.0`.
 
 - Sources enregistrées : **221**
 - Points d'accès actifs : **286**
