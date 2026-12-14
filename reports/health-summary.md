@@ -1,12 +1,12 @@
 # Santé des accès
 
-Généré le `2026-12-13T19:55:04.154035Z` par `veille-redaction-belge/0.1.0`.
+Généré le `2026-12-14T22:27:35.499151Z` par `veille-redaction-belge/0.1.0`.
 
 - Accès configurés et actifs : **286**
 - Accès testés : **286**
-- Accès opérationnels : **237**
-- Accès en erreur ou bloqués : **49**
-- Flux candidats découverts : **100**
+- Accès opérationnels : **231**
+- Accès en erreur ou bloqués : **55**
+- Flux candidats découverts : **89**
 
 | Source | Accès | Statut | HTTP | Format attendu → reçu | Robots | Flux trouvés |
 | --- | --- | --- | ---: | --- | --- | ---: |
@@ -67,8 +67,8 @@ Généré le `2026-12-13T19:55:04.154035Z` par `veille-redaction-belge/0.1.0`.
 | Commission de Régulation de l'Électricité et du Gaz | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Commission européenne | Press Corner | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Commission européenne | Press Corner RSS | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| Commission wallonne pour l'Énergie | Documents récents | `ok` | 200 | `html → html` | `allowed` | 1 |
-| Commission wallonne pour l'Énergie | Flux des documents récents | `ok` | 200 | `rss → rss` | `allowed` | 0 |
+| Commission wallonne pour l'Énergie | Documents récents | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
+| Commission wallonne pour l'Énergie | Flux des documents récents | `http_error` | 403 | `rss → unknown` | `unknown` | 0 |
 | Communauté germanophone | Actualités institutionnelles | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Conseil central de surveillance pénitentiaire | Actualités | `ok` | 200 | `html → html` | `allowed` | 1 |
 | Conseil central de surveillance pénitentiaire | Avis | `ok` | 200 | `html → html` | `allowed` | 1 |
@@ -84,7 +84,7 @@ Généré le `2026-12-13T19:55:04.154035Z` par `veille-redaction-belge/0.1.0`.
 | Conseil supérieur de l'audiovisuel | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 4 |
 | Conseil supérieur de l'audiovisuel | Flux des communiqués de presse | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Conseil supérieur de la Justice | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Conseil économique social et environnemental de Wallonie | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
+| Conseil économique social et environnemental de Wallonie | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Cour constitutionnelle | Communiqués sur les arrêts | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Cour de cassation | Actualités et publications | `ok` | 200 | `html → html` | `missing` | 0 |
 | Cour de justice de l'Union européenne | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -101,7 +101,7 @@ Généré le `2026-12-13T19:55:04.154035Z` par `veille-redaction-belge/0.1.0`.
 | De Tijd | Algemeen nieuws | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | De Tijd | Home en nieuws | `ok` | 200 | `html → html` | `allowed` | 1 |
 | De Tijd | RSS-feeds | `ok` | 200 | `html → html` | `allowed` | 10 |
-| Departement Zorg | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Departement Zorg | Actualités | `http_error` | 429 | `html → unknown` | `allowed` | 0 |
 | DH Les Sports+ | Accueil et actualités | `ok` | 200 | `html → html` | `allowed` | 1 |
 | DH Les Sports+ | Flux actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Défense belge | Actualités | `ok` | 200 | `html → html` | `allowed` | 1 |
@@ -157,7 +157,7 @@ Généré le `2026-12-13T19:55:04.154035Z` par `veille-redaction-belge/0.1.0`.
 | Le Soir | Flux principal | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Le Vif | Accueil et actualités | `http_error` | 405 | `html → unknown` | `allowed` | 0 |
 | Les Engagés | Actualités du parti | `ok` | 200 | `html → html` | `allowed` | 1 |
-| Liga voor Mensenrechten | Mensenrechtennieuws | `network_error` | — | `html → unknown` | `unknown` | 0 |
+| Liga voor Mensenrechten | Mensenrechtennieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Ligue des droits humains | Flux des publications | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Ligue des familles | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Matélé | Actualités régionales | `ok` | 200 | `html → html` | `allowed` | 2 |
@@ -182,10 +182,10 @@ Généré le `2026-12-13T19:55:04.154035Z` par `veille-redaction-belge/0.1.0`.
 | Parlement de la Communauté germanophone | Termine | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Parlement de la Fédération Wallonie-Bruxelles | Agenda | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Parlement de la Région de Bruxelles-Capitale | Agenda | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Parlement de Wallonie | Actualités et travaux | `ok` | 200 | `html → html` | `allowed` | 10 |
-| Parlement de Wallonie | Flux des questions d'actualité | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| Parlement de Wallonie | Flux des questions écrites | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| Parlement de Wallonie | Flux du calendrier | `ok` | 200 | `rss → rss` | `allowed` | 0 |
+| Parlement de Wallonie | Actualités et travaux | `network_error` | — | `html → unknown` | `unknown` | 0 |
+| Parlement de Wallonie | Flux des questions d'actualité | `network_error` | — | `rss → unknown` | `unknown` | 0 |
+| Parlement de Wallonie | Flux des questions écrites | `network_error` | — | `rss → unknown` | `unknown` | 0 |
+| Parlement de Wallonie | Flux du calendrier | `network_error` | — | `rss → unknown` | `unknown` | 0 |
 | Parlement européen | Portail du Parlement européen | `http_error` | 403 | `html → unknown` | `allowed` | 0 |
 | Parlement européen | Salle de presse | `http_error` | 403 | `html → unknown` | `allowed` | 0 |
 | Parlement flamand | Réunions et comptes rendus | `http_error` | 403 | `html → unknown` | `allowed` | 0 |
@@ -223,7 +223,7 @@ Généré le `2026-12-13T19:55:04.154035Z` par `veille-redaction-belge/0.1.0`.
 | RTV | Regionaal nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Région de Bruxelles-Capitale | Dernières nouvelles | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Réseau wallon de lutte contre la pauvreté | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| Sciensano | Coin presse | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Sciensano | Coin presse | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Service fédéral des Pensions | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Service public de Wallonie | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Service public régional de Bruxelles | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
