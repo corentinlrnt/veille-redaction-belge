@@ -1,26 +1,69 @@
 {
   "schema_version": 1,
   "generator": "veille-redaction-belge/briefing-0.1.0",
-  "generated_at": "2026-12-13T19:50:13.085477Z",
+  "generated_at": "2026-12-14T22:15:05.237921Z",
   "summary": {
-    "collected_items": 3327,
-    "selected_items": 12,
-    "excluded_items": 1,
+    "collected_items": 3361,
+    "selected_items": 30,
+    "excluded_items": 2,
     "excluded_by_rule": {
-      "actualité étrangère sans angle belge ou effet concret identifié": 1
+      "actualité étrangère sans angle belge ou effet concret identifié": 1,
+      "agrégat institutionnel sans sujet unique": 1
     },
     "minimum_score": 10,
     "minimum_score_by_source_class": {
       "news_media": 14
     },
     "by_section": {
-      "economy": 4,
-      "politics": 8
+      "politics": 24,
+      "economy": 5,
+      "justice": 1
     }
   },
   "items": [
     {
-      "item_id": "bcc748a5cd4a3901f7b2e4f1",
+      "item_id": "a952682f54f09a0772e9ef5d",
+      "source_id": "cwape",
+      "source_name": "Commission wallonne pour l'Énergie",
+      "source_class": "regulator",
+      "institution_level": "région",
+      "geography": "Wallonie",
+      "official_status": "official_public",
+      "access_model": "",
+      "endpoint_id": "cwape_rss",
+      "endpoint_label": "Flux des documents récents",
+      "content_scope": "décisions|avis|publications",
+      "language": "fr",
+      "title": "Tarifs de distribution de ORES: une évolution à la hausse",
+      "url": "https://www.cwape.be/documents-recents/tarifs-de-distribution-de-ores-une-evolution-la-hausse",
+      "summary": "Tarifs de distribution de ORES: une évolution à la hausse afis@cwape.be 14-12-2026 Tarifs de distribution de ORES: une évolution à la hausse 14-12-2026 La CWaPE a approuvé la révision des tarifs de distribution de gaz et d’électricité d’ORES Assets pour les années 2027 à 2029. Les premiers tarifs révisés s’appliqueront le 1er janvier 2027. Pour les usagers raccordés au réseau d’ORES, cette révision se répercute sur la part de la facture consacrée à la distribution. Adaptation des tarifs suite à la révision du budget d'ORES Ces nouveaux tarifs découlent de la révision du budget d’ORES…",
+      "published_at": "2026-12-14T16:00:33Z",
+      "retrieved_at": "2026-12-14T22:14:25.869255Z",
+      "categories": [],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 33,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 6,
+      "matched_signals": [
+        "public_decision",
+        "citizen_impact",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type décisions",
+        "contenu de type avis",
+        "publié depuis moins de 12 heures",
+        "décision ou réforme publique",
+        "impact concret pour la population"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "3aebab03440232cba86f7144",
       "source_id": "sudinfo",
       "source_name": "Sudinfo",
       "source_class": "news_media",
@@ -32,30 +75,547 @@
       "endpoint_label": "Flux principal",
       "content_scope": "actualités|presse|terrain",
       "language": "fr",
-      "title": "« Quand vous touchez une pension de 1.200 €, imaginez combien il est difficile de payer un loyer de 800 € »: les expulsions en hausse, surtout dans le Hainaut!",
-      "url": "https://www.sudinfo.be/id1240024/article/2026-12-13/quand-vous-touchez-une-pension-de-1200-eu-imaginez-combien-il-est-difficile-de",
-      "summary": "L’an passé, 5.760 expulsions ont été exécutées par des huissiers de justice dans le pays, un chiffre en hausse de 16 % par rapport à 2022. Le Hainaut enregistre une augmentation spectaculaire de 38 %!",
-      "published_at": "2026-12-13T14:57:41Z",
-      "retrieved_at": "2026-12-13T19:50:09.290299Z",
+      "title": "Médecins, hôpitaux, médicaments… Plus de 140 millions d’euros d’économies prévues dans les soins de santé en 2027",
+      "url": "https://www.sudinfo.be/id1240943/article/2026-12-14/medecins-hopitaux-medicaments-plus-de-140-millions-deuros-deconomies-prevues",
+      "summary": "En l’absence de décision du gouvernement fédéral, désormais démissionnaire, l’Inami a approuvé lundi un projet de budget global afin de garantir la continuité de ses missions en 2027. Celui-ci prévoit notamment 141,5 millions d’euros d’économies dans les soins de santé. Les tarifs applicables dès le 1er janvier seront prochainement publiés.",
+      "published_at": "2026-12-14T17:46:12Z",
+      "retrieved_at": "2026-12-14T22:14:34.794484Z",
       "categories": [
-        "L'actualité de 7Dimanche"
+        "Santé"
       ],
-      "first_seen_at": "2026-12-13T19:50:12.759317Z",
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
       "observation_status": "new",
       "seen_count": 1,
-      "score": 21,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
+      "score": 24,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 10,
+      "matched_signals": [
+        "public_decision",
+        "citizen_impact",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique",
+        "impact concret pour la population",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "7360aaa25ea31317156fa306",
+      "source_id": "sudinfo",
+      "source_name": "Sudinfo",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "sudinfo_rss",
+      "endpoint_label": "Flux principal",
+      "content_scope": "actualités|presse|terrain",
+      "language": "fr",
+      "title": "Michel décide de poursuivre son activité professionnelle en plus de sa pension, mais voit ses impôts bondir à 26.000 euros: « Le ciel m’est tombé sur la tête quand j’ai reçu mon avis d’imposition »",
+      "url": "https://www.sudinfo.be/id1240963/article/2026-12-14/michel-decide-de-poursuivre-son-activite-professionnelle-en-plus-de-sa-pension",
+      "summary": "Alors que la retraite aurait pu marquer la fin de sa carrière, Michel, continue de consulter quelques heures par semaine à la prison de Haren. Mais après avoir découvert le montant de ses impôts, le médecin envisage de changer de statut pour alléger sa charge fiscale…",
+      "published_at": "2026-12-14T18:15:00Z",
+      "retrieved_at": "2026-12-14T22:14:34.794484Z",
+      "categories": [
+        "Belgique"
+      ],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 23,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 2,
+      "matched_signals": [
+        "public_decision",
+        "citizen_impact",
+        "accountability"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique",
+        "impact concret pour la population",
+        "contrôle, droits ou responsabilité publique"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "2f1ce1b4c85dc7de11df43aa",
+      "source_id": "le_soir",
+      "source_name": "Le Soir",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "le_soir_rss",
+      "endpoint_label": "Flux principal",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "fr",
+      "title": "Exit le CDIE dans l’enseignement, place à l’EDI dès 2028: que prévoit le nouveau dispositif?",
+      "url": "https://www.lesoir.be/788491/article/2026-12-14/exit-le-cdie-dans-lenseignement-place-ledi-des-2028-que-prevoit-le-nouveau",
+      "summary": "Le CDI, promis aux nouveaux enseignants et annoncé en 2024, a finalement laissé la place à un « engagement à durée déterminée », puis indéterminée. L’avant-projet de décret prévoit une rémunération sur douze mois et une charge horaire garantie, non sans conditions à remplir. Six questions pour comprendre.",
+      "published_at": "2026-12-14T20:31:55Z",
+      "retrieved_at": "2026-12-14T22:14:33.889850Z",
+      "categories": [
+        "Enseignement"
+      ],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 18,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
       "section_strength": 4,
       "matched_signals": [
+        "public_decision",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "9de0672482b99612801e22bc",
+      "source_id": "sudinfo",
+      "source_name": "Sudinfo",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "sudinfo_rss",
+      "endpoint_label": "Flux principal",
+      "content_scope": "actualités|presse|terrain",
+      "language": "fr",
+      "title": "Les objectifs en matière de distributeurs de billets sont atteints en Wallonie, mais l’avenir reste incertain",
+      "url": "https://www.sudinfo.be/id1240900/article/2026-12-14/les-objectifs-en-matiere-de-distributeurs-de-billets-sont-atteints-en-wallonie",
+      "summary": "Les principaux objectifs fixés en matière d’accessibilité des distributeurs de billets sont atteints à l’échelle des cinq provinces wallonnes, a indiqué lundi le ministre-président Adrien Dolimont. Des difficultés subsistent toutefois, alors que le protocole conclu entre le gouvernement fédéral et le secteur bancaire arrivera à échéance fin 2027.",
+      "published_at": "2026-12-14T16:26:06Z",
+      "retrieved_at": "2026-12-14T22:14:34.794484Z",
+      "categories": [
+        "Belgique"
+      ],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 18,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 8,
+      "matched_signals": [
         "citizen_impact",
-        "evidence",
         "change_alert"
       ],
       "score_reasons": [
         "publié depuis moins de 6 heures",
         "impact concret pour la population",
-        "chiffres, étude ou évaluation",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "e6af304487d8cacd7e7b479b",
+      "source_id": "eu_commission",
+      "source_name": "Commission européenne",
+      "source_class": "institution",
+      "institution_level": "européen",
+      "geography": "Union européenne",
+      "official_status": "official_public",
+      "access_model": "open",
+      "endpoint_id": "eu_commission_press_rss",
+      "endpoint_label": "Press Corner RSS",
+      "content_scope": "communiqués|politique|économie|justice",
+      "language": "en",
+      "title": "Commission welcomes new sanctions regime to fight migrant smuggling, human trafficking, and organised crime",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820",
+      "summary": "European Commission Press release Brussels, 14 Dec 2026 The European Commission welcomes today's Council decision to approve a new sanctions regime tackling migrant smuggling and other serious forms of organised crime, including trafficking in human beings, firearms and illicit drugs, as announced in President von der Leyen's 2025 State of the Union speech.",
+      "published_at": "2026-12-14T08:27:30Z",
+      "retrieved_at": "2026-12-14T22:14:39.837780Z",
+      "categories": [
+        "POLICY_AREA=FINSTAB,MIGR"
+      ],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 18,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 6,
+      "matched_signals": [
+        "public_decision",
+        "agenda"
+      ],
+      "score_reasons": [
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type communiqués",
+        "publié depuis moins de 24 heures",
+        "décision ou réforme publique",
+        "agenda institutionnel proche"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "155aa27c6bef27b2cbc60c71",
+      "source_id": "chamber",
+      "source_name": "Chambre des représentants",
+      "source_class": "parliament",
+      "institution_level": "fédéral",
+      "geography": "Belgique",
+      "official_status": "official_public",
+      "access_model": "",
+      "endpoint_id": "chamber_live",
+      "endpoint_label": "Réunions vidéo planifiées",
+      "content_scope": "agenda|travaux",
+      "language": "fr",
+      "title": "Santé & Egalité des chances - Questions orales",
+      "url": "https://media.dekamer.be/meeting/56-20642-U2317",
+      "summary": "Forum F4A Mercator · SANTE COMM · PLANNED",
+      "published_at": "2026-12-15T09:00:00Z",
+      "retrieved_at": "2026-12-14T22:14:23.713568Z",
+      "categories": [
+        "agenda",
+        "Chambre"
+      ],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 17,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 12,
+      "matched_signals": [
+        "agenda"
+      ],
+      "score_reasons": [
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type travaux",
+        "contenu de type agenda",
+        "échéance ou publication future proche",
+        "agenda institutionnel proche"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "975eb383d264f8cb4292fd0b",
+      "source_id": "chamber",
+      "source_name": "Chambre des représentants",
+      "source_class": "parliament",
+      "institution_level": "fédéral",
+      "geography": "Belgique",
+      "official_status": "official_public",
+      "access_model": "",
+      "endpoint_id": "chamber_live",
+      "endpoint_label": "Réunions vidéo planifiées",
+      "content_scope": "agenda|travaux",
+      "language": "fr",
+      "title": "Energie, Environnement et Climat - Questions orales",
+      "url": "https://media.dekamer.be/meeting/56-20647-U2322",
+      "summary": "Forum F2B Popelin · ENERGIE, LEEFMILIEU EN KLIMAAT COMM · PLANNED",
+      "published_at": "2026-12-15T09:00:00Z",
+      "retrieved_at": "2026-12-14T22:14:23.713568Z",
+      "categories": [
+        "agenda",
+        "Chambre"
+      ],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 17,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 14,
+      "matched_signals": [
+        "agenda"
+      ],
+      "score_reasons": [
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type travaux",
+        "contenu de type agenda",
+        "échéance ou publication future proche",
+        "agenda institutionnel proche"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "fc8555a251551f114c3b9656",
+      "source_id": "lavenir",
+      "source_name": "L'Avenir",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "lavenir_rss",
+      "endpoint_label": "Flux Belgique",
+      "content_scope": "actualités|presse|Belgique|terrain",
+      "language": "fr",
+      "title": "Syndicats et patrons se retrouvent ce lundi pour discuter de la réforme de la norme salariale",
+      "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/14/syndicats-et-patrons-se-retrouvent-ce-lundi-pour-discuter-de-la-reforme-de-la-norme-salariale-I6LXOUUHGNALDEPW73XF6JHRUU/",
+      "summary": "Le Groupe des Dix, le principal organe de concertation sociale en Belgique, regroupant patrons et syndicats, se réunit lundi après-midi. Les acteurs vont à nouveau tenter de se mettre d'accord sur une réforme de l'indexation automatique des salaires et de la norme salariale....",
+      "published_at": "2026-12-14T07:17:05Z",
+      "retrieved_at": "2026-12-14T22:14:37.714504Z",
+      "categories": [
+        "Politique"
+      ],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 17,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 8,
+      "matched_signals": [
+        "public_decision",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 24 heures",
+        "décision ou réforme publique",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "5d78e2b40f1c21eacd5278e7",
+      "source_id": "inami",
+      "source_name": "Institut national d'assurance maladie-invalidité",
+      "source_class": "public_body",
+      "institution_level": "fédéral",
+      "geography": "Belgique",
+      "official_status": "official_public",
+      "access_model": "",
+      "endpoint_id": "inami_press",
+      "endpoint_label": "Communiqués de presse",
+      "content_scope": "communiqués|statistiques",
+      "language": "fr",
+      "title": "Un budget global pour garantir la continuité des missions de l’INAMI à partir du 1er janvier 2027",
+      "url": "https://www.inami.fgov.be/fr/presse/un-budget-global-pour-garantir-la-continuite-des-missions-de-l-inami-a-partir-du-1er-janvier-2027",
+      "summary": "",
+      "published_at": "2026-12-13T23:00:00Z",
+      "retrieved_at": "2026-12-14T22:14:24.446129Z",
+      "categories": [],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 17,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 6,
+      "matched_signals": [
+        "change_alert"
+      ],
+      "score_reasons": [
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type statistiques",
+        "contenu de type communiqués",
+        "publié depuis moins de 24 heures",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "c612a72b15a9036fa0f09955",
+      "source_id": "chamber",
+      "source_name": "Chambre des représentants",
+      "source_class": "parliament",
+      "institution_level": "fédéral",
+      "geography": "Belgique",
+      "official_status": "official_public",
+      "access_model": "",
+      "endpoint_id": "chamber_live",
+      "endpoint_label": "Réunions vidéo planifiées",
+      "content_scope": "agenda|travaux",
+      "language": "fr",
+      "title": "Economie - Questions orales",
+      "url": "https://media.dekamer.be/meeting/56-20650-U2325",
+      "summary": "Forum F0B Magritte · ECONOMIE COMM · PLANNED",
+      "published_at": "2026-12-15T12:00:00Z",
+      "retrieved_at": "2026-12-14T22:14:23.713568Z",
+      "categories": [
+        "agenda",
+        "Chambre"
+      ],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 16,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 8,
+      "matched_signals": [
+        "agenda"
+      ],
+      "score_reasons": [
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type travaux",
+        "contenu de type agenda",
+        "échéance ou publication future proche",
+        "agenda institutionnel proche"
+      ],
+      "related_items": [
+        {
+          "source_id": "chamber",
+          "source_name": "Chambre des représentants",
+          "title": "Economie - Questions orales",
+          "url": "https://media.dekamer.be/meeting/56-20643-U2318"
+        }
+      ]
+    },
+    {
+      "item_id": "25d41f822a56cdba6f617121",
+      "source_id": "hbvl",
+      "source_name": "Het Belang van Limburg",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Flandre",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "hbvl_rss",
+      "endpoint_label": "Nieuwsfeed",
+      "content_scope": "actualités|presse|terrain",
+      "language": "nl",
+      "title": "Belgische rente stijgt na ontslag De Wever: “Dit is helemaal aan onze eigen capriolen toe te schrijven”",
+      "url": "https://www.hbvl.be/economie/belgische-rente-stijgt-na-ontslag-de-wever-dit-is-helemaal-aan-onze-eigen-capriolen-toe-te-schrijven/166143792.html",
+      "summary": "Dat de regering-De Wever gevallen is, is ook de financiële markten niet ontgaan. We krijgen nog een beetje respijt door de flou artistique rond een doorstart, maar lang moet het toch niet duren. “De politieke situatie is het belangrijkste gespreksonderwerp als we met beleggers spreken”, zegt Jean Deboutte van het Agentschap van de Schuld.",
+      "published_at": "2026-12-14T16:06:41Z",
+      "retrieved_at": "2026-12-14T22:14:37.021556Z",
+      "categories": [
+        "Economie"
+      ],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 16,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 6,
+      "matched_signals": [
+        "citizen_impact",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 12 heures",
+        "impact concret pour la population",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "664cd735e042e90e1a96f110",
+      "source_id": "vrt_nws",
+      "source_name": "VRT NWS",
+      "source_class": "news_media",
+      "institution_level": "communauté",
+      "geography": "Flandre|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "open",
+      "endpoint_id": "vrt_nws_rss",
+      "endpoint_label": "Flux VRT NWS",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "nl",
+      "title": "Vlaanderen keurt 11 bosprojecten in Oost-Vlaanderen goed: 27,8 hectare nieuw bos",
+      "url": "https://vrtnws.be/p.LNWR4MEOE",
+      "summary": "De Vlaamse overheid heeft subsidies goedgekeurd voor 11 bosprojecten in Oost-Vlaanderen. Particuliere eigenaars kunnen daardoor binnen 2 jaar in totaal 27,8 hectare bos aanplanten op hun eigen grond. Van de 13 goedgekeurde projecten die de Bosgroepen in Vlaanderen indienden, liggen er 11 in Oost-Vlaanderen.",
+      "published_at": "2026-12-14T14:46:54Z",
+      "retrieved_at": "2026-12-14T22:14:36.609106Z",
+      "categories": [],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 16,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 0,
+      "matched_signals": [
+        "public_decision",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 12 heures",
+        "décision ou réforme publique",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "3af77e371203e1006fb3b5c5",
+      "source_id": "court_of_audit",
+      "source_name": "Cour des comptes",
+      "source_class": "independent_public_body",
+      "institution_level": "interfédéral",
+      "geography": "Belgique",
+      "official_status": "official_public",
+      "access_model": "",
+      "endpoint_id": "court_audit_rss",
+      "endpoint_label": "Flux des actualités",
+      "content_scope": "actualités|rapports",
+      "language": "fr",
+      "title": "Institution éco-dynamique: la Cour obtient sa deuxième étoile!",
+      "url": "https://www.ccrek.be/fr/actualites/institution-eco-dynamique-la-cour-obtient-sa-deuxieme-etoile",
+      "summary": "",
+      "published_at": "2026-12-14T12:00:00Z",
+      "retrieved_at": "2026-12-14T22:14:23.861534Z",
+      "categories": [],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 16,
+      "section_id": "justice",
+      "section_label": "Justice, droits et contrôle",
+      "section_strength": 8,
+      "matched_signals": [],
+      "score_reasons": [
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type rapports",
+        "contenu de type actualités",
+        "publié depuis moins de 12 heures"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "cf87145178c163f6a13fece9",
+      "source_id": "lavenir",
+      "source_name": "L'Avenir",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "lavenir_rss",
+      "endpoint_label": "Flux Belgique",
+      "content_scope": "actualités|presse|Belgique|terrain",
+      "language": "fr",
+      "title": "Prix du mazout en baisse de 30%: plus de 900€ d'économie sur une commande de 2.000 litres depuis le pic d'octobre",
+      "url": "https://www.lavenir.net/actu/conso/2026/12/14/prix-du-mazout-en-baisse-de-30-plus-de-900-deconomie-sur-une-commande-de-2000-litres-depuis-le-pic-doctobre-MVKOEBBGTVBS7MMMERJVY2H77M/",
+      "summary": "Le prix du mazout de chauffage poursuit sa chute en Belgique. À partir de ce mardi 15 décembre 2026, le tarif maximum officiel passera à 1,1508€/litre pour les commandes de 2.000 litres et plus. Pour les commandes inférieures à ce volume, il faudra compter 1,1939€/litre. Une nouvelle diminution qui confirme la tendance observée depuis plusieurs semaines....",
+      "published_at": "2026-12-14T09:30:00Z",
+      "retrieved_at": "2026-12-14T22:14:37.714504Z",
+      "categories": [
+        "Conso"
+      ],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 16,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 10,
+      "matched_signals": [
+        "citizen_impact",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 24 heures",
+        "impact concret pour la population",
         "changement, alerte ou échéance"
       ],
       "related_items": []
@@ -77,14 +637,14 @@
       "url": "https://www.qu4tre.be/infos/economie/tihange-la-chute-du-gouvernement-federal-retarde-laccord-avec-engie/2017985",
       "summary": "La démission du gouvernement de Bart De Wever laisse planer de nouvelles incertitudes sur l’avenir du nucléaire belge et, notamment, sur celui de la centrale de Tihange. L’État belge et Engie devaient parvenir ce samedi 12 décembre à un accord de principe sur la reprise des activités nucléaires du groupe français. Il n’en sera finalement rien. Pour rappel, le gouvernement fédéral avait entamé, fin avril dernier, des négociations exclusives avec Engie en vue d’une reprise par l’État belge de l’ensemble de ses activités nucléaires. Cette démarche s’inscrivait dans la volonté du gouvernement…",
       "published_at": "2026-12-13T14:28:18Z",
-      "retrieved_at": "2026-12-13T19:50:11.617934Z",
+      "retrieved_at": "2026-12-14T22:14:38.868355Z",
       "categories": [
         "Economie"
       ],
       "first_seen_at": "2026-12-13T19:50:12.759317Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 18,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 15,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 6,
@@ -93,48 +653,179 @@
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "changement, alerte ou échéance"
       ],
       "related_items": []
     },
     {
-      "item_id": "946c7361cab650405afccf6e",
-      "source_id": "sudinfo",
-      "source_name": "Sudinfo",
+      "item_id": "cd9f1bf54a888fad079a3f65",
+      "source_id": "gva",
+      "source_name": "Gazet van Antwerpen",
       "source_class": "news_media",
       "institution_level": "région",
-      "geography": "Wallonie|Bruxelles",
+      "geography": "Flandre",
       "official_status": "editorial_media",
       "access_model": "mixed_paywall",
-      "endpoint_id": "sudinfo_rss",
-      "endpoint_label": "Flux principal",
+      "endpoint_id": "gva_rss",
+      "endpoint_label": "Nieuwsfeed",
       "content_scope": "actualités|presse|terrain",
-      "language": "fr",
-      "title": "Élections présidentielles en France: un nouveau parti se rallie à Jean-Luc Mélenchon à la suite d’un « accord de coalition signé avec la France insoumise »",
-      "url": "https://www.sudinfo.be/id1239833/article/2026-12-13/elections-presidentielles-en-france-un-nouveau-parti-se-rallie-jean-luc",
-      "summary": "Le vote a été retardé par une manifestation d’une trentaine de personnes du collectif Nous vivrons, qui dénonçait une alliance avec Jean-Luc Mélenchon.",
-      "published_at": "2026-12-13T09:34:08Z",
-      "retrieved_at": "2026-12-13T19:50:09.290299Z",
+      "language": "nl",
+      "title": "Nationale politiek kruidt debat Antwerps begroting: “Was dat maar waar, dan stonden we er nu beter voor”",
+      "url": "https://www.gva.be/regio/antwerpen/regio-antwerpen/antwerpen/nationale-politiek-kruidt-debat-antwerps-begroting-was-dat-maar-waar-dan-stonden-we-er-nu-beter-voor/166154823.html",
+      "summary": "Het aangepaste meerjarenplan met 560 miljoen euro aan besparingen tussen 2027 en 2031 is maandagavond door de Antwerpse gemeenteraad goedgekeurd. Tijdens de debatten was de nationale politiek nooit ver weg. “Ik ben nu de stouterik van CD&V”, zegt CD&V-fractieleider Pieter De Cock.",
+      "published_at": "2026-12-14T21:55:00Z",
+      "retrieved_at": "2026-12-14T22:14:36.092759Z",
       "categories": [
-        "France"
+        "Antwerpen"
       ],
-      "first_seen_at": "2026-12-13T19:50:12.759317Z",
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
       "observation_status": "new",
       "seen_count": 1,
-      "score": 17,
+      "score": 14,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 4,
       "matched_signals": [
-        "public_decision",
-        "change_alert"
+        "public_decision"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique"
+      ],
+      "related_items": [
+        {
+          "source_id": "het_nieuwsblad",
+          "source_name": "Het Nieuwsblad",
+          "title": "Nationale politiek kruidt debat Antwerps begroting: “Was dat maar waar, dan stonden we er nu beter voor”",
+          "url": "https://www.nieuwsblad.be/regio/antwerpen/regio-antwerpen/antwerpen/nationale-politiek-kruidt-debat-antwerps-begroting-was-dat-maar-waar-dan-stonden-we-er-nu-beter-voor/166157704.html"
+        }
+      ]
+    },
+    {
+      "item_id": "dac4f4bc67efeab163a4be95",
+      "source_id": "gva",
+      "source_name": "Gazet van Antwerpen",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Flandre",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "gva_rss",
+      "endpoint_label": "Nieuwsfeed",
+      "content_scope": "actualités|presse|terrain",
+      "language": "nl",
+      "title": "Wie beslist over de volgende stap na de val van de regering? “We zien politici rondslenteren in niemandsland”",
+      "url": "https://www.gva.be/politiek/wie-beslist-over-de-volgende-stap-na-de-val-van-de-regering-we-zien-politici-rondslenteren-in-niemandsland/166151951.html",
+      "summary": "Komen er nu verkiezingen? Of maakt Arizona een doorstart? Sinds de val van de regering struikelen partijvoorzitters en parlementsleden over elkaar met allerlei verklaringen. Maar de sleutel om uit de impasse te raken, ligt bij één man: premier Bart De Wever (N-VA).",
+      "published_at": "2026-12-14T18:31:02Z",
+      "retrieved_at": "2026-12-14T22:14:36.092759Z",
+      "categories": [
+        "Politiek"
+      ],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 14,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 4,
+      "matched_signals": [
+        "public_decision"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique"
+      ],
+      "related_items": [
+        {
+          "source_id": "hbvl",
+          "source_name": "Het Belang van Limburg",
+          "title": "Wie beslist over de volgende stap na de val van de regering? “We zien politici rondslenteren in niemandsland”",
+          "url": "https://www.hbvl.be/politiek/wie-beslist-over-de-volgende-stap-na-de-val-van-de-regering-we-zien-politici-rondslenteren-in-niemandsland/166154973.html"
+        },
+        {
+          "source_id": "het_nieuwsblad",
+          "source_name": "Het Nieuwsblad",
+          "title": "Wie beslist over de volgende stap na de val van de regering? “We zien politici rondslenteren in niemandsland”",
+          "url": "https://www.nieuwsblad.be/politiek/wie-beslist-over-de-volgende-stap-na-de-val-van-de-regering-we-zien-politici-rondslenteren-in-niemandsland/166135999.html"
+        }
+      ]
+    },
+    {
+      "item_id": "f3992ffb52f6b055572d7be3",
+      "source_id": "hbvl",
+      "source_name": "Het Belang van Limburg",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Flandre",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "hbvl_rss",
+      "endpoint_label": "Nieuwsfeed",
+      "content_scope": "actualités|presse|terrain",
+      "language": "nl",
+      "title": "Eerste van tweedaagse gemeenteraad in Genk behandelt meerjarenplan en belasting op onbebouwde gronden",
+      "url": "https://www.hbvl.be/regio/limburg/genk/eerste-van-tweedaagse-gemeenteraad-in-genk-behandelt-meerjarenplan-en-belasting-op-onbebouwde-gronden/166107296.html",
+      "summary": "Op 15 december om 20 uur gaat de eerste van de tweedaagse gemeenteraad in Genk van start. Staat onder meer op de agenda: de aanpassing van het meerjarenplan en de belastingen op onbebouwde gronden.",
+      "published_at": "2026-12-14T17:16:32Z",
+      "retrieved_at": "2026-12-14T22:14:37.021556Z",
+      "categories": [
+        "Genk"
+      ],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 14,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 2,
+      "matched_signals": [
+        "citizen_impact",
+        "agenda"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "agenda institutionnel proche"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "49db11556bc84045b6bf3457",
+      "source_id": "la_libre",
+      "source_name": "La Libre Belgique",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "la_libre_rss",
+      "endpoint_label": "Flux Belgique",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "fr",
+      "title": "La chute de l’Arizona menace les 100 millions d’euros de Beliris pour rénover le tunnel Loi-Belliard",
+      "url": "https://www.lalibre.be/belgique/mobilite/2026/12/14/la-chute-de-larizona-menace-les-100-millions-deuros-de-beliris-pour-renover-le-tunnel-loi-belliard-GN5COZDDQVCRHPTKRX66KK2UGM/",
+      "summary": "L’avenant à l’accord de coopération Beliris, qui prévoit 286 millions d’euros d’investissements à Bruxelles, devait être approuvé cette semaine par le gouvernement fédéral. La chute de l’Arizona pourrait contrarier ce calendrier et retarder la rénovation des infrastructures bruxelloises....",
+      "published_at": "2026-12-14T13:30:39Z",
+      "retrieved_at": "2026-12-14T22:14:34.753179Z",
+      "categories": [
+        "Mobilité"
+      ],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 14,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 8,
+      "matched_signals": [
+        "public_decision"
       ],
       "score_reasons": [
         "publié depuis moins de 12 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
+        "décision ou réforme publique"
       ],
       "related_items": []
     },
@@ -160,9 +851,9 @@
         "Mon Argent"
       ],
       "first_seen_at": "2026-12-13T19:50:12.759317Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 16,
+      "score": 14,
       "section_id": "economy",
       "section_label": "Économie, emploi et consommateurs",
       "section_strength": 4,
@@ -171,166 +862,125 @@
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 12 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population",
         "changement, alerte ou échéance"
       ],
       "related_items": []
     },
     {
-      "item_id": "6d45071e390dfde6d229cc54",
-      "source_id": "vrt_nws",
-      "source_name": "VRT NWS",
-      "source_class": "news_media",
-      "institution_level": "communauté",
-      "geography": "Flandre|Bruxelles",
-      "official_status": "editorial_media",
+      "item_id": "45d8b831a1536816becd32ca",
+      "source_id": "eu_commission",
+      "source_name": "Commission européenne",
+      "source_class": "institution",
+      "institution_level": "européen",
+      "geography": "Union européenne",
+      "official_status": "official_public",
       "access_model": "open",
-      "endpoint_id": "vrt_nws_rss",
-      "endpoint_label": "Flux VRT NWS",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Nieuwe datum om tot akkoord te komen over overname kernreactoren na verstrijken van deadline",
-      "url": "https://vrtnws.be/p.lOb4AjXBk",
-      "summary": "De ontslagnemende federale regering en energieproducent Engie verlengen de termijn om tot een akkoord te komen over de overname van de Belgische kerncentrales door de staat tot 30 juni 2027. Dat delen de kabinetten van ontslagnemend premier Bart De Wever (N-VA) en minister van Energie Mathieu Bihet (MR) mee in een gezamenlijk persbericht met Engie. De huidige politieke context laat niet toe om vandaag een akkoord te sluiten, maar de partijen willen het geleverde werk niet opgeven, klinkt het.",
-      "published_at": "2026-12-12T18:54:42Z",
-      "retrieved_at": "2026-12-12T20:33:34.763224Z",
-      "categories": [],
-      "first_seen_at": "2026-12-12T20:33:44.152006Z",
-      "observation_status": "cached",
+      "endpoint_id": "eu_commission_press_rss",
+      "endpoint_label": "Press Corner RSS",
+      "content_scope": "communiqués|politique|économie|justice",
+      "language": "en",
+      "title": "Commission and High Representative present Blueprint to counter foreign information manipulation and interference",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2822",
+      "summary": "European Commission Press release Brussels, 14 Dec 2026 Today, the European Commission and the High Representative of the Union for Foreign Affairs and Security Policy have published a Blueprint for countering foreign information manipulation and interference (FIMI).",
+      "published_at": "2026-12-14T10:48:59Z",
+      "retrieved_at": "2026-12-14T22:14:39.837780Z",
+      "categories": [
+        "POLICY_AREA=DEMOCRACY,DIGAG,HREXTRELS,TECH"
+      ],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
       "seen_count": 1,
-      "score": 15,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 8,
+      "score": 13,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 6,
       "matched_signals": [
-        "citizen_impact",
-        "change_alert"
+        "agenda"
       ],
       "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "impact concret pour la population",
-        "changement, alerte ou échéance"
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type communiqués",
+        "publié depuis moins de 12 heures",
+        "agenda institutionnel proche"
       ],
       "related_items": []
     },
     {
-      "item_id": "e8b502bec0f9cc19898ba6c6",
-      "source_id": "gva",
-      "source_name": "Gazet van Antwerpen",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Flandre",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "gva_rss",
-      "endpoint_label": "Nieuwsfeed",
-      "content_scope": "actualités|presse|terrain",
-      "language": "nl",
-      "title": "Federale regering en Engie leggen nieuwe deadline vast om tot akkoord te komen over overname kernreactoren",
-      "url": "https://www.gva.be/binnenland/federale-regering-en-engie-leggen-nieuwe-deadline-vast-om-tot-akkoord-te-komen-over-overname-kernreactoren/166056607.html",
-      "summary": "De aftredende federale regering en de Franse energieproducent Engie verlengen de termijn om tot een akkoord te komen over de overname van de Belgische kerncentrales door de staat tot 30 juni 2027. Dat delen de kabinetten van ontslagnemend premier Bart De Wever (N-VA) en minister van Energie Mathieu Bihet (MR) zaterdag mee in een gezamenlijk persbericht met Engie. De huidige politieke context laat niet toe om vandaag een akkoord te sluiten, maar de partijen willen het geleverde werk niet opgeven, klinkt het.",
-      "published_at": "2026-12-12T18:54:19Z",
-      "retrieved_at": "2026-12-12T20:33:34.071484Z",
+      "item_id": "acda5ba88707ad2db21bd409",
+      "source_id": "province_namur",
+      "source_name": "Province de Namur",
+      "source_class": "institution",
+      "institution_level": "province",
+      "geography": "Province de Namur",
+      "official_status": "official_public",
+      "access_model": "",
+      "endpoint_id": "province_namur_rss",
+      "endpoint_label": "Flux des actualités",
+      "content_scope": "actualités|terrain|économie",
+      "language": "fr",
+      "title": "On est tous le vieux de quelqu’un",
+      "url": "https://www.province.namur.be/2026/12/14/on-est-tous-le-vieux-de-quelquun/",
+      "summary": "Ce que les aînés pensent tout haut… et ce que nous en ferons Comment lutter contre l’âgisme et construire une […]",
+      "published_at": "2026-12-14T09:10:26Z",
+      "retrieved_at": "2026-12-14T22:14:40.533372Z",
       "categories": [
-        "Binnenland"
+        "Actualités",
+        "Santé & Aides aux personnes"
       ],
-      "first_seen_at": "2026-12-12T20:33:44.152006Z",
-      "observation_status": "cached",
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
       "seen_count": 1,
-      "score": 15,
+      "score": 13,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 8,
-      "matched_signals": [
-        "citizen_impact",
-        "change_alert"
-      ],
+      "matched_signals": [],
       "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "impact concret pour la population",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": [
-        {
-          "source_id": "hbvl",
-          "source_name": "Het Belang van Limburg",
-          "title": "Federale regering en Engie leggen nieuwe deadline vast om tot akkoord te komen over overname kernreactoren",
-          "url": "https://www.hbvl.be/binnenland/federale-regering-en-engie-leggen-nieuwe-deadline-vast-om-tot-akkoord-te-komen-over-overname-kernreactoren/166056876.html"
-        }
-      ]
-    },
-    {
-      "item_id": "de391235e18c6170ee1757c6",
-      "source_id": "la_libre",
-      "source_name": "La Libre Belgique",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "la_libre_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "En démissionnant, Bart De Wever a inversé les rapports de force en sa faveur: “Il est décidément très fort”",
-      "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/13/en-demissionnant-bart-de-wever-a-inverse-les-rapports-de-force-en-sa-faveur-il-est-decidement-tres-fort-ZITH4AG6PZCRXONYYF3ZZZBTKQ/",
-      "summary": "Par sa décision radicale, le Premier ministre renvoie la balle à ses partenaires de coalition. S’ils veulent poursuivre la législature dans le format “Arizona” et éviter les élections anticipées, c’est désormais à eux de trouver une solution....",
-      "published_at": "2026-12-13T18:08:46Z",
-      "retrieved_at": "2026-12-13T19:50:09.126845Z",
-      "categories": [
-        "Politique belge"
-      ],
-      "first_seen_at": "2026-12-13T19:50:12.759317Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique"
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type terrain",
+        "contenu de type actualités",
+        "publié depuis moins de 24 heures"
       ],
       "related_items": []
     },
     {
-      "item_id": "99237d4f5606165f3eb95549",
-      "source_id": "lecho",
-      "source_name": "L'Echo",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lecho_rss",
-      "endpoint_label": "Flux actualité",
-      "content_scope": "actualités|presse|économie|Belgique",
-      "language": "fr",
-      "title": "Le sens des affaires | Et si, comme bien d’autres, Fabien Pinckaers avait décidé de vendre Odoo plus tôt?",
-      "url": "https://www.lecho.be/r/t/1/id/10709200",
-      "summary": "De nombreuses belles boîtes wallonnes sont cédées avant de devenir de grands groupes. Un problème pour la Wallonie, surtout lorsque leurs fondateurs sont contraints de vendre faute de moyens pour financer leur croissance.",
-      "published_at": "2026-12-13T17:10:03Z",
-      "retrieved_at": "2026-12-13T19:50:09.969422Z",
+      "item_id": "1d767d5ffa5e297fe38cf67d",
+      "source_id": "eu_commission",
+      "source_name": "Commission européenne",
+      "source_class": "institution",
+      "institution_level": "européen",
+      "geography": "Union européenne",
+      "official_status": "official_public",
+      "access_model": "open",
+      "endpoint_id": "eu_commission_press_rss",
+      "endpoint_label": "Press Corner RSS",
+      "content_scope": "communiqués|politique|économie|justice",
+      "language": "en",
+      "title": "Questions and answers on the new EU sanctions framework countering threats posed by organised crime",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2821",
+      "summary": "European Commission Questions and answers Brussels, 14 Dec 2026 Why have Member States adopted such a regime? In her 2025 State of the Union address, President von der Leyen called for a new sanctions regime to address the t...",
+      "published_at": "2026-12-14T08:58:44Z",
+      "retrieved_at": "2026-12-14T22:14:39.837780Z",
       "categories": [
-        "Entreprises"
+        "POLICY_AREA=FINSTAB,MIGR"
       ],
-      "first_seen_at": "2026-12-13T19:50:12.759317Z",
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
       "observation_status": "new",
       "seen_count": 1,
-      "score": 14,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 4,
+      "score": 12,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 6,
       "matched_signals": [
-        "public_decision"
+        "agenda"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique"
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type communiqués",
+        "publié depuis moins de 24 heures",
+        "agenda institutionnel proche"
       ],
       "related_items": []
     },
@@ -354,9 +1004,9 @@
       "retrieved_at": "2026-12-13T19:50:06.230231Z",
       "categories": [],
       "first_seen_at": "2026-12-13T19:50:12.759317Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 14,
+      "score": 12,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 10,
@@ -365,9 +1015,16 @@
         "producteur institutionnel ou collectif identifié",
         "contenu de type réformes",
         "contenu de type communiqués",
-        "publié depuis moins de 12 heures"
+        "publié depuis moins de 36 heures"
       ],
-      "related_items": []
+      "related_items": [
+        {
+          "source_id": "mr_party",
+          "source_name": "Mouvement Réformateur",
+          "title": "Georges-Louis Bouchez: « La Belgique a besoin d’un budget sérieux, pas d’élections anticipées »",
+          "url": "https://www.mr.be/actu/actualites-2/georges-louis-bouchez-la-belgique-a-besoin-d-un-budget-serieux-pas-d-elections-anticipees-2477"
+        }
+      ]
     },
     {
       "item_id": "7f839d5928f826385113efd9",
@@ -386,14 +1043,14 @@
       "url": "https://rwlp.be/les-politiques-doivent-ils-encore-participer-a-viva-for-life-cest-paradoxal/",
       "summary": "Les fonds récoltés par Viva for Life soutiennent des associations qui œuvrent quotidiennement contre la pauvreté. Un élan de solidarité qui soulève toutefois un paradoxe face aux choix politiques qui mettent en difficulté les familles et le secteur associatif. Pour de nombreuses associations, les collectes de fonds, les dons de fin d’année sont indispensables à leur fonctionnement. Cette dépendance financière peut toutefois créer des équilibres fragiles. « Quand on en a besoin, l’argent n’a pas d’odeur », résume Christine Mahy, administratrice déléguée du Réseau Wallon de Lutte contre la…",
       "published_at": "2026-12-13T10:18:15Z",
-      "retrieved_at": "2026-12-13T19:50:07.284113Z",
+      "retrieved_at": "2026-12-14T22:14:30.687189Z",
       "categories": [
         "Presse"
       ],
       "first_seen_at": "2026-12-13T19:50:12.759317Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 14,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 12,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 8,
@@ -402,44 +1059,40 @@
         "producteur institutionnel ou collectif identifié",
         "contenu de type réformes",
         "contenu de type actualités",
-        "publié depuis moins de 12 heures"
+        "publié depuis moins de 36 heures"
       ],
       "related_items": []
     },
     {
-      "item_id": "d0f94f526fa2655a7ea2ea36",
-      "source_id": "rwlp",
-      "source_name": "Réseau wallon de lutte contre la pauvreté",
-      "source_class": "civil_society",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "civil_society",
-      "access_model": "",
-      "endpoint_id": "rwlp_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|pauvreté|réformes",
-      "language": "fr",
-      "title": "Le RWLP était en manifestation à Bruxelles ce 10 décembre 2026!",
-      "url": "https://rwlp.be/le-rwlp-etait-en-manifestation-a-bruxelles-ce-10-decembre-2026/",
-      "summary": "Ce jeudi 10 décembre 2026, le Réseau Wallon de Lutte contre la Pauvreté était en manifestation du non-marchand à Bruxelles! Car tuer le non-marchand, c’est tuer des services et des droits qui accompagnent la vie de la naissance à la mort! C’est appauvrir les ayants droits déjà en situation de sous-droit ou de non-droit! Informations pratiques: Quand? Ce jeudi 10 décembre 2026 Où? Rendez-vous au sein du bloc socioculturel devant le n°15 du boulevard Albert II, à Bruxelles",
-      "published_at": "2026-12-13T09:26:11Z",
-      "retrieved_at": "2026-12-13T19:50:07.284113Z",
-      "categories": [
-        "Evénements passés"
-      ],
-      "first_seen_at": "2026-12-13T19:50:12.759317Z",
+      "item_id": "aca7c17a38d8de618f6bdc36",
+      "source_id": "ecb",
+      "source_name": "Banque centrale européenne",
+      "source_class": "regulator",
+      "institution_level": "européen",
+      "geography": "Union européenne",
+      "official_status": "official_public",
+      "access_model": "open",
+      "endpoint_id": "ecb_press_rss",
+      "endpoint_label": "Communiqués de presse RSS",
+      "content_scope": "politique_monétaire|inflation|banques|économie",
+      "language": "en",
+      "title": "ECB selects design for new euro banknotes",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+      "summary": "",
+      "published_at": "2026-12-14T16:40:00Z",
+      "retrieved_at": "2026-12-14T22:14:40.479415Z",
+      "categories": [],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
       "observation_status": "new",
       "seen_count": 1,
-      "score": 14,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 8,
+      "score": 11,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 6,
       "matched_signals": [],
       "score_reasons": [
         "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type actualités",
-        "publié depuis moins de 12 heures"
+        "publié depuis moins de 6 heures"
       ],
       "related_items": []
     },
@@ -460,15 +1113,15 @@
       "url": "https://ecolo.be/actualites/larizona-abandonne-les-belges-au-milieu-du-desert/",
       "summary": "",
       "published_at": "2026-12-13T10:52:49Z",
-      "retrieved_at": "2026-12-13T19:50:05.294888Z",
+      "retrieved_at": "2026-12-14T22:14:28.150788Z",
       "categories": [
         "Actualité",
         "À la une"
       ],
       "first_seen_at": "2026-12-13T19:50:12.759317Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 13,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 11,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 6,
@@ -477,7 +1130,74 @@
         "producteur institutionnel ou collectif identifié",
         "contenu de type réformes",
         "contenu de type communiqués",
+        "publié depuis moins de 36 heures"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "18002c828e01e2f41287b711",
+      "source_id": "ecb",
+      "source_name": "Banque centrale européenne",
+      "source_class": "regulator",
+      "institution_level": "européen",
+      "geography": "Union européenne",
+      "official_status": "official_public",
+      "access_model": "open",
+      "endpoint_id": "ecb_press_rss",
+      "endpoint_label": "Communiqués de presse RSS",
+      "content_scope": "politique_monétaire|inflation|banques|économie",
+      "language": "en",
+      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "summary": "",
+      "published_at": "2026-12-14T15:00:00Z",
+      "retrieved_at": "2026-12-14T22:14:40.479415Z",
+      "categories": [],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 10,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 6,
+      "matched_signals": [],
+      "score_reasons": [
+        "producteur institutionnel ou collectif identifié",
         "publié depuis moins de 12 heures"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "97e772bb4f4abb42d2052c37",
+      "source_id": "federal_press",
+      "source_name": "Presscenter fédéral",
+      "source_class": "institution",
+      "institution_level": "fédéral",
+      "geography": "Belgique",
+      "official_status": "official_public",
+      "access_model": "",
+      "endpoint_id": "federal_rss",
+      "endpoint_label": "Flux de tous les communiqués",
+      "content_scope": "communiqués",
+      "language": "fr",
+      "title": "Près d’un million de voyages enregistrés sur Travellers Online en 10 ans",
+      "url": "https://news.belgium.be/fr/pres-dun-million-de-voyages-enregistres-sur-travellers-online-en-10-ans",
+      "summary": "Les Belges qui voyagent à l’étranger peuvent désormais s’enregistrer encore plus facilement sur Travellers Online. Les Affaires étrangères lancent une nouvelle version de la plateforme, avec une procédure d’enregistrement plus conviviale et davantage d’informations personnalisées pour les voyageurs.",
+      "published_at": "2026-12-14T09:02:11Z",
+      "retrieved_at": "2026-12-14T22:14:24.486397Z",
+      "categories": [],
+      "first_seen_at": "2026-12-14T22:15:04.930008Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 10,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 4,
+      "matched_signals": [],
+      "score_reasons": [
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type communiqués",
+        "publié depuis moins de 24 heures"
       ],
       "related_items": []
     }
