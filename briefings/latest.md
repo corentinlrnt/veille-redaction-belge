@@ -1,6 +1,6 @@
-# Veille rédaction belge — 14 décembre 2026
+# Veille rédaction belge — 16 décembre 2026
 
-Générée à **23:15** (heure de Bruxelles) à partir de **3361 éléments collectés**.
+Générée à **02:00** (heure de Bruxelles) à partir de **3435 éléments collectés**.
 
 > Ce document propose des pistes, pas des faits validés pour diffusion. Chaque entrée renvoie à sa source. Le score est déterministe et explicable ; il ne remplace pas le jugement journalistique.
 
@@ -8,247 +8,291 @@ Générée à **23:15** (heure de Bruxelles) à partir de **3361 éléments coll
 
 ### [Tarifs de distribution de ORES: une évolution à la hausse](https://www.cwape.be/documents-recents/tarifs-de-distribution-de-ores-une-evolution-la-hausse)
 
-**Commission wallonne pour l'Énergie** · source publique officielle · 14/12/2026 à 17:00 · score `33`
+**Commission wallonne pour l'Énergie** · source publique officielle · 14/12/2026 à 17:00 · score `31`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type décisions ; contenu de type avis ; publié depuis moins de 12 heures ; décision ou réforme publique ; impact concret pour la population.
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type décisions ; contenu de type avis ; publié depuis moins de 36 heures ; décision ou réforme publique ; impact concret pour la population.
 
 > Extrait fourni par la source : Tarifs de distribution de ORES: une évolution à la hausse afis@cwape.be 14-12-2026 Tarifs de distribution de ORES: une évolution à la hausse 14-12-2026 La CWaPE a approuvé la révision des tarifs de distribution de gaz et d’électricité d’ORES Assets pour les années 2027 à 2029. Les premiers tarifs révisés s’appliqueront le 1er janvier 2027. Pour les usagers raccordés au réseau d’ORES, cette révision se répercute sur la part de la facture consacrée à la distribution. Adaptation des tarifs suite à la révision du budget d'ORES Ces nouveaux tarifs découlent de la révision du budget d’ORES…
 
+### [Recherche: le nouveau décret franchit le cap de la commission](https://www.mr.be/actu/actualites-2/recherche-le-nouveau-décret-franchit-le-cap-de-la-commission-2482)
+
+**Mouvement Réformateur** · acteur politique · 15/12/2026 à 15:58 · score `27`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 12 heures ; décision ou réforme publique ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : La commission de l’Économie du Parlement de Wallonie a adopté ce mardi 15 décembre le projet de décret réformant le soutien wallon à la recherche, au développement et à l’innovation. Porté par Pierre-...
+
+### [Tarifs de distribution de l'AIEG: une évolution à la hausse](https://www.cwape.be/documents-recents/tarifs-de-distribution-de-laieg-une-evolution-la-hausse)
+
+**Commission wallonne pour l'Énergie** · source publique officielle · 14/12/2026 à 18:10 · score `26`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type décisions ; contenu de type avis ; publié depuis moins de 36 heures ; décision ou réforme publique ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : Tarifs de distribution de l'AIEG: une évolution à la hausse afis@cwape.be 14-12-2026 Tarifs de distribution de l'AIEG: une évolution à la hausse 14-12-2026 Le 12 novembre 2026, la CWaPE a approuvé la révision du revenu autorisé de l'AIEG pour les années 2026 à 2029, afin d’y intégrer le réseau de distribution d'électricité de la commune de Brunehaut, auparavant géré par ORES Assets. Cette révision tient compte de l'élargissement du périmètre d'activité de l'AIEG ainsi que des éléments financiers liés à cette reprise. Elle sert de base à la révision des tarifs de distribution d’électricité de…
+
+### [Activité de partage d’énergie (Communauté d'énergie partagée by BEP) autorisée pour la Communauté d’énergie citoyenne « Communauté d'énergie partagée by BEP »](https://www.cwape.be/documents-recents/activite-de-partage-denergie-communaute-denergie-partagee-bep-autorisee-pour-la)
+
+**Commission wallonne pour l'Énergie** · source publique officielle · 15/12/2026 à 16:19 · score `25`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type décisions ; contenu de type avis ; publié depuis moins de 12 heures ; décision ou réforme publique.
+
+> Extrait fourni par la source : Activité de partage d’énergie (Communauté d'énergie partagée by BEP) autorisée pour la Communauté d’énergie citoyenne « Communauté d'énergie partagée by BEP » Valerie 15-12-2026 Activité de partage d’énergie (Communauté d'énergie partagée by BEP) autorisée pour la Communauté d’énergie citoyenne « Communauté d'énergie partagée by BEP » 15-12-2026 Par décision du 12 novembre 2026, la CWaPE a autorisé l’ASBL Communauté d’énergie citoyenne « Communauté d'énergie partagée by BEP » à exercer une activité de partage d’énergie en son sein. Contenu lié Décision autorisant la Communauté d’énergie…
+
+### [Nouveau coup dur pour l’Arizona: le Conseil d’Etat annule une décision du ministre de la Santé](https://www.sudinfo.be/id1241410/article/2026-12-15/nouveau-coup-dur-pour-larizona-le-conseil-detat-annule-une-decision-du-ministre)
+
+**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 15/12/2026 à 19:21 · score `23`
+
+**Signal éditorial :** publié depuis moins de 12 heures ; décision ou réforme publique ; impact concret pour la population ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : La centralisation des soins en oncologie pédiatrique reste en suspens, alors que KickCancer réclame un cadre réglementaire rapide après l’annulation par le Conseil d’Etat de l’arrêté royal prévu pour le 1er janvier.
+
+### [Incendies de l'été 2026: la Chambre adopte la proposition du MR pour soutenir les mobilisés](https://www.mr.be/actu/actualites-2/incendies-de-l-été-2026-la-chambre-adopte-la-proposition-du-mr-pour-soutenir-les-mobilisés-2483)
+
+**Mouvement Réformateur** · acteur politique · 15/12/2026 à 16:03 · score `22`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 12 heures ; décision ou réforme publique ; agenda institutionnel proche.
+
+> Extrait fourni par la source : La Chambre a adopté ce mardi en séance plénière la proposition de loi portée par Benoît Piedboeuf, chef du groupe MR, en faveur des pompiers, ambulanciers volontaires, volontaires de la Protection civ...
+
+### [La Douane belge saisit 115 reptiles protégés à Brussels Airport.](https://news.belgium.be/fr/la-douane-belge-saisit-115-reptiles-proteges-brussels-airport)
+
+**Presscenter fédéral** · source publique officielle · 15/12/2026 à 16:48 · score `21`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 12 heures ; impact concret pour la population ; contrôle, droits ou responsabilité publique.
+
+> Extrait fourni par la source : Lors d'un contrôle effectué le 4 décembre 2026 à Brussels Airport, la Douane belge a intercepté un transport illégal de 115 reptiles: 85 tortues et 30 lézards, transportés dans les bagages de deux passagers en provenance de Johannesbourg (Afrique du Sud).
+
+### [Visite officielle du Premier ministre indien Modi en Belgique: nouveau temps fort dans les relations belgo-indiennes](https://news.belgium.be/fr/visite-officielle-du-premier-ministre-indien-modi-en-belgique-nouveau-temps-fort-dans-les-relations)
+
+**Presscenter fédéral** · source publique officielle · 15/12/2026 à 10:07 · score `21`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 24 heures ; décision ou réforme publique ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : Les relations entre la Belgique et l’Inde ont connu une accélération remarquable en 2026. Après plusieurs rencontres bilatérales de haut niveau et le lancement d’un Dialogue stratégique, cette dynamique franchira une nouvelle étape avec la visite officielle du Premier ministre indien Narendra Modi en Belgique, les 16 et 17 décembre. Une visite qui intervient également dans le contexte de la conclusion d’un accord commercial historique entre l’Union européenne et l’Inde.
+
 ### [Médecins, hôpitaux, médicaments… Plus de 140 millions d’euros d’économies prévues dans les soins de santé en 2027](https://www.sudinfo.be/id1240943/article/2026-12-14/medecins-hopitaux-medicaments-plus-de-140-millions-deuros-deconomies-prevues)
 
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 14/12/2026 à 18:46 · score `24`
+**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 14/12/2026 à 18:46 · score `21`
 
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population ; changement, alerte ou échéance.
+**Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; impact concret pour la population ; changement, alerte ou échéance.
 
 > Extrait fourni par la source : En l’absence de décision du gouvernement fédéral, désormais démissionnaire, l’Inami a approuvé lundi un projet de budget global afin de garantir la continuité de ses missions en 2027. Celui-ci prévoit notamment 141,5 millions d’euros d’économies dans les soins de santé. Les tarifs applicables dès le 1er janvier seront prochainement publiés.
 
+### [IAA: choisir le « Made in Europe » pour notre industrie, notre compétitivité et notre autonomie stratégique](https://www.mr.be/actu/actualites-2/iaa-choisir-le-made-in-europe-pour-notre-industrie-notre-compétitivité-et-notre-autonomie-stratégique-2480)
+
+**Mouvement Réformateur** · acteur politique · 15/12/2026 à 15:29 · score `20`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 12 heures ; décision ou réforme publique.
+
+> Extrait fourni par la source : Ce lundi 14 décembre, les commissions réunies de l’Industrie (ITRE), du Marché Intérieur (IMCO) et du Commerce international (INTA) au Parlement européen ont adopté leur position sur l’ Industrial Acc...
+
+### [Les Belges ont parcouru 54,1 milliards de kilomètres pour voyager à l’étranger en 2025](http://mobilit.belgium.be/fr/news/les-belges-ont-parcouru-541-milliards-de-kilometres-pour-voyager-letranger-en-2025)
+
+**SPF Mobilité et Transports** · source publique officielle · 15/12/2026 à 06:00 · score `20`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; contenu de type actualités ; publié depuis moins de 24 heures ; impact concret pour la population ; chiffres, étude ou évaluation.
+
+> Extrait fourni par la source : Quels modes de transport les Belges privilégient-ils lorsqu’ils voyagent à l’étranger? Quelles distances parcourent-ils et quelles destinations choisissent-ils? Le SPF Mobilité et Transports a analysé les résultats de l’enquête sur les voyages de Statbel afin de dresser un état des lieux des habitudes de voyage en 2025. Si la voiture reste le moyen de transport le plus utilisé en nombre de voyages, c’est l’avion qui domine largement en kilomètres parcourus.21,7 millions de voyages à l’étranger en 2025En 2025, les Belges ont effectué environ 21,7 millions de voyages à l’étranger, soit une…
+
 ### [Michel décide de poursuivre son activité professionnelle en plus de sa pension, mais voit ses impôts bondir à 26.000 euros: « Le ciel m’est tombé sur la tête quand j’ai reçu mon avis d’imposition »](https://www.sudinfo.be/id1240963/article/2026-12-14/michel-decide-de-poursuivre-son-activite-professionnelle-en-plus-de-sa-pension)
 
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 14/12/2026 à 19:15 · score `23`
+**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 14/12/2026 à 19:15 · score `20`
 
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population ; contrôle, droits ou responsabilité publique.
+**Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; impact concret pour la population ; contrôle, droits ou responsabilité publique.
 
 > Extrait fourni par la source : Alors que la retraite aurait pu marquer la fin de sa carrière, Michel, continue de consulter quelques heures par semaine à la prison de Haren. Mais après avoir découvert le montant de ses impôts, le médecin envisage de changer de statut pour alléger sa charge fiscale…
 
-### [Exit le CDIE dans l’enseignement, place à l’EDI dès 2028: que prévoit le nouveau dispositif?](https://www.lesoir.be/788491/article/2026-12-14/exit-le-cdie-dans-lenseignement-place-ledi-des-2028-que-prevoit-le-nouveau)
+## Politiques publiques et société — autres pistes
 
-**Le Soir** · média d'information · article possiblement réservé aux abonnés · 14/12/2026 à 21:31 · score `18`
+### [La Chambre valide l’accord social pour le personnel de la Défense](https://www.lesoir.be/788649/article/2026-12-15/la-chambre-valide-laccord-social-pour-le-personnel-de-la-defense)
+
+**Le Soir** · média d'information · article possiblement réservé aux abonnés · 15/12/2026 à 18:38 · score `19`
+
+**Signal éditorial :** publié depuis moins de 12 heures ; décision ou réforme publique ; chiffres, étude ou évaluation.
+
+> Extrait fourni par la source : Le Parlement a approuvé la loi concrétisant l’accord social à la Défense. Le ministre Francken se félicite quant à ce « rattrapage » par rapport aux autres forces de sécurité. Le syndicat SLFP reste sur sa faim.
+
+### [Nieuwe tegenslag voor Arizona: Raad van State vernietigt centralisatie van Kinderkankerzorg](https://www.hln.be/binnenland/nieuwe-tegenslag-voor-arizona-raad-van-state-vernietigt-centralisatie-van-kinderkankerzorg~afb7510d5/)
+
+**Het Laatste Nieuws** · média d'information · article possiblement réservé aux abonnés · 15/12/2026 à 20:47 · score `18`
 
 **Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : Le CDI, promis aux nouveaux enseignants et annoncé en 2024, a finalement laissé la place à un « engagement à durée déterminée », puis indéterminée. L’avant-projet de décret prévoit une rémunération sur douze mois et une charge horaire garantie, non sans conditions à remplir. Six questions pour comprendre.
+> Extrait fourni par la source : De Raad van State heeft het koninklijk besluit dat kinderkankerzorg vanaf 1 januari 2027 zou centraliseren, vernietigd. De Belgische stichting KickCancer hekelt de beslissing en vraagt minister van Volksgezondheid Frank Vandenbroucke (Vooruit) om zo snel mogelijk een nieuw besluit uit te werken, in overleg met artsen, ziekenhuizen en partnerorganisaties.
 
-### [Les objectifs en matière de distributeurs de billets sont atteints en Wallonie, mais l’avenir reste incertain](https://www.sudinfo.be/id1240900/article/2026-12-14/les-objectifs-en-matiere-de-distributeurs-de-billets-sont-atteints-en-wallonie)
+### [Budget 2027 à Fléron: 7 emplois perdus](https://www.qu4tre.be/infos/social/budget-2027-a-fleron-7-emplois-perdus/2018008)
 
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 14/12/2026 à 17:26 · score `18`
+**Qu4tre** · média d'information · 15/12/2026 à 16:24 · score `18`
 
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
+**Signal éditorial :** publié depuis moins de 12 heures ; décision ou réforme publique ; impact concret pour la population.
 
-> Extrait fourni par la source : Les principaux objectifs fixés en matière d’accessibilité des distributeurs de billets sont atteints à l’échelle des cinq provinces wallonnes, a indiqué lundi le ministre-président Adrien Dolimont. Des difficultés subsistent toutefois, alors que le protocole conclu entre le gouvernement fédéral et le secteur bancaire arrivera à échéance fin 2027.
+> Extrait fourni par la source : Fêtes de fin d'année au goût amer pour le personnel de la commune de Fléron: 7 emplois passent à la trappe pour permettre la présentation à l'équilibre du budget 2027 Ce mardi, le conseil communal de Fléron vote son budget pour l'exercice 2027. Il est présenté à l'équilibre, mais sans enthousiasme: il présente en effet un coût social lourd, sept agents communaux sont licenciés. « Une décision difficile mais malheureusement nécessaire » selon le bourgmestre. Pour Thierry Ancion, la commune ne pouvait pas réduire plus encore ses frais de fonctionnement ou repousser le remboursement de ses…
 
-### [Commission welcomes new sanctions regime to fight migrant smuggling, human trafficking, and organised crime](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820)
+### [Réforme des pensions en Belgique: la date la plus proche sans malus désormais disponible sur Mypension.be](https://www.lavenir.net/actu/belgique/2026/12/15/reforme-des-pensions-en-belgique-la-date-la-plus-proche-sans-malus-desormais-disponible-sur-mypensionbe-ODQ5B3CIIZAWFKARY4YRJ5TR2Q/)
 
-**Commission européenne** · source publique officielle · 14/12/2026 à 09:27 · score `18`
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 15/12/2026 à 16:21 · score `18`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 24 heures ; décision ou réforme publique ; agenda institutionnel proche.
+**Signal éditorial :** publié depuis moins de 12 heures ; décision ou réforme publique ; impact concret pour la population.
 
-> Extrait fourni par la source : European Commission Press release Brussels, 14 Dec 2026 The European Commission welcomes today's Council decision to approve a new sanctions regime tackling migrant smuggling and other serious forms of organised crime, including trafficking in human beings, firearms and illicit drugs, as announced in President von der Leyen's 2025 State of the Union speech.
+> Extrait fourni par la source : On annonce ce mardi 15 décembre 2026 qu’il est désormais possible de consulter la date de pension la plus proche sans malus sur le portail en ligne mypension.be....
 
-### [Santé & Egalité des chances - Questions orales](https://media.dekamer.be/meeting/56-20642-U2317)
+### [Vote du budget de Liège: les premières escarmouches dès le premier soir](https://www.qu4tre.be/infos/politique/vote-du-budget-de-liege-les-premieres-escarmouches-des-le-premier-soir/2018004)
 
-**Chambre des représentants** · source publique officielle · 15/12/2026 à 10:00 · score `17`
+**Qu4tre** · média d'information · 15/12/2026 à 14:44 · score `18`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type travaux ; contenu de type agenda ; échéance ou publication future proche ; agenda institutionnel proche.
+**Signal éditorial :** publié depuis moins de 12 heures ; chiffres, étude ou évaluation ; changement, alerte ou échéance ; agenda institutionnel proche.
 
-> Extrait fourni par la source : Forum F4A Mercator · SANTE COMM · PLANNED
+> Extrait fourni par la source : Le conseil communal se réunit trois soirs cette semaine à Liège pour débattre du budget et le voter. Dès la première séance, les divergences de vues se sont exprimées, parfois en venant de bancs d'où on ne les attendait pas À deux semaines de la fin de l’année, l’ombre des douzièmes provisoires plane de plus en plus sur la Cité ardente. Le budget a certes été présenté à l’équilibre mais la Région a déjà précisé, par son ministre du budget, que celui présenté par Liège ne serait pas validé. Hier soir, le conseil communal de Liège a donc entamé les débats par rapport au vote du budget 2027.…
 
-### [Energie, Environnement et Climat - Questions orales](https://media.dekamer.be/meeting/56-20647-U2322)
+### [Finances et Budget - Projet de loi n° 1914](https://media.dekamer.be/meeting/56-20668-U2337)
 
-**Chambre des représentants** · source publique officielle · 15/12/2026 à 10:00 · score `17`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type travaux ; contenu de type agenda ; échéance ou publication future proche ; agenda institutionnel proche.
-
-> Extrait fourni par la source : Forum F2B Popelin · ENERGIE, LEEFMILIEU EN KLIMAAT COMM · PLANNED
-
-### [Syndicats et patrons se retrouvent ce lundi pour discuter de la réforme de la norme salariale](https://www.lavenir.net/actu/belgique/politique/2026/12/14/syndicats-et-patrons-se-retrouvent-ce-lundi-pour-discuter-de-la-reforme-de-la-norme-salariale-I6LXOUUHGNALDEPW73XF6JHRUU/)
-
-**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 14/12/2026 à 08:17 · score `17`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Le Groupe des Dix, le principal organe de concertation sociale en Belgique, regroupant patrons et syndicats, se réunit lundi après-midi. Les acteurs vont à nouveau tenter de se mettre d'accord sur une réforme de l'indexation automatique des salaires et de la norme salariale....
-
-### [Un budget global pour garantir la continuité des missions de l’INAMI à partir du 1er janvier 2027](https://www.inami.fgov.be/fr/presse/un-budget-global-pour-garantir-la-continuite-des-missions-de-l-inami-a-partir-du-1er-janvier-2027)
-
-**Institut national d'assurance maladie-invalidité** · source publique officielle · 14/12/2026 à 00:00 · score `17`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type statistiques ; contenu de type communiqués ; publié depuis moins de 24 heures ; changement, alerte ou échéance.
-
-### [Economie - Questions orales](https://media.dekamer.be/meeting/56-20650-U2325)
-
-**Chambre des représentants** · source publique officielle · 15/12/2026 à 13:00 · score `16`
+**Chambre des représentants** · source publique officielle · 16/12/2026 à 10:59 · score `17`
 
 **Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type travaux ; contenu de type agenda ; échéance ou publication future proche ; agenda institutionnel proche.
 
-> Extrait fourni par la source : Forum F0B Magritte · ECONOMIE COMM · PLANNED
+> Extrait fourni par la source : Forum F2A Yourcenar · FINANCIEN COMM · PLANNED
 
-Autres publications rapprochées automatiquement : [Chambre des représentants](https://media.dekamer.be/meeting/56-20643-U2318).
+### [Mobilité - Ordre des travaux](https://media.dekamer.be/meeting/56-20654-U2329)
 
-### [Belgische rente stijgt na ontslag De Wever: “Dit is helemaal aan onze eigen capriolen toe te schrijven”](https://www.hbvl.be/economie/belgische-rente-stijgt-na-ontslag-de-wever-dit-is-helemaal-aan-onze-eigen-capriolen-toe-te-schrijven/166143792.html)
+**Chambre des représentants** · source publique officielle · 16/12/2026 à 10:00 · score `17`
 
-**Het Belang van Limburg** · média d'information · article possiblement réservé aux abonnés · 14/12/2026 à 17:06 · score `16`
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type travaux ; contenu de type agenda ; échéance ou publication future proche ; agenda institutionnel proche.
+
+> Extrait fourni par la source : Forum F0A Erasmus · MOBILITEIT COMM · PLANNED
+
+### [Mobilité - Questions orales](https://media.dekamer.be/meeting/56-20661-U2336)
+
+**Chambre des représentants** · source publique officielle · 16/12/2026 à 09:29 · score `17`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type travaux ; contenu de type agenda ; échéance ou publication future proche ; agenda institutionnel proche.
+
+> Extrait fourni par la source : Forum F0A Erasmus · MOBILITEIT COMM · PLANNED
+
+### [Belg verdient gemiddeld 4.471 euro bruto, volgens nieuwe enquête](https://www.gva.be/economie/werk/belg-verdient-gemiddeld-4.471-euro-bruto-volgens-nieuwe-enquete/166217211.html)
+
+**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 15/12/2026 à 20:41 · score `16`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; chiffres, étude ou évaluation.
+
+> Extrait fourni par la source : De Belg verdient gemiddeld 4.471 euro bruto. Dat blijkt uit enquête door Jobat. Het gaat om een stijging met een procent tegenover vorig jaar.
+
+### [Lier vernoemt straat of plein naar 4 maanden oude Joodse baby die werd vermoord in Auschwitz: "Hartverscheurend"](https://vrtnws.be/p.WkjqnMlwZ)
+
+**VRT NWS** · média d'information · 15/12/2026 à 15:55 · score `16`
 
 **Signal éditorial :** publié depuis moins de 12 heures ; impact concret pour la population ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : Dat de regering-De Wever gevallen is, is ook de financiële markten niet ontgaan. We krijgen nog een beetje respijt door de flou artistique rond een doorstart, maar lang moet het toch niet duren. “De politieke situatie is het belangrijkste gespreksonderwerp als we met beleggers spreken”, zegt Jean Deboutte van het Agentschap van de Schuld.
+> Extrait fourni par la source : Lier geeft een nieuwe straat of een nieuw plein de naam van holocaustslachtoffer Mireille Lemel. Het Joodse meisje werd in 1944 in de stad geboren en amper 4 maanden later vermoord in Auschwitz tijdens de Tweede Wereldoorlog. Ze was het jongste kind op het allerlaatste transport van Kazerne Dossin in Mechelen. "Enorm tragisch, want niet veel later werd het grootste deel van Vlaanderen bevrijd", zegt gemeenteraadslid Piet De Zaeger (N-VA).
 
-## Politiques publiques et société — autres pistes
+### [Un médicament hors de prix et une formidable chaîne de solidarité pour Marie-Neige, atteinte d’un cancer du pancréas: “L’humain est dingue de bonté”](https://www.lavenir.net/regions/luxembourg/etalle/2026/12/15/un-medicament-hors-de-prix-et-une-formidable-chaine-de-solidarite-pour-marie-neige-atteinte-dun-cancer-du-pancreas-lhumain-est-dingue-de-bonte-SUIISPSNGJEIFB234YITF2Z7TE/)
 
-### [Vlaanderen keurt 11 bosprojecten in Oost-Vlaanderen goed: 27,8 hectare nieuw bos](https://vrtnws.be/p.LNWR4MEOE)
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 15/12/2026 à 14:52 · score `16`
 
-**VRT NWS** · média d'information · 14/12/2026 à 15:46 · score `16`
+**Signal éditorial :** publié depuis moins de 12 heures ; impact concret pour la population ; changement, alerte ou échéance.
 
-**Signal éditorial :** publié depuis moins de 12 heures ; décision ou réforme publique ; changement, alerte ou échéance.
+> Extrait fourni par la source : Originaire de Bellefontaine, tout au fond de la province de Luxembourg, Marie-Neige Kaiser, 36 ans, se bat depuis deux ans contre un cancer du pancréas. Pour lui permettre d’accéder à un nouveau traitement au coût exorbitant, sa famille et ses amis ont lancé une collecte de fonds. Plus de 180 000 euros ont déjà été récoltés....
 
-> Extrait fourni par la source : De Vlaamse overheid heeft subsidies goedgekeurd voor 11 bosprojecten in Oost-Vlaanderen. Particuliere eigenaars kunnen daardoor binnen 2 jaar in totaal 27,8 hectare bos aanplanten op hun eigen grond. Van de 13 goedgekeurde projecten die de Bosgroepen in Vlaanderen indienden, liggen er 11 in Oost-Vlaanderen.
+### [Europa wordt geconfronteerd met een ‘tsunami’ aan cocaïne, volgens nieuw rapport](https://www.gva.be/crimi/europa-wordt-geconfronteerd-met-een-tsunami-aan-cocane-volgens-nieuw-rapport/166218058.html)
 
-### [Tihange: la chute du gouvernement fédéral retarde l’accord avec Engie](https://www.qu4tre.be/infos/economie/tihange-la-chute-du-gouvernement-federal-retarde-laccord-avec-engie/2017985)
+**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 15/12/2026 à 21:30 · score `15`
 
-**Qu4tre** · média d'information · 13/12/2026 à 15:28 · score `15`
+**Signal éditorial :** publié depuis moins de 6 heures ; chiffres, étude ou évaluation ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : Criminele netwerken die cocaïne Europa binnensmokkelen, zetten steeds geavanceerdere schepen, nieuwe smokkelroutes en geavanceerde technologie in om een ​​”tsunami” van de drug te ontketenen. Daarvoor waarschuwt een Europees antidrugscentrum in een nieuw rapport.
+
+Autres publications rapprochées automatiquement : [Het Nieuwsblad](https://www.nieuwsblad.be/crimi/europa-wordt-geconfronteerd-met-een-tsunami-aan-cocane-volgens-nieuw-rapport/166216745.html).
+
+### [Jusqu'à 4,70 % d'augmentation: les tickets et abonnements SNCB en hausse dès février 2027](https://www.lavenir.net/actu/belgique/2026/12/15/jusqua-470-daugmentation-prendre-le-train-en-belgique-va-couter-plus-cher-des-fevrier-2027-YV66NU3LGNGZ5EK43MDJKZALVI/)
+
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 15/12/2026 à 17:24 · score `15`
+
+**Signal éditorial :** publié depuis moins de 12 heures ; impact concret pour la population ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : Les voyageurs de la SNCB devront débourser davantage dès le 1er février 2027. Le prix des tickets de train augmentera de 4,06 % et celui des abonnements de 4,70 %. Voici ce qui va changer....
+
+### [Exonération fiscale des indemnités versées aux secours et agriculteurs qui ont apporté leur aide sur les feux des Fagnes et de Wellin](https://www.tvlux.be/actu/info/politique/exoneration-fiscale-des-indemnites-versees-aux-secours-et-agriculteurs-qui-ont-apporte-leur-aide-sur-les-feux-des-fagnes-et-de-wellin_53392)
+
+**TV Lux** · média d'information · 15/12/2026 à 17:01 · score `15`
+
+**Signal éditorial :** publié depuis moins de 12 heures ; décision ou réforme publique ; agenda institutionnel proche.
+
+> Extrait fourni par la source : Sur proposition du chef de groupe MR à la Chambre, Benoit Piedboeuf, l'assemblée a adopté ce mardi en séance plénière un projet de loi visant à augmenter l'exonération fiscale des pompiers, ambulanciers volontaires et volontaires de la protection civile qui sont intervenus cette année dans les...
+
+### [Exit le CDIE dans l’enseignement, place à l’EDI dès 2028: que prévoit le nouveau dispositif?](https://www.lesoir.be/788491/article/2026-12-14/exit-le-cdie-dans-lenseignement-place-ledi-des-2028-que-prevoit-le-nouveau)
+
+**Le Soir** · média d'information · article possiblement réservé aux abonnés · 14/12/2026 à 21:31 · score `15`
 
 **Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : La démission du gouvernement de Bart De Wever laisse planer de nouvelles incertitudes sur l’avenir du nucléaire belge et, notamment, sur celui de la centrale de Tihange. L’État belge et Engie devaient parvenir ce samedi 12 décembre à un accord de principe sur la reprise des activités nucléaires du groupe français. Il n’en sera finalement rien. Pour rappel, le gouvernement fédéral avait entamé, fin avril dernier, des négociations exclusives avec Engie en vue d’une reprise par l’État belge de l’ensemble de ses activités nucléaires. Cette démarche s’inscrivait dans la volonté du gouvernement…
+> Extrait fourni par la source : Le CDI, promis aux nouveaux enseignants et annoncé en 2024, a finalement laissé la place à un « engagement à durée déterminée », puis indéterminée. L’avant-projet de décret prévoit une rémunération sur douze mois et une charge horaire garantie, non sans conditions à remplir. Six questions pour comprendre.
 
-### [Nationale politiek kruidt debat Antwerps begroting: “Was dat maar waar, dan stonden we er nu beter voor”](https://www.gva.be/regio/antwerpen/regio-antwerpen/antwerpen/nationale-politiek-kruidt-debat-antwerps-begroting-was-dat-maar-waar-dan-stonden-we-er-nu-beter-voor/166154823.html)
+### [Le conseil communal de Liège approuve son budget 2027](https://www.lesoir.be/788689/article/2026-12-15/le-conseil-communal-de-liege-approuve-son-budget-2027)
 
-**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 14/12/2026 à 22:55 · score `14`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique.
-
-> Extrait fourni par la source : Het aangepaste meerjarenplan met 560 miljoen euro aan besparingen tussen 2027 en 2031 is maandagavond door de Antwerpse gemeenteraad goedgekeurd. Tijdens de debatten was de nationale politiek nooit ver weg. “Ik ben nu de stouterik van CD&V”, zegt CD&V-fractieleider Pieter De Cock.
-
-Autres publications rapprochées automatiquement : [Het Nieuwsblad](https://www.nieuwsblad.be/regio/antwerpen/regio-antwerpen/antwerpen/nationale-politiek-kruidt-debat-antwerps-begroting-was-dat-maar-waar-dan-stonden-we-er-nu-beter-voor/166157704.html).
-
-### [Wie beslist over de volgende stap na de val van de regering? “We zien politici rondslenteren in niemandsland”](https://www.gva.be/politiek/wie-beslist-over-de-volgende-stap-na-de-val-van-de-regering-we-zien-politici-rondslenteren-in-niemandsland/166151951.html)
-
-**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 14/12/2026 à 19:31 · score `14`
+**Le Soir** · média d'information · article possiblement réservé aux abonnés · 15/12/2026 à 22:06 · score `14`
 
 **Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique.
 
-> Extrait fourni par la source : Komen er nu verkiezingen? Of maakt Arizona een doorstart? Sinds de val van de regering struikelen partijvoorzitters en parlementsleden over elkaar met allerlei verklaringen. Maar de sleutel om uit de impasse te raken, ligt bij één man: premier Bart De Wever (N-VA).
+> Extrait fourni par la source : Initialement, la Ville de Liège comptait intégrer, dans son budget 2027, 37,8 millions d’euros de la Région wallonne. Mais François Desquesnes, ministre des Pouvoirs locaux, a déjà annoncé son intention de refuser cette partie du budget.
 
-Autres publications rapprochées automatiquement : [Het Belang van Limburg](https://www.hbvl.be/politiek/wie-beslist-over-de-volgende-stap-na-de-val-van-de-regering-we-zien-politici-rondslenteren-in-niemandsland/166154973.html), [Het Nieuwsblad](https://www.nieuwsblad.be/politiek/wie-beslist-over-de-volgende-stap-na-de-val-van-de-regering-we-zien-politici-rondslenteren-in-niemandsland/166135999.html).
+### [L’Arizona empêche le Parlement de se prononcer sur l’allongement du délai légal pour avorter](https://ecolo.be/actualites/larizona-empeche-le-parlement-de-se-prononcer-sur-lallongement-du-delai-legal-pour-avorter/)
 
-### [Eerste van tweedaagse gemeenteraad in Genk behandelt meerjarenplan en belasting op onbebouwde gronden](https://www.hbvl.be/regio/limburg/genk/eerste-van-tweedaagse-gemeenteraad-in-genk-behandelt-meerjarenplan-en-belasting-op-onbebouwde-gronden/166107296.html)
+**Ecolo** · acteur politique · 15/12/2026 à 15:58 · score `14`
 
-**Het Belang van Limburg** · média d'information · article possiblement réservé aux abonnés · 14/12/2026 à 18:16 · score `14`
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 12 heures.
 
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; agenda institutionnel proche.
+### [Vlaanderen keurt 11 bosprojecten in Oost-Vlaanderen goed: 27,8 hectare nieuw bos](https://vrtnws.be/p.LNWR4MEOE)
 
-> Extrait fourni par la source : Op 15 december om 20 uur gaat de eerste van de tweedaagse gemeenteraad in Genk van start. Staat onder meer op de agenda: de aanpassing van het meerjarenplan en de belastingen op onbebouwde gronden.
+**VRT NWS** · média d'information · 14/12/2026 à 15:46 · score `14`
 
-### [La chute de l’Arizona menace les 100 millions d’euros de Beliris pour rénover le tunnel Loi-Belliard](https://www.lalibre.be/belgique/mobilite/2026/12/14/la-chute-de-larizona-menace-les-100-millions-deuros-de-beliris-pour-renover-le-tunnel-loi-belliard-GN5COZDDQVCRHPTKRX66KK2UGM/)
+**Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; changement, alerte ou échéance.
 
-**La Libre Belgique** · média d'information · article possiblement réservé aux abonnés · 14/12/2026 à 14:30 · score `14`
+> Extrait fourni par la source : De Vlaamse overheid heeft subsidies goedgekeurd voor 11 bosprojecten in Oost-Vlaanderen. Particuliere eigenaars kunnen daardoor binnen 2 jaar in totaal 27,8 hectare bos aanplanten op hun eigen grond. Van de 13 goedgekeurde projecten die de Bosgroepen in Vlaanderen indienden, liggen er 11 in Oost-Vlaanderen.
 
-**Signal éditorial :** publié depuis moins de 12 heures ; décision ou réforme publique.
+### [Aidants proches: l’Arizona leur refuse un revenu digne](https://ecolo.be/actualites/aidants-proches-larizona-leur-reffuse-un-revenu-digne/)
 
-> Extrait fourni par la source : L’avenant à l’accord de coopération Beliris, qui prévoit 286 millions d’euros d’investissements à Bruxelles, devait être approuvé cette semaine par le gouvernement fédéral. La chute de l’Arizona pourrait contrarier ce calendrier et retarder la rénovation des infrastructures bruxelloises....
+**Ecolo** · acteur politique · 15/12/2026 à 16:04 · score `13`
 
-### [Commission and High Representative present Blueprint to counter foreign information manipulation and interference](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2822)
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 12 heures.
 
-**Commission européenne** · source publique officielle · 14/12/2026 à 11:48 · score `13`
+### [Presse écrite: pour Ecolo, il est impératif de prolonger le soutien à la distribution](https://ecolo.be/actualites/presse-ecrite-pour-ecolo-il-est-imperatif-de-prolonger-le-soutien-a-la-distribution/)
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 12 heures ; agenda institutionnel proche.
+**Ecolo** · acteur politique · 15/12/2026 à 14:34 · score `13`
 
-> Extrait fourni par la source : European Commission Press release Brussels, 14 Dec 2026 Today, the European Commission and the High Representative of the Union for Foreign Affairs and Security Policy have published a Blueprint for countering foreign information manipulation and interference (FIMI).
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 12 heures.
 
-### [On est tous le vieux de quelqu’un](https://www.province.namur.be/2026/12/14/on-est-tous-le-vieux-de-quelquun/)
+### [Matthieu (Groen): "Circulaire economie moet greep van China op onze grondstoffen breken"](http://www.groen.be/circulaire_economie_greep_van_china)
 
-**Province de Namur** · source publique officielle · 14/12/2026 à 10:10 · score `13`
+**Groen** · acteur politique · 15/12/2026 à 13:39 · score `12`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type terrain ; contenu de type actualités ; publié depuis moins de 24 heures.
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 24 heures.
 
-> Extrait fourni par la source : Ce que les aînés pensent tout haut… et ce que nous en ferons Comment lutter contre l’âgisme et construire une […]
-
-### [Questions and answers on the new EU sanctions framework countering threats posed by organised crime](https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2821)
-
-**Commission européenne** · source publique officielle · 14/12/2026 à 09:58 · score `12`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 24 heures ; agenda institutionnel proche.
-
-> Extrait fourni par la source : European Commission Questions and answers Brussels, 14 Dec 2026 Why have Member States adopted such a regime? In her 2025 State of the Union address, President von der Leyen called for a new sanctions regime to address the t...
-
-### [Georges-Louis Bouchez: « La Belgique a besoin d’un budget sérieux, pas d’élections anticipées »](https://www.mr.be/actu/actualites-2/georges-louis-bouchez-la-belgique-a-besoin-d-un-budget-sérieux-pas-d-élections-anticipées-2477)
-
-**Mouvement Réformateur** · acteur politique · 13/12/2026 à 11:44 · score `12`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 36 heures.
-
-> Extrait fourni par la source : Invité des journaux télévisés de RTL info et de la RTBF ce samedi 12 décembre, le président du MR, Georges-Louis Bouchez, est revenu sur la démission du Premier ministre Bart De Wever et la situation...
-
-Autres publications rapprochées automatiquement : [Mouvement Réformateur](https://www.mr.be/actu/actualites-2/georges-louis-bouchez-la-belgique-a-besoin-d-un-budget-serieux-pas-d-elections-anticipees-2477).
-
-### [« Les politiques doivent-ils encore participer à Viva for Life? « C’est paradoxal » »](https://rwlp.be/les-politiques-doivent-ils-encore-participer-a-viva-for-life-cest-paradoxal/)
-
-**Réseau wallon de lutte contre la pauvreté** · organisation de la société civile · 13/12/2026 à 11:18 · score `12`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type actualités ; publié depuis moins de 36 heures.
-
-> Extrait fourni par la source : Les fonds récoltés par Viva for Life soutiennent des associations qui œuvrent quotidiennement contre la pauvreté. Un élan de solidarité qui soulève toutefois un paradoxe face aux choix politiques qui mettent en difficulté les familles et le secteur associatif. Pour de nombreuses associations, les collectes de fonds, les dons de fin d’année sont indispensables à leur fonctionnement. Cette dépendance financière peut toutefois créer des équilibres fragiles. « Quand on en a besoin, l’argent n’a pas d’odeur », résume Christine Mahy, administratrice déléguée du Réseau Wallon de Lutte contre la…
-
-### [L’arizona abandonne les Belges au milieu du désert](https://ecolo.be/actualites/larizona-abandonne-les-belges-au-milieu-du-desert/)
-
-**Ecolo** · acteur politique · 13/12/2026 à 11:52 · score `11`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 36 heures.
-
-### [Près d’un million de voyages enregistrés sur Travellers Online en 10 ans](https://news.belgium.be/fr/pres-dun-million-de-voyages-enregistres-sur-travellers-online-en-10-ans)
-
-**Presscenter fédéral** · source publique officielle · 14/12/2026 à 10:02 · score `10`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 24 heures.
-
-> Extrait fourni par la source : Les Belges qui voyagent à l’étranger peuvent désormais s’enregistrer encore plus facilement sur Travellers Online. Les Affaires étrangères lancent une nouvelle version de la plateforme, avec une procédure d’enregistrement plus conviviale et davantage d’informations personnalisées pour les voyageurs.
-
-## Justice, droits et contrôle — autres pistes
-
-### [Institution éco-dynamique: la Cour obtient sa deuxième étoile!](https://www.ccrek.be/fr/actualites/institution-eco-dynamique-la-cour-obtient-sa-deuxieme-etoile)
-
-**Cour des comptes** · source publique officielle · 14/12/2026 à 13:00 · score `16`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type rapports ; contenu de type actualités ; publié depuis moins de 12 heures.
+> Extrait fourni par la source : "Elke smartphone die we herstellen en elke grondstof die we hier opnieuw gebruiken, maakt Europa minder chanteerbaar door landen als China. Ook gezinnen betalen minder, want je wasmachine gaat jaren langer mee en de hersteller zit gewoon om de hoek."
 
 ## Économie, emploi et consommateurs — autres pistes
 
-### [Prix du mazout en baisse de 30%: plus de 900€ d'économie sur une commande de 2.000 litres depuis le pic d'octobre](https://www.lavenir.net/actu/conso/2026/12/14/prix-du-mazout-en-baisse-de-30-plus-de-900-deconomie-sur-une-commande-de-2000-litres-depuis-le-pic-doctobre-MVKOEBBGTVBS7MMMERJVY2H77M/)
+### [Fusion Rossel-IPM: une quinzaine de nouvelles suppressions d’emplois](https://www.lecho.be/r/t/1/id/10709575)
 
-**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 14/12/2026 à 10:30 · score `16`
+**L'Echo** · média d'information · article possiblement réservé aux abonnés · 15/12/2026 à 18:45 · score `16`
 
-**Signal éditorial :** publié depuis moins de 24 heures ; impact concret pour la population ; changement, alerte ou échéance.
+**Signal éditorial :** publié depuis moins de 12 heures ; impact concret pour la population ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : Le prix du mazout de chauffage poursuit sa chute en Belgique. À partir de ce mardi 15 décembre 2026, le tarif maximum officiel passera à 1,1508€/litre pour les commandes de 2.000 litres et plus. Pour les commandes inférieures à ce volume, il faudra compter 1,1939€/litre. Une nouvelle diminution qui confirme la tendance observée depuis plusieurs semaines....
+> Extrait fourni par la source : Une quinzaine d’emplois au sein du groupe IPM devraient être supprimés dans le cadre de sa fusion avec Rossel. Après le séisme à L’Avenir lundi, c’est un nouveau coup dur pour l’emploi dans la presse.
 
-### [Assurances: comment les Belges allègent la facture sans sacrifier leurs garanties](https://www.lecho.be/r/t/1/id/10708930)
+### [Treinreizen wordt volgend jaar flink duurder: dit zijn nieuwe tarieven van NMBS](https://vrtnws.be/p.M9m4BGoNa)
 
-**L'Echo** · média d'information · article possiblement réservé aux abonnés · 13/12/2026 à 11:53 · score `14`
+**VRT NWS** · média d'information · 15/12/2026 à 17:13 · score `15`
+
+**Signal éditorial :** publié depuis moins de 12 heures ; impact concret pour la population ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : Vanaf 1 februari worden treintickets en -abonnementen duurder. Volgens NMBS is dat in overeenstemming met de beheersovereenkomst met de federale overheid. De prijs van voordeelkaart Train+ verandert niet.
+
+### [Belgische rente stijgt na ontslag De Wever: “Dit is helemaal aan onze eigen capriolen toe te schrijven”](https://www.hbvl.be/economie/belgische-rente-stijgt-na-ontslag-de-wever-dit-is-helemaal-aan-onze-eigen-capriolen-toe-te-schrijven/166143792.html)
+
+**Het Belang van Limburg** · média d'information · article possiblement réservé aux abonnés · 14/12/2026 à 17:06 · score `14`
 
 **Signal éditorial :** publié depuis moins de 36 heures ; impact concret pour la population ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : Face à la hausse des coûts, les Belges ne résilient pas leurs contrats. Ils jouent sur leurs franchises, assurent de nouveaux risques et adaptent leurs couvertures pour maîtriser leur budget.
-
-### [ECB selects design for new euro banknotes](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html)
-
-**Banque centrale européenne** · source publique officielle · 14/12/2026 à 17:40 · score `11`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; publié depuis moins de 6 heures.
-
-### [ECB adopts opinions on appointment of its future President and two Executive Board members](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html)
-
-**Banque centrale européenne** · source publique officielle · 14/12/2026 à 16:00 · score `10`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; publié depuis moins de 12 heures.
+> Extrait fourni par la source : Dat de regering-De Wever gevallen is, is ook de financiële markten niet ontgaan. We krijgen nog een beetje respijt door de flou artistique rond een doorstart, maar lang moet het toch niet duren. “De politieke situatie is het belangrijkste gespreksonderwerp als we met beleggers spreken”, zegt Jean Deboutte van het Agentschap van de Schuld.
 
 ## Méthode et limites
 
