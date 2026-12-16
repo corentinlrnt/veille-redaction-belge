@@ -1,18 +1,18 @@
 # Santé des accès
 
-Généré le `2026-12-14T22:27:35.499151Z` par `veille-redaction-belge/0.1.0`.
+Généré le `2026-12-16T01:11:49.695822Z` par `veille-redaction-belge/0.1.0`.
 
 - Accès configurés et actifs : **286**
 - Accès testés : **286**
-- Accès opérationnels : **231**
-- Accès en erreur ou bloqués : **55**
-- Flux candidats découverts : **89**
+- Accès opérationnels : **203**
+- Accès en erreur ou bloqués : **83**
+- Flux candidats découverts : **82**
 
 | Source | Accès | Statut | HTTP | Format attendu → reçu | Robots | Flux trouvés |
 | --- | --- | --- | ---: | --- | --- | ---: |
-| Académie de recherche et d'enseignement supérieur | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Actiris | Actualités | `ok` | 200 | `html → html` | `missing` | 0 |
-| Administration de la Fédération Wallonie-Bruxelles | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Académie de recherche et d'enseignement supérieur | Actualités | `network_error` | — | `html → unknown` | `allowed` | 0 |
+| Actiris | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
+| Administration de la Fédération Wallonie-Bruxelles | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Administration flamande | Nieuwsberichten | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Agence fédérale des médicaments et des produits de santé | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Agence fédérale pour la sécurité de la chaîne alimentaire | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -36,18 +36,18 @@ Généré le `2026-12-14T22:27:35.499151Z` par `veille-redaction-belge/0.1.0`.
 | AVS | Regionaal nieuws | `ok` | 200 | `html → html` | `allowed` | 1 |
 | Banque centrale européenne | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 1 |
 | Banque centrale européenne | Communiqués de presse RSS | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| Banque nationale de Belgique | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 3 |
+| Banque nationale de Belgique | Communiqués de presse | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | Bond Beter Leefmilieu | Nieuws | `http_error` | 403 | `html → unknown` | `allowed` | 0 |
 | Boukè | Actualités régionales | `ok` | 200 | `html → html` | `allowed` | 0 |
 | BRF Nachrichten | BRF Nachrichten | `ok` | 200 | `html → html` | `allowed` | 0 |
 | BRF Nachrichten | Flux BRF Nachrichten | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | BRUGEL | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Brupartners | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Brupartners | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Bruxelles Environnement | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | BRUZZ | Flux général | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | BRUZZ | Recent nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Bureau fédéral du Plan | Calendrier | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Bureau fédéral du Plan | Presse | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Bureau fédéral du Plan | Calendrier | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
+| Bureau fédéral du Plan | Presse | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | BX1 | Actualités de Bruxelles | `http_error` | 403 | `html → unknown` | `allowed` | 0 |
 | BX1 | Flux BX1 | `http_error` | 403 | `rss → unknown` | `allowed` | 0 |
 | CAAMI-HZIV | Actualités pour les membres | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -55,16 +55,16 @@ Généré le `2026-12-14T22:27:35.499151Z` par `veille-redaction-belge/0.1.0`.
 | Canopea | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | CD&V | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Centre fédéral d'expertise des soins de santé | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 0 |
-| CGSLB-Syndicat libéral | Presse | `ok` | 200 | `html → html` | `allowed` | 0 |
+| CGSLB-Syndicat libéral | Presse | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Chambre des représentants | Agenda de la séance plénière | `http_error` | 403 | `html → unknown` | `allowed` | 0 |
 | Chambre des représentants | Agenda des commissions | `http_error` | 403 | `html → unknown` | `allowed` | 0 |
 | Chambre des représentants | Réunions vidéo planifiées | `ok` | 200 | `chamber_live → json` | `unknown` | 0 |
 | CIRÉ | Communiqués de presse | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Collectif Accessibilité Wallonie Bruxelles | Actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Collège des cours et tribunaux | Publications | `http_error` | 404 | `html → unknown` | `allowed` | 0 |
-| Comité permanent de contrôle des services de police | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Comité permanent de contrôle des services de police | Publications | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Commission de Régulation de l'Électricité et du Gaz | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Comité permanent de contrôle des services de police | Communiqués de presse | `ok` | 202 | `html → html` | `allowed` | 0 |
+| Comité permanent de contrôle des services de police | Publications | `ok` | 202 | `html → html` | `allowed` | 0 |
+| Commission de Régulation de l'Électricité et du Gaz | Actualités | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | Commission européenne | Press Corner | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Commission européenne | Press Corner RSS | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Commission wallonne pour l'Énergie | Documents récents | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
@@ -73,7 +73,7 @@ Généré le `2026-12-14T22:27:35.499151Z` par `veille-redaction-belge/0.1.0`.
 | Conseil central de surveillance pénitentiaire | Actualités | `ok` | 200 | `html → html` | `allowed` | 1 |
 | Conseil central de surveillance pénitentiaire | Avis | `ok` | 200 | `html → html` | `allowed` | 1 |
 | Conseil central de surveillance pénitentiaire | Publications | `ok` | 200 | `html → html` | `allowed` | 1 |
-| Conseil d'État | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Conseil d'État | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Conseil de l'Union européenne | Calendrier des réunions | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | Conseil de l'Union européenne | Communiqués de presse | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | Conseil de l'Union européenne | Portail du Conseil de l'Union européenne | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
@@ -85,12 +85,12 @@ Généré le `2026-12-14T22:27:35.499151Z` par `veille-redaction-belge/0.1.0`.
 | Conseil supérieur de l'audiovisuel | Flux des communiqués de presse | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Conseil supérieur de la Justice | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Conseil économique social et environnemental de Wallonie | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Cour constitutionnelle | Communiqués sur les arrêts | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Cour constitutionnelle | Communiqués sur les arrêts | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Cour de cassation | Actualités et publications | `ok` | 200 | `html → html` | `missing` | 0 |
 | Cour de justice de l'Union européenne | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Cour des comptes | Actualités | `ok` | 200 | `html → html` | `allowed` | 1 |
 | Cour des comptes | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| Cour des comptes européenne | Portail et actualités | `ok` | 200 | `html → html` | `missing` | 1 |
+| Cour des comptes européenne | Portail et actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | CSC | Actualités et communiqués | `ok` | 200 | `html → html` | `allowed` | 0 |
 | CSP Ostbelgien | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | De Lijn | Espace presse | `ok` | 200 | `html → html` | `allowed` | 1 |
@@ -101,7 +101,7 @@ Généré le `2026-12-14T22:27:35.499151Z` par `veille-redaction-belge/0.1.0`.
 | De Tijd | Algemeen nieuws | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | De Tijd | Home en nieuws | `ok` | 200 | `html → html` | `allowed` | 1 |
 | De Tijd | RSS-feeds | `ok` | 200 | `html → html` | `allowed` | 10 |
-| Departement Zorg | Actualités | `http_error` | 429 | `html → unknown` | `allowed` | 0 |
+| Departement Zorg | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | DH Les Sports+ | Accueil et actualités | `ok` | 200 | `html → html` | `allowed` | 1 |
 | DH Les Sports+ | Flux actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Défense belge | Actualités | `ok` | 200 | `html → html` | `allowed` | 1 |
@@ -113,10 +113,10 @@ Généré le `2026-12-14T22:27:35.499151Z` par `veille-redaction-belge/0.1.0`.
 | FGTB | Presse | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Focus & WTV | Focus en WTV RSS | `parse_error` | 200 | `rss → rss` | `allowed` | 0 |
 | Focus & WTV | Regionaal nieuws | `ok` | 200 | `html → html` | `allowed` | 1 |
-| Fédération des Entreprises de Belgique | Presse | `ok` | 200 | `html → html` | `allowed` | 2 |
+| Fédération des Entreprises de Belgique | Presse | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | Gazet van Antwerpen | Nieuwsfeed | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Gezinsbond | Persberichten | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| Gouvernement de la Fédération Wallonie-Bruxelles | Communiqués de presse | `ok` | 200 | `html → html` | `missing` | 0 |
+| Gouvernement de la Fédération Wallonie-Bruxelles | Communiqués de presse | `network_error` | — | `html → unknown` | `missing` | 0 |
 | Gouvernement de la Fédération Wallonie-Bruxelles | Ordres du jour | `ok` | 200 | `html → html` | `missing` | 0 |
 | Gouvernement flamand | Décisions du gouvernement | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Gouvernement wallon | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -135,11 +135,11 @@ Généré le `2026-12-14T22:27:35.499151Z` par `veille-redaction-belge/0.1.0`.
 | Institut Bruxellois de Statistique et d'Analyse | Actualités | `ok` | 200 | `html → html` | `allowed` | 2 |
 | Institut Bruxellois de Statistique et d'Analyse | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Institut Bruxellois de Statistique et d'Analyse | Flux des publications | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| Institut fédéral des droits humains | Actualités | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
+| Institut fédéral des droits humains | Actualités | `ok` | 200 | `html → html` | `unknown` | 0 |
 | Institut fédéral des droits humains | Publications | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | Institut national d'assurance maladie-invalidité | Communiqués de presse | `ok` | 200 | `html_articles → html` | `allowed` | 0 |
 | Institut national d'assurance maladie-invalidité | Nouvelles | `ok` | 200 | `html_articles → html` | `allowed` | 0 |
-| Institut national d'assurances sociales pour travailleurs indépendants | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Institut national d'assurances sociales pour travailleurs indépendants | Actualités | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | Institut pour l'égalité des femmes et des hommes | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Institut wallon de l'évaluation de la prospective et de la statistique | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Kinderrechtencommissariaat | Adviezen | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -174,14 +174,14 @@ Généré le `2026-12-14T22:27:35.499151Z` par `veille-redaction-belge/0.1.0`.
 | Netwerk tegen Armoede | Nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
 | NOOZO | Nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Notélé | Actualités régionales | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Office de la Naissance et de l'Enfance | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Office de la Naissance et de l'Enfance | Actualités | `network_error` | — | `html → unknown` | `allowed` | 0 |
 | Office national de l'emploi | Espace presse | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Office national de sécurité sociale | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Orde van Vlaamse Balies | Nieuws en events | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Ostbelgien Statistik | Aktuelles | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Parlement de la Communauté germanophone | Termine | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Parlement de la Fédération Wallonie-Bruxelles | Agenda | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Parlement de la Région de Bruxelles-Capitale | Agenda | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Parlement de la Région de Bruxelles-Capitale | Agenda | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Parlement de Wallonie | Actualités et travaux | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Parlement de Wallonie | Flux des questions d'actualité | `network_error` | — | `rss → unknown` | `unknown` | 0 |
 | Parlement de Wallonie | Flux des questions écrites | `network_error` | — | `rss → unknown` | `unknown` | 0 |
@@ -199,13 +199,13 @@ Généré le `2026-12-14T22:27:35.499151Z` par `veille-redaction-belge/0.1.0`.
 | ProDG | Aktuelles | `ok` | 200 | `html → html` | `allowed` | 1 |
 | Province d'Anvers | Actualités et administration provinciales | `http_error` | 403 | `html → unknown` | `unknown` | 0 |
 | Province de Flandre-Occidentale | Actualités et administration provinciales | `http_error` | 403 | `html → unknown` | `allowed` | 0 |
-| Province de Flandre-Orientale | Actualités et administration provinciales | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Province de Flandre-Orientale | Actualités et administration provinciales | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Province de Hainaut | Actualités et administration provinciales | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Province de Limbourg | Actualités et administration provinciales | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Province de Limbourg | Actualités et administration provinciales | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Province de Liège | Actualités et administration provinciales | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Province de Luxembourg | Actualités et administration provinciales | `network_error` | — | `html → unknown` | `unknown` | 0 |
-| Province de Namur | Actualités et administration provinciales | `ok` | 200 | `html → html` | `allowed` | 1 |
-| Province de Namur | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
+| Province de Namur | Actualités et administration provinciales | `network_error` | — | `html → unknown` | `unknown` | 0 |
+| Province de Namur | Flux des actualités | `network_error` | — | `rss → unknown` | `unknown` | 0 |
 | Province du Brabant flamand | Actualités et administration provinciales | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Province du Brabant wallon | Actualités et administration provinciales | `ok` | 200 | `html → html` | `allowed` | 3 |
 | PTB-PVDA | Actualités PTB | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -221,14 +221,14 @@ Généré le `2026-12-14T22:27:35.499151Z` par `veille-redaction-belge/0.1.0`.
 | RTBF Info | Flux RTBF Info | `ok` | 200 | `rss → rss` | `unknown` | 0 |
 | RTL info | RTL info | `ok` | 200 | `html → html` | `allowed` | 0 |
 | RTV | Regionaal nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Région de Bruxelles-Capitale | Dernières nouvelles | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Réseau wallon de lutte contre la pauvreté | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
+| Région de Bruxelles-Capitale | Dernières nouvelles | `network_error` | — | `html → unknown` | `unknown` | 0 |
+| Réseau wallon de lutte contre la pauvreté | Flux des actualités | `network_error` | — | `rss → unknown` | `unknown` | 0 |
 | Sciensano | Coin presse | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Service fédéral des Pensions | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Service public de Wallonie | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Service public régional de Bruxelles | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Service public régional de Bruxelles | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Sociaal-Economische Raad van Vlaanderen | Nieuws | `ok` | 200 | `html → html` | `allowed` | 1 |
-| Société du Logement de la Région de Bruxelles-Capitale | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Société du Logement de la Région de Bruxelles-Capitale | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Société wallonne du Logement | Actualités du logement | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | SP Ostbelgien | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | SPF Affaires étrangères | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -270,12 +270,12 @@ Généré le `2026-12-14T22:27:35.499151Z` par `veille-redaction-belge/0.1.0`.
 | TV Oost | Regionaal nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Télé MB | Actualités régionales | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Télésambre | Actualités régionales | `ok` | 200 | `html → html` | `allowed` | 0 |
-| UCM | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 0 |
+| UCM | Communiqués de presse | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Unia | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Union nationale des Mutualités Libres | Actualités | `ok` | 200 | `html_articles → html` | `allowed` | 0 |
-| Union nationale des Mutualités Libérales | Actualités | `ok` | 200 | `html_articles → html` | `allowed` | 0 |
+| Union nationale des Mutualités Libérales | Actualités | `network_error` | — | `html_articles → unknown` | `unknown` | 0 |
 | Union nationale des mutualités neutres | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Union nationale des mutualités socialistes Solidaris | Actualités Solidaris Wallonie | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Union nationale des mutualités socialistes Solidaris | Actualités Solidaris Wallonie | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Union nationale des mutualités socialistes Solidaris | Nieuws Solidaris Vlaanderen | `ok` | 200 | `html → html` | `allowed` | 0 |
 | UNIZO | Nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
 | VDAB | Nieuws voor de pers | `ok` | 200 | `html → html` | `allowed` | 0 |
@@ -283,16 +283,16 @@ Généré le `2026-12-14T22:27:35.499151Z` par `veille-redaction-belge/0.1.0`.
 | Vivalis | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Vivant Ostbelgien | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Vlaams Belang | Nieuws | `network_error` | — | `html → unknown` | `unknown` | 0 |
-| Vlaams Huurdersplatform | Actualiteit | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Vlaams Huurdersplatform | Actualiteit | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Vlaamse Milieumaatschappij | Nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Vlaamse Nutsregulator | Nieuws en persoverzicht | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Vluchtelingenwerk Vlaanderen | Nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Voka | Nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Voka | Nieuws | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Vooruit | Nieuws | `http_error` | 403 | `html → unknown` | `allowed` | 0 |
 | VRT NWS | Flux VRT NWS | `ok` | 200 | `atom → atom` | `allowed` | 0 |
 | VRT NWS | VRT NWS | `ok` | 200 | `html → html` | `allowed` | 1 |
 | VTM NIEUWS | VTM NIEUWS | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Wallonie Entreprendre | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Wallonie-Bruxelles Enseignement | Actualités | `blocked_by_robots` | — | `html → unknown` | `disallowed` | 0 |
+| Wallonie-Bruxelles Enseignement | Actualités | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | Wirtschafts- und Sozialrat der Deutschsprachigen Gemeinschaft | Aktuelles | `ok` | 200 | `html → html` | `allowed` | 1 |
 | Wonen in Vlaanderen | Nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
