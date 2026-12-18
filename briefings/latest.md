@@ -1,308 +1,308 @@
-# Veille rédaction belge — 17 décembre 2026
+# Veille rédaction belge — 18 décembre 2026
 
-Générée à **12:33** (heure de Bruxelles) à partir de **3828 éléments collectés**.
+Générée à **12:05** (heure de Bruxelles) à partir de **3877 éléments collectés**.
 
 > Ce document propose des pistes, pas des faits validés pour diffusion. Chaque entrée renvoie à sa source. Le score est déterministe et explicable ; il ne remplace pas le jugement journalistique.
 
 ## À regarder en priorité
 
+### [Budget 2027 du CPAS de Bruxelles: 25,5 millions d’euros d’efforts, priorité à l’emploi et contrôles renforcés](https://www.mr.be/actu/actualites-2/budget-2027-du-cpas-de-bruxelles-25-5-millions-d-euros-d-efforts-priorite-a-l-emploi-et-controles-renforces-2485)
+
+**Mouvement Réformateur** · acteur politique · 17/12/2026 à 23:56 · score `24`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 24 heures ; décision ou réforme publique ; impact concret pour la population.
+
+> Extrait fourni par la source : Le CPAS de la Ville de Bruxelles a adopté un projet de budget de 536 millions d’euros à l’équilibre pour 2027. Alors que les communes doivent absorber les effets de la réforme du chômage, le CPAS brux...
+
+### [La réforme des pensions aura un impact bien concret pour plus de 450.000 futurs pensionnés](https://www.lavenir.net/actu/belgique/2026/12/18/la-reforme-des-pensions-aura-un-impact-bien-concret-pour-plus-de-450000-futurs-pensionnes-GOZYC5DILREETOBO24CU2ZIB4Q/)
+
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 18/12/2026 à 11:29 · score `23`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population ; chiffres, étude ou évaluation.
+
+> Extrait fourni par la source : La date de pension la plus proche change pour 44 % des futurs pensionnés en Belgique, ressort-il d’une analyse ce vendredi 18 décembre 2026....
+
+### [Réforme des APE: les syndicats dénoncent un passage en force du gouvernement wallon](https://www.dhnet.be/actu/belgique/2026/12/17/reforme-des-ape-les-syndicats-denoncent-un-passage-en-force-du-gouvernement-wallon-4KESV7GIRJHYTJCYAPMHWCWAOE/)
+
+**DH Les Sports+** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 13:55 · score `22`
+
+**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; impact concret pour la population ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : Deux semaines après une première mobilisation, le front commun syndical s'est à nouveau rassemblé jeudi devant le Parlement wallon, à Namur. L'annonce du transfert d'une partie des textes de la réforme des Aides à la promotion de l'emploi (APE) dans le décret-programme a renforcé les inquiétudes syndicales....
+
+### [Politique en Belgique: le parlement wallon a définitivement adopté le budget régional pendant la nuit, Jeholet tient enfin sa réforme des APE](https://www.lavenir.net/actu/belgique/2026/12/18/politique-en-belgique-le-parlement-wallon-a-definitivement-adopte-le-budget-regional-pendant-la-nuit-NFY2I3CDXBFBTHVHQ725EPZ6AY/)
+
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 18/12/2026 à 07:21 · score `21`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population.
+
+> Extrait fourni par la source : On apprend ce vendredi 18 décembre 2026 que le budget wallon a été adopté par le parlement régional durant la nuit, majorité contre opposition. Au bout de la nuit et de la résistance de l’opposition wallonne, le ministre régional de l’Emploi tient également sa réforme des APE (Aides à la Promotion de l’Emploi)....
+
+### [Waterfactuur stijgt in 2027 met bijna 5 procent, ook komende jaren hogere kosten verwacht](https://www.bruzz.be/actua/samenleving/waterfactuur-stijgt-2027-met-bijna-5-procent-ook-komende-jaren-hogere-kosten-verwacht-2026-12-17)
+
+**BRUZZ** · média d'information · 17/12/2026 à 12:45 · score `20`
+
+**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; contrôle, droits ou responsabilité publique ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : De waterfactuur voor Brusselse gezinnen stijgt vanaf 1 januari 2027 met 4,7 procent. Dat heeft BRUGEL, de Brusselse energieregulator die ook toezicht houdt op de waterprijzen, beslist.
+
 ### [Zoersel zoekt partner om buitenschoolse kinderopvang te verzorgen, voorlopig verandert niets](https://www.gva.be/regio/antwerpen/regio-antwerpen/zoersel/zoersel-zoekt-partner-om-buitenschoolse-kinderopvang-te-verzorgen-voorlopig-verandert-niets/166347892.html)
 
-**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 10:20 · score `23`
+**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 10:20 · score `20`
 
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population ; changement, alerte ou échéance.
+**Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; impact concret pour la population ; changement, alerte ou échéance.
 
 > Extrait fourni par la source : De overeenkomst met externe partner BKO Ferm om de buitenschoolse kinderopvang te verzorgen in Zoersel loopt eind augustus 2027 af. Daarom zet het gemeentebestuur een nieuwe overheidsopdracht in de markt. Zo zal worden beslist wie vanaf 1 september 2027 de opvang voor en na school en tijdens de vakanties op zich zal nemen.
 
 ### [Wie al arm was, zakt nog dieper weg: beperking werkloosheidsuitkering laat sporen na bij kwetsbaren](https://vrtnws.be/p.XEVVZaj67)
 
-**VRT NWS** · média d'information · 17/12/2026 à 05:17 · score `22`
+**VRT NWS** · média d'information · 17/12/2026 à 05:17 · score `20`
 
-**Signal éditorial :** publié depuis moins de 12 heures ; décision ou réforme publique ; impact concret pour la population ; chiffres, étude ou évaluation.
+**Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; impact concret pour la population ; chiffres, étude ou évaluation.
 
 > Extrait fourni par la source : Door de beperking van de werkloosheidsuitkering in de tijd dreigen naar schatting 24.000 tot 26.500 mensen onder de armoedegrens te belanden. Onder hen zijn ongeveer 5.000 kinderen. Dat blijkt uit een nieuwe studie van professor sociaal werk en sociaal beleid Wim Van Lancker (KU Leuven). Opvallend is dat de hervorming niet alleen meer armoede veroorzaakt, maar vooral mensen die al arm waren nog dieper in de armoede duwt.
 
-### [L’astuce du gouvernement wallon pour forcer le passage de sa réforme APE: une petite brique (de 75 pages) dans la mare](https://www.lavenir.net/actu/belgique/politique/2026/12/17/lastuce-du-gouvernement-wallon-pour-forcer-le-passage-de-sa-reforme-une-petite-brique-de-75-pages-dans-la-mare-XKN3SMU7I5E4XPR35RL6RODWHE/)
+### [Le Parlement wallon adopte la réforme des APE au terme d’une nuit houleuse](https://www.lecho.be/r/t/1/id/10709949)
 
-**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 11:52 · score `21`
+**L'Echo** · média d'information · article possiblement réservé aux abonnés · 18/12/2026 à 08:45 · score `19`
 
 **Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population.
 
-> Extrait fourni par la source : Après des semaines de résistance pour repousser le vote du décret APE (aides à la promotion de l’emploi) du ministre Pierre-Yves Jeholet, l’opposition PS, PTB et Ecolo voit ses propres manœuvres contournées par le gouvernement lui-même. La surprise du chef....
+> Extrait fourni par la source : La réforme des Aides à la promotion de l’emploi (APE) a finalement été adoptée. L’opposition dénonce un contournement du travail parlementaire.
+
+### [Réforme du chômage, loi "anti-drones"...: Voici ce que la Chambre a adopté ce jeudi](https://www.lalibre.be/belgique/politique-belge/2026/12/17/la-chambre-approuve-la-loi-anti-drones-PUFPY4UJHJA5RGR7JT5G2MRM2M/)
+
+**La Libre Belgique** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 19:21 · score `19`
+
+**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; impact concret pour la population ; agenda institutionnel proche.
+
+> Extrait fourni par la source : La Chambre a adopté jeudi en séance plénière le projet de loi visant à autoriser, sous conditions strictes, l'utilisation de brouilleurs anti-drones afin de protéger les infrastructures critiques et d'autres sites sensibles....
+
+### [Verhuurders mogen slechtst geïsoleerde Brusselse woningen vanaf 2028 niet meer indexeren](https://www.bruzz.be/actua/politiek/huurindex-bevriest-vanaf-2028-voor-slechtst-geisoleerde-woningen-2026-12-18)
+
+**BRUZZ** · média d'information · 18/12/2026 à 11:29 · score `18`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : Over een dik jaar mogen verhuurders in Brussel de huurprijs van woningen met een EPC-label F of G niet langer indexeren. Dat heeft de Brusselse regering deze week in eerste lezing goedgekeurd.
+
+### [Un soulagement pour les aidants-proches menacés d’exclusion du chômage, mais attention: une démarche doit impérativement être effectuée avant le 1er janvier!](https://www.sudinfo.be/id1242437/article/2026-12-18/un-soulagement-pour-les-aidants-proches-menaces-dexclusion-du-chomage-mais)
+
+**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 18/12/2026 à 10:58 · score `18`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population.
+
+> Extrait fourni par la source : La Chambre a approuvé jeudi la prolongation du régime dérogatoire dont bénéficient certains aidants-proches. Une bonne nouvelle, même si plusieurs inquiétudes subsistent à quelques jours de la fin de l’année.
+
+### [Code oranje voor luchtweginfecties: mondmaskers op openbaar vervoer en telewerk aangewezen](https://www.bruzz.be/actua/gezondheid/code-oranje-voor-luchtweginfecties-mondmaskers-op-openbaar-vervoer-en-telewerk-aangewezen-2026-12-18)
+
+**BRUZZ** · média d'information · 18/12/2026 à 10:47 · score `18`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population.
+
+> Extrait fourni par la source : Het waarschuwingsniveau voor luchtweginfecties is verhoogd tot code oranje, het derde van vier niveaus. Dat heeft de Risk Management Group (RMG) beslist.
+
+## Politiques publiques et société — autres pistes
+
+### ["C'est une bombe atomique": la situation s'envenime au parlement wallon](https://www.lalibre.be/belgique/politique-belge/2026/12/17/cest-une-bombe-atomique-la-situation-senvenime-au-parlement-wallon-la-seance-pleniere-interrompue-ZMRAP4HUBRB55IJRMPRXHBR4ZA/)
+
+**La Libre Belgique** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 12:58 · score `18`
+
+**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; impact concret pour la population.
+
+> Extrait fourni par la source : L'opposition wallonne a vivement dénoncé, jeudi midi, le "coup de force" du gouvernement dans le cadre de la réforme des APE (Aides à la Promotion de l'Emploi)....
 
 ### [Réforme du chômage: jusqu'à 26.500 personnes à risque de pauvreté](https://www.lavenir.net/actu/belgique/2026/12/17/reforme-du-chomage-jusqua-26500-personnes-a-risque-de-pauvrete-667Z6VZP4ZFTFN6JA63TK5EIKY/)
 
-**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 12:17 · score `20`
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 12:17 · score `18`
 
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population.
+**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; impact concret pour la population.
 
 > Extrait fourni par la source : La limitation dans le temps des allocations de chômage pourrait entraîner de 23.800 à 26.500 personnes sous le seuil de pauvreté, dont environ 5.000 enfants, ressort-il d'une estimation du professeur en Travail social et Politique sociale Wim Van Lancker de la KU Leuven....
 
 Autres publications rapprochées automatiquement : [La Libre Belgique](https://www.lalibre.be/belgique/societe/2026/12/17/jusqua-26500-personnes-a-risque-de-pauvrete-a-cause-de-la-reforme-du-chomage-ZAHBCX4H2VDBFLONDK3EKM3RYY/).
 
-### [EU adopts 22nd package of sanctions against Russia](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867)
+### [Nieuw op het strand van De Panne: buggykiten is voortaan toegestaan](https://www.nieuwsblad.be/regio/west-vlaanderen/westhoek/de-panne/nieuw-op-het-strand-van-de-panne-buggykiten-is-voortaan-toegestaan/166448098.html)
 
-**Commission européenne** · source publique officielle · 17/12/2026 à 09:28 · score `20`
+**Het Nieuwsblad** · média d'information · article possiblement réservé aux abonnés · 18/12/2026 à 11:49 · score `17`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 6 heures ; décision ou réforme publique ; agenda institutionnel proche.
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : European Commission Press release Brussels, 17 Dec 2026 The European Commission welcomes the adoption by EU Member States of the 22nd package of sanctions against Russia.
+> Extrait fourni par la source : Voortaan zijn buggykiters welkom op het strand van De Panne. Dat heeft de gemeenteraad beslist na een aanpassing van het politiereglement. Ook de afspraken rond zeilwagenrijden en strandzeilen zijn gewijzigd.
 
-### [Budget 2027: le déficit recule, les réinvestissements dans l’enseignement commencent](https://www.mr.be/actu/actualites-2/budget-2027-le-deficit-recule-les-reinvestissements-dans-l-enseignement-commencent-2484)
+### [Helft toekomstige gepensioneerden ziet vroegste pensioendatum wijzigen door hervorming](https://www.tijd.be/r/t/1/id/10709963)
 
-**Mouvement Réformateur** · acteur politique · 16/12/2026 à 17:21 · score `20`
+**De Tijd** · média d'information · article possiblement réservé aux abonnés · 18/12/2026 à 11:41 · score `17`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 24 heures ; décision ou réforme publique.
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; chiffres, étude ou évaluation.
 
-> Extrait fourni par la source : Le Parlement de la Fédération Wallonie-Bruxelles a adopté le budget 2027, qui confirme le redressement progressif des finances de la Fédération. Avec un déficit ramené à 1,271 milliard d’euros pour 20...
+> Extrait fourni par la source : Voor 44 procent van de toekomstige gepensioneerden is de vroegste pensioendatum gewijzigd door de pensioenhervorming. Doorgaans gaat het om een verschuiving van één tot twee maanden. Dat blijkt uit een onderzoek van PensionStat.be.
 
-### [Réforme du chômage: plus de 25.000 Belges risquent de passer sous le seuil de pauvreté après la perte de leurs allocations, environ 5.000 enfants touchés](https://www.sudinfo.be/id1242021/article/2026-12-17/reforme-du-chomage-plus-de-25000-belges-risquent-de-passer-sous-le-seuil-de)
+### [Le TEC valide un nouveau tarif unique pour les jeunes de 12 à 25 ans!](https://www.sudinfo.be/id1242451/article/2026-12-18/le-tec-valide-un-nouveau-tarif-unique-pour-les-jeunes-de-12-25-ans)
 
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 12:06 · score `19`
+**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 18/12/2026 à 11:12 · score `17`
 
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population.
+**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : Une estimation de la KU Leuven évalue à 23.800 à 26.500 le nombre de personnes susceptibles de tomber sous le seuil de pauvreté après la réforme du chômage, dont environ 5.000 enfants.
+> Extrait fourni par la source : Le conseil d’administration de l’OTW, l’opérateur de transport de Wallonie qui chapeaute LeTec, a validé vendredi le tarif unique de 180 euros pour les jeunes âgés de 12 à 25 ans, se réjouit le MR.
 
-### [Réforme de fond du Département de la nature et des forêts en 2027 en Wallonie: ce qui va changer](https://www.lavenir.net/actu/belgique/2026/12/17/reforme-de-fond-du-departement-de-la-nature-et-des-forets-en-2027-en-wallonie-ce-qui-va-changer-77HZRRKQIZA5VGEOQZHYIL4VOE/)
+### ["Nécessité" d'un côté, "Austérité" de l'autre: le parlement wallon adopte définitivement son budget régional](https://www.lalibre.be/belgique/politique-belge/2026/12/18/necessite-dun-cote-austerite-de-lautre-le-parlement-wallon-adopte-definitivement-son-budget-regional-WZ3DSZOE5FE5FNWVQ7R2SAYL7U/)
 
-**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 08:02 · score `19`
+**La Libre Belgique** · média d'information · article possiblement réservé aux abonnés · 18/12/2026 à 07:20 · score `17`
 
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; contrôle, droits ou responsabilité publique.
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; agenda institutionnel proche.
 
-> Extrait fourni par la source : La réforme du Département de la nature et des forêts (DNF) visera à harmoniser les pratiques et renforcer le contrôle des agents. La ministre wallonne de la Nature et de la Forêt Anne-Catherine Dalcq (MR) en dévoile les grandes lignes dans Le Soir jeudi....
+> Extrait fourni par la source : Le budget wallon a été adopté, dans la nuit de jeudi à vendredi, par le parlement régional réuni en séance plénière. Sans surprise, la majorité a soutenu le texte tandis que l'opposition a voté contre....
 
-Autres publications rapprochées automatiquement : [La Libre Belgique](https://www.lalibre.be/belgique/politique-belge/2026/12/17/reforme-de-fond-du-departement-de-la-nature-et-des-forets-en-2027-en-wallonie-ce-qui-va-changer-GC4ANJ5FNVFKBB5W5RNKKX353Y/).
+### [Commission announces tentative allocation of remaining €12.7 billion under SAFE](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2877)
 
-### [Nieuw Zorgcentrum na Seksueel Geweld opent in Jette: ‘Het slachtoffer staat centraal'](https://www.bruzz.be/actua/veiligheid/nieuw-zorgcentrum-na-seksueel-geweld-opent-jette-het-slachtoffer-staat-centraal-2026-12-16)
+**Commission européenne** · source publique officielle · 17/12/2026 à 15:35 · score `17`
 
-**BRUZZ** · média d'information · 16/12/2026 à 15:46 · score `19`
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 24 heures ; impact concret pour la population ; agenda institutionnel proche.
 
-**Signal éditorial :** publié depuis moins de 24 heures ; impact concret pour la population ; chiffres, étude ou évaluation ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : In het UZ Brussel opent het nieuwe Zorgcentrum na Seksueel Geweld (ZSG) Halle-Vilvoorde. Slachtoffers kunnen er terecht voor medische zorg, psychologische ondersteuning en forensisch onderzoek.
-
-### [Le débat en séance plénière au Parlement sur la création du parquet financier reporté](https://www.lesoir.be/788774/article/2026-12-16/le-debat-en-seance-pleniere-au-parlement-sur-la-creation-du-parquet-financier)
-
-**Le Soir** · média d'information · article possiblement réservé aux abonnés · 16/12/2026 à 11:56 · score `19`
-
-**Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; contrôle, droits ou responsabilité publique ; agenda institutionnel proche.
-
-> Extrait fourni par la source : La création d’une section financière au sein du parquet fédéral doit renforcer la lutte contre la fraude fiscale, la fraude sociale organisée et la corruption, mais son adoption finale prend du retard à la Chambre.
-
-### [Justice - Proposition de loi n° 1536](https://media.dekamer.be/meeting/56-20679-U2341)
-
-**Chambre des représentants** · source publique officielle · 17/12/2026 à 12:30 · score `18`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type travaux ; contenu de type agenda ; publié depuis moins de 6 heures ; agenda institutionnel proche.
-
-> Extrait fourni par la source : Forum F2A Yourcenar · JUSTITIE-JUSTICE COMM · STARTED
+> Extrait fourni par la source : European Commission Press release Brussels, 17 Dec 2026 Today, the European Commission adopted the tentative allocation under the second call for the Security Action for Europe (SAFE) instrument. The financial support provided under the second call will help Member States to further boost the EU's defence capabilities, address critical capability gaps and to purchase defence products together.
 
 ### [Energie, Environnement et Climat - Proposition de résolution n° 1971](https://media.dekamer.be/meeting/56-20680-U2342)
 
 **Chambre des représentants** · source publique officielle · 17/12/2026 à 13:00 · score `17`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type travaux ; contenu de type agenda ; échéance ou publication future proche ; agenda institutionnel proche.
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type travaux ; contenu de type agenda ; publié depuis moins de 24 heures ; agenda institutionnel proche.
 
 > Extrait fourni par la source : Forum F2A Yourcenar · ENERGIE, LEEFMILIEU EN KLIMAAT COMM · PLANNED
 
-## Politiques publiques et société — autres pistes
+### [EU adopts 22nd package of sanctions against Russia](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867)
+
+**Commission européenne** · source publique officielle · 17/12/2026 à 09:28 · score `17`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 36 heures ; décision ou réforme publique ; agenda institutionnel proche.
+
+> Extrait fourni par la source : European Commission Press release Brussels, 17 Dec 2026 The European Commission welcomes the adoption by EU Member States of the 22nd package of sanctions against Russia.
+
+### [Terugbetaling van de FOD Financiën? Federale politie waarschuwt voor oplichting](https://www.hln.be/binnenland/terugbetaling-van-de-fod-financien-federale-politie-waarschuwt-voor-oplichting~a7cccac65/)
+
+**Het Laatste Nieuws** · média d'information · article possiblement réservé aux abonnés · 18/12/2026 à 11:12 · score `16`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : De federale politie waarschuwt voor oplichters die valse e-mails versturen met beloftes over een terugbetaling van de FOD Financiën. De waarschuwing komt er op een moment dat veel mensen hun aanslagbiljet ontvangen.
+
+### [COMMUNIQUE DE PRESSE du RISK MANAGEMENT GROUP Le niveau d’alerte pour les infections respiratoires monte en code orange](https://news.belgium.be/fr/communique-de-presse-du-risk-management-group-le-niveau-dalerte-pour-les-infections-respiratoires-2)
+
+**Presscenter fédéral** · source publique officielle · 18/12/2026 à 08:00 · score `16`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 6 heures ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : Suite aux dernières données, le niveau d’alerte pour les infections respiratoires passe en code orange. Une attention particulière est portée sur le respect des recommandations de base et le port du masque dans les lieux fréquentés et lors de contacts avec les professionnels de santé.
+
+### [Le parlement wallon adopte définitivement le budget régional: "Austérité et entêtement", commente l'opposition](https://www.dhnet.be/actu/belgique/2026/12/18/le-parlement-wallon-adopte-definitivement-le-budget-regional-austerite-et-entetement-commente-lopposition-I6IECBNJBRAUDJLOTSOZPVRTYU/)
+
+**DH Les Sports+** · média d'information · article possiblement réservé aux abonnés · 18/12/2026 à 07:15 · score `16`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; agenda institutionnel proche.
+
+> Extrait fourni par la source : Le budget wallon a été adopté, dans la nuit de jeudi à vendredi, par le parlement régional réuni en séance plénière. Sans surprise, la majorité a soutenu le texte tandis que l'opposition a voté contre....
 
 ### [Plénière - Questions, propositions, votes](https://media.dekamer.be/meeting/56-20681-P159)
 
 **Chambre des représentants** · source publique officielle · 17/12/2026 à 14:15 · score `16`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type travaux ; contenu de type agenda ; échéance ou publication future proche ; agenda institutionnel proche.
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type travaux ; contenu de type agenda ; publié depuis moins de 24 heures ; agenda institutionnel proche.
 
 > Extrait fourni par la source : Plénière - Plenaire · Plénière - Plenum · PLANNED
 
-### [Patience si vous devez faire le plein: le prix du litre d’essence poursuit sa chute dès vendredi, le diesel toujours au-delà de la barre symbolique des 2 euros](https://www.sudinfo.be/id1241951/article/2026-12-17/patience-si-vous-devez-faire-le-plein-le-prix-du-litre-dessence-poursuit-sa)
+### [Justice - Proposition de loi n° 1536](https://media.dekamer.be/meeting/56-20679-U2341)
 
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 10:05 · score `16`
+**Chambre des représentants** · source publique officielle · 17/12/2026 à 12:30 · score `16`
 
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type travaux ; contenu de type agenda ; publié depuis moins de 24 heures ; agenda institutionnel proche.
 
-> Extrait fourni par la source : Le litre de 95 E10 passera à 1,77 euro vendredi. Le prix maximal poursuit sa baisse, entamée il y a plusieurs semaines.
+> Extrait fourni par la source : Forum F2A Yourcenar · JUSTITIE-JUSTICE COMM · STARTED
 
-### [Antibiotiques: la quantité exacte délivrée en pharmacie dès 2027](https://news.belgium.be/fr/antibiotiques-la-quantite-exacte-delivree-en-pharmacie-des-2027)
+### [EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine](https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883)
 
-**Presscenter fédéral** · source publique officielle · 17/12/2026 à 09:00 · score `16`
+**Commission européenne** · source publique officielle · 18/12/2026 à 10:59 · score `15`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 6 heures ; changement, alerte ou échéance.
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 6 heures ; agenda institutionnel proche.
 
-> Extrait fourni par la source : À partir du 1er janvier 2027, les patients pourront recevoir la quantité exacte d'antibiotiques nécessaire à leur traitement, plutôt que systématiquement une boîte complète. Dès le 1er avril 2027, cette nouvelle règle s'appliquera à l’ensemble des prescriptions. L’objectif est d’éviter que des antibiotiques non utilisés s’accumulent dans les armoires à pharmacie, de limiter les risques de mauvaise utilisation et de réduire le gaspillage et la pollution. Une mesure qui contribue à préserver l’efficacité des antibiotiques en luttant contre la résistance aux antimicrobiens.
+> Extrait fourni par la source : European Commission News Brussels, 18 Dec 2026 Commission President von der Leyen and European Council President António Costa met with Indian Prime Minister Modi in Brussels on Wednesday, 16 December, wher...
 
-### [Europese Commissie geeft Tiktok recordboete van 1,91 miljard euro vanwege verslavend ontwerp van de app](https://www.gva.be/economie/technologie/europese-commissie-geeft-tiktok-recordboete-van-191-miljard-euro-vanwege-verslavend-ontwerp-van-de-app/166360084.html)
+### [« Les pauvres ne disparaîtront pas sous un tapis parce qu’on ne veut plus leur réserver de place dans notre vie en société! »](https://rwlp.be/les-pauvres-ne-disparaitront-pas-sous-un-tapis-parce-quon-ne-veut-plus-leur-reserver-de-place-dans-notre-vie-en-societe/)
 
-**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 12:15 · score `15`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; contrôle, droits ou responsabilité publique ; agenda institutionnel proche.
-
-> Extrait fourni par la source : Tiktok moet een recordboete van 1,9 miljard euro betalen. De Europese Commissie legt de sanctie op omdat het bedrijf de impact die het verslavende ontwerp van haar app heeft op gebruikers, en vooral jongeren, negeert. Dat heeft de Commissie donderdag meegedeeld.
-
-Autres publications rapprochées automatiquement : [Het Belang van Limburg](https://www.hbvl.be/economie/technologie/europese-commissie-geeft-tiktok-recordboete-van-191-miljard-euro-vanwege-verslavend-ontwerp-van-de-app/166361090.html), [Het Nieuwsblad](https://www.nieuwsblad.be/economie/technologie/europese-commissie-geeft-tiktok-recordboete-van-191-miljard-euro-vanwege-verslavend-ontwerp-van-de-app/166358887.html).
-
-### [Faire tomber les préjugés… en jouant aux cartes](https://www.province.namur.be/2026/12/17/faire-tomber-les-prejuges-en-jouant-aux-cartes/)
-
-**Province de Namur** · source publique officielle · 17/12/2026 à 10:25 · score `15`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type terrain ; contenu de type actualités ; publié depuis moins de 6 heures.
-
-> Extrait fourni par la source : Lancé en avril 2024, le projet Interreg Psicocap+ poursuit son bonhomme de chemin. Parmi ses objectifs majeurs, la déstigmatisation des […]
-
-### [Quelque 105.000 Belges voyageront en autocar durant les vacances de Noël](https://www.dhnet.be/actu/belgique/2026/12/17/quelque-105000-belges-voyageront-en-autocar-durant-les-vacances-de-noel-WXGZVNQRCFFWJPHRMOQRJO4KFE/)
-
-**DH Les Sports+** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 08:54 · score `15`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; chiffres, étude ou évaluation ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Quelque 105.000 Belges voyageront en autocar pendant les vacances de Noël, soit une hausse de 5% par rapport aux 100.000 voyageurs recensés en 2025, a annoncé jeudi la Fédération belge des exploitants d'autobus et d'autocars (FBAA)....
-
-### [Des réformes de la fiscalité énergétique sont nécessaires pour accélérer la transition et adresser les enjeux budgétaires](https://news.belgium.be/fr/des-reformes-de-la-fiscalite-energetique-sont-necessaires-pour-accelerer-la-transition-et-adresser)
-
-**Presscenter fédéral** · source publique officielle · 17/12/2026 à 03:00 · score `15`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 12 heures ; chiffres, étude ou évaluation.
-
-> Extrait fourni par la source : La fiscalité énergétique est un levier essentiel pour accélérer la transition climatique. Pourtant, en Belgique, certains mécanismes fiscaux continuent de favoriser les énergies fossiles au détriment d’alternatives plus durables. Une fiscalité mieux adaptée permettrait d’encourager les investissements bas-carbone et de mobiliser de nouvelles ressources pour accompagner la transition. C’est ce que souligne le 4e rapport sur la fiscalité énergétique et carbone en Belgique, publié aujourd’hui par le SPF Santé publique, en collaboration avec le SPF Finances.
-
-### [Eerste boete ooit voor een verslavende app: TikTok moet 1,9 miljard euro betalen](http://www.groen.be/eerste_boete_ooit_voor_verslavende_app)
-
-**Groen** · acteur politique · 17/12/2026 à 12:07 · score `14`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 6 heures.
-
-> Extrait fourni par la source : "Als mama en plusmama ken ik de dagelijkse strijd om de telefoon aan tafel of voor het slapengaan. En mijn vijfjarige zoontje grijpt nu al naar elk scherm dat hij ziet."
-
-### [J1 Viva les DROITS 2026](https://rwlp.be/j1-viva-les-droits-2026/)
-
-**Réseau wallon de lutte contre la pauvreté** · organisation de la société civile · 17/12/2026 à 11:03 · score `14`
+**Réseau wallon de lutte contre la pauvreté** · organisation de la société civile · 18/12/2026 à 08:34 · score `15`
 
 **Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type actualités ; publié depuis moins de 6 heures.
 
-> Extrait fourni par la source : Viva les Droits 2026 - J1 Viva les DroitsDémontons la méritocratie! 1/ de 08h à 10h Démontons la méritocratie!2/ de 10h à 12h Méritocratie à...
+> Extrait fourni par la source : A l’approche des potentielles nouvelles élections en Belgique, le Réseau belge de lutte contre la pauvreté tire la sonnette d’alarme face aux réformes sociales envisagées et leurs répercussions sur les personnes précarisées. […]
 
-### [Factsheet - Standard Eurobarometer Autumn 2026 'First Results'](https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2872)
+### [La Douane saisit 1170 bouteilles d’alcool](https://news.belgium.be/fr/la-douane-saisit-1170-bouteilles-dalcool)
 
-**Commission européenne** · source publique officielle · 17/12/2026 à 10:51 · score `14`
+**Presscenter fédéral** · source publique officielle · 17/12/2026 à 13:45 · score `15`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 6 heures ; agenda institutionnel proche.
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 24 heures ; contrôle, droits ou responsabilité publique.
 
-> Extrait fourni par la source : European Commission Factsheet Brussels, 17 Dec 2026 Factsheet - Standard Eurobarometer Autumn 2026 'First Results' Factsheet - Standard Eurobarometer Autumn 2026 'First Results'
+> Extrait fourni par la source : La Douane belge a procédé à la saisie de 1.170 bouteilles d’alcools divers soit 481 litres de boissons spiritueuses dans le cadre d’un contrôle. Cela représente un peu plus de 179 litres d’alcool à 100 %. Les droits et taxes éludés sont estimés à 4.985 euros. À ce montant pourraient s'ajouter des amendes pouvant atteindre presque 50.000 euros.
 
-### [Factsheet - Standard Eurobarometer Autumn 2026 Infographic](https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2871)
+### [Hervormd House of Lords moet op termijn helft minder leden tellen](https://www.hbvl.be/nieuws/hervormd-house-of-lords-moet-op-termijn-helft-minder-leden-tellen/166454867.html)
 
-**Commission européenne** · source publique officielle · 17/12/2026 à 10:49 · score `14`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 6 heures ; agenda institutionnel proche.
-
-> Extrait fourni par la source : European Commission Factsheet Brussels, 17 Dec 2026 Factsheet - Standard Eurobarometer Autumn 2026 Infographic Factsheet - Standard Eurobarometer Autumn 2026 Infographic
-
-### [Sint-Pieters-Woluwe keurt begroting 2027 met overschot goed en versterkt reserves](https://vrtnws.be/p.VLNMKdXoY)
-
-**VRT NWS** · média d'information · 17/12/2026 à 07:27 · score `14`
+**Het Belang van Limburg** · média d'information · article possiblement réservé aux abonnés · 18/12/2026 à 11:33 · score `14`
 
 **Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique.
 
-> Extrait fourni par la source : De gemeenteraad van Sint-Pieters-Woluwe heeft de begroting voor 2027 goedgekeurd. Die sluit af met een overschot van 195.748 euro. De gemeente plant 11,74 miljoen euro aan investeringen, verhoogt haar gewone reservefonds met 1,62 miljoen euro en verlaagt de onroerende voorheffing voor eigenaars die zelf in hun woning wonen.
+> Extrait fourni par la source : De Britse premier Andy Burnham heeft vrijdag zijn plannen over de afschaffing van het House of Lords uit de doeken gedaan. Hij stelt een geleidelijke hervorming en een halvering van het aantal Lords voor, waarvan de partijen de leden aanwijzen op basis van de behaalde stemmen bij de parlementsverkiezingen.
 
-Autres publications rapprochées automatiquement : [BRUZZ](https://www.bruzz.be/actua/politiek/sint-pieters-woluwe-keurt-begroting-2027-met-overschot-goed-en-versterkt-reserves-2026-12-17).
+Autres publications rapprochées automatiquement : [Het Nieuwsblad](https://www.nieuwsblad.be/nieuws/hervormd-house-of-lords-moet-op-termijn-helft-minder-leden-tellen/166453681.html).
 
-### [Kabinetschef Philippe Close adviseerde Napoleon Games over mediastrategie voor nieuw casino](https://www.standaard.be/binnenland/kabinetschef-philippe-close-adviseerde-napoleon-games-over-mediastrategie-voor-nieuw-casino/166275601.html)
+### [Justin Timberlake werd als kind misbruikt in kinderopvang: “Die gebeurtenis stuurde een schokgolf door ons gezin”](https://www.gva.be/media-en-cultuur/bv-en-co/justin-timberlake-werd-als-kind-misbruikt-in-kinderopvang-die-gebeurtenis-stuurde-een-schokgolf-door-ons-gezin/166449782.html)
 
-**De Standaard** · média d'information · article possiblement réservé aux abonnés · 16/12/2026 à 18:15 · score `14`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; contrôle, droits ou responsabilité publique ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Gokbedrijf Napoleon Games kreeg rechtstreeks advies van de kabinetschef van de Brusselse burgemeester Philippe Close (PS) over het bespelen van de publieke opinie rond de toewijzing van een miljoenencontract. Dat bewijst berichtenverkeer.
-
-### [Le budget de la Fédération Wallonie-Bruxelles définitivement adopté par le Parlement](https://www.dhnet.be/actu/economie/2026/12/16/le-budget-de-la-federation-wallonie-bruxelles-definitivement-adopte-par-le-parlement-WZJQUP2PERDJ5ACRQ7RNFAE6QY/)
-
-**DH Les Sports+** · média d'information · article possiblement réservé aux abonnés · 16/12/2026 à 16:51 · score `14`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; agenda institutionnel proche.
-
-> Extrait fourni par la source : Le budget 2027 de la Fédération Wallonie-Bruxelles a été définitivement adopté, mercredi en fin d'après-midi, par le parlement réuni en séance plénière pour la dernière fois de l'année. La majorité MR-Les Engagés a soutenu le texte tandis que l'opposition a voté contre....
-
-### [Symbolische deur tussen mens en natuur geeft startschot van nieuw straatkunstproject](https://www.nieuwsblad.be/regio/oost-vlaanderen/denderregio/dendermonde/symbolische-deur-tussen-mens-en-natuur-geeft-startschot-van-nieuw-straatkunstproject/166255501.html)
-
-**Het Nieuwsblad** · média d'information · article possiblement réservé aux abonnés · 16/12/2026 à 16:03 · score `14`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; impact concret pour la population ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Met de plaatsing van het werk Family Visit/Familiebezoek van de Duitse kunstenares Hera aan de Schelde werd de nieuwe editie van het streetartproject Viewmasters officieel afgetrapt. Dat krijgt in 2027 immers een vervolg.
-
-## Justice, droits et contrôle — autres pistes
-
-### [Live - ‘Zoveel zou Willy verliezen met wat er op tafel lag’: verkiezingscampagne lijkt al in volle gang • Verlinden stuurde adjunct-kabinetschef week na waarschuwing naar studiedag over strijd tegen fraude](https://www.demorgen.be/snelnieuws/live-depraetere-vooruit-sluit-rol-bij-vervroegde-federale-verkiezingen-niet-uit-verlinden-stuurde-van-fraude-verdachte-adjunct-kabinetschef-week-na-waarschuwing-naar-studiedag-over-strijd-tegen-fraude~bf7e76f4/)
-
-**De Morgen** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 11:30 · score `17`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; contrôle, droits ou responsabilité publique ; changement, alerte ou échéance.
-
-### [Coup de tonnerre ce matin en Espagne: le siège de parti Vox, vainqueur des dernières élections, perquisitionné dans une enquête sur des soupçons de fraude](https://www.sudinfo.be/id1241942/article/2026-12-17/coup-de-tonnerre-ce-matin-en-espagne-le-siege-de-parti-vox-vainqueur-des)
-
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 09:31 · score `17`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; chiffres, étude ou évaluation ; contrôle, droits ou responsabilité publique.
-
-> Extrait fourni par la source : Le parquet européen a fait perquisitionner ce matin le siège de Vox à Madrid dans le cadre d’une enquête sur des soupçons de fraude. Le parti espagnol est visé par des investigations financières.
-
-### [Jef Bruggeman uit Herzele wint Vlaamse Scriptieprijs met onderzoek naar restafval](https://vrtnws.be/p.7nXM14ox3)
-
-**VRT NWS** · média d'information · 17/12/2026 à 10:54 · score `16`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; chiffres, étude ou évaluation.
-
-> Extrait fourni par la source : Jef Bruggeman heeft de Vlaamse Scriptieprijs 2026 gewonnen. De 23-jarige handelsingenieur (UGent) krijgt de prijs voor zijn masterproef over afvaltarieven. Uit zijn analyse van 266 Vlaamse gemeenten blijkt dat betalen per kilo het restafval gemiddeld met 24 kilo per inwoner doet dalen. Met de Scriptieprijs wil de organisatie master- en bachelorproeven promoten bij het grote publiek.
-
-### [Phishing: KBC imposera quatre heures d’attente pour tout premier virement à un nouveau bénéficiaire](https://www.lecho.be/r/t/1/id/10709693)
-
-**L'Echo** · média d'information · article possiblement réservé aux abonnés · 16/12/2026 à 14:30 · score `15`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; contrôle, droits ou responsabilité publique ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : La banque veut donner à ses clients le temps de déjouer une tentative de fraude avant que leur argent ne soit transféré. Des exceptions seront possibles.
-
-## Économie, emploi et consommateurs — autres pistes
-
-### [L’emploi traditionnel en recul au troisième trimestre, au profit des flexi-jobs](https://www.lecho.be/r/t/1/id/10709787)
-
-**L'Echo** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 09:23 · score `17`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Les flexi-jobs masquent le recul de l’emploi traditionnel en Belgique au troisième trimestre, avec une hausse de 23,7 % de ces emplois complémentaires sur un an.
-
-### [Live - Benzine tanken vanaf vrijdag goedkoper: prijs zakt naar laagste niveau sinds half maart](https://www.demorgen.be/snelnieuws/live-benzine-tanken-vanaf-vrijdag-goedkoper-prijs-zakt-naar-laagste-niveau-sinds-half-maart~b31dbb6e/)
-
-**De Morgen** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 10:31 · score `16`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
-
-### [Comment acheter en ligne sans mauvaises surprises?](https://news.economie.fgov.be/278168-comment-acheter-en-ligne-sans-mauvaises-surprises/)
-
-**SPF Économie** · source publique officielle · 17/12/2026 à 08:00 · score `16`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type analyses ; contenu de type communiqués ; publié depuis moins de 6 heures.
-
-> Extrait fourni par la source : Le SPF Economie a reçu plus de 10.000 signalements concernant des problèmes liés au commerce électronique en 2026. Avec la campagne « Acheter en ligne sans mauvaises surprises », il aide les consommateurs à faire leurs achats en ligne de manière éclairée, sûre et durable.
-
-### [Elon Musk obtient une dérogation pour offrir une action SpaceX à chaque enfant états-unien](https://www.dhnet.be/actu/economie/2026/12/17/elon-musk-obtient-une-derogation-pour-offrir-une-action-spacex-a-chaque-enfant-etats-unien-IQXAG6DXPFGUJF3H5TCRL5VTBA/)
-
-**DH Les Sports+** · média d'information · article possiblement réservé aux abonnés · 17/12/2026 à 09:05 · score `14`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique.
-
-> Extrait fourni par la source : Elon Musk a obtenu jeudi une dérogation à l'accord de blocage pour ses actions SpaceX. Cela ouvre la voie au milliardaire pour faire don d'une action de son entreprise spatiale à chaque enfant né aux États-Unis le 31 décembre 2026 ou avant cette date....
-
-### [Les pop-up stores: une des solutions pour rédynamiser nos villes?](https://www.qu4tre.be/infos/economie/pop-up-store-commerce-liege-humour-trouvailles/2018026)
-
-**Qu4tre** · média d'information · 17/12/2026 à 09:00 · score `14`
+**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 18/12/2026 à 10:37 · score `14`
 
 **Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population.
 
-> Extrait fourni par la source : Les boutiques éphémères peuvent-elles redynamiser le commerce liégeois? Antoine Praillet, fondateur d’Humour & Trouvailles, nous explique les avantages de cette formule dans le JT de ce mercredi midi. Se lancer dans le commerce physique sans s’engager sur le long terme, c’est l’un des avantages des pop-up stores. Dans le cadre de sa reconversion professionnelle, Antoine Praillet a ouvert une boutique éphémère à Liège pour tester la viabilité de son activité de vente de mobilier et d’objets vintage. Cette formule lui a notamment permis de négocier un loyer moins élevé directement avec le…
+> Extrait fourni par la source : Popzanger Justin Timberlake (45) heeft in een docureeks onthuld dat hij als kind misbruikt werd. Dat misbruik zou hebben plaatsgevonden in een kinderopvang verbonden aan een lokale kerk, toen hij 3 jaar oud was.
+
+Autres publications rapprochées automatiquement : [Het Belang van Limburg](https://www.hbvl.be/media-en-cultuur/bv-en-co/justin-timberlake-werd-als-kind-misbruikt-in-kinderopvang-die-gebeurtenis-stuurde-een-schokgolf-door-ons-gezin/166449785.html).
+
+## Justice, droits et contrôle — autres pistes
+
+### [Onderzoek naar aanslag Bondi Beach: inlichtingendiensten treffen geen schuld](https://vrtnws.be/p.Nv3QBBO4k)
+
+**VRT NWS** · média d'information · 18/12/2026 à 11:52 · score `17`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; chiffres, étude ou évaluation.
+
+> Extrait fourni par la source : De Australische veiligheidsdiensten hadden de antisemitische terreuraanslag op een Joods Chanoeka-feest op Bondi Beach vorig jaar wellicht niet kunnen voorkomen. Dat besluit een grootschalige onderzoekscommissie. Het rapport legt wel enkele tekortkomingen bloot en waarschuwt ook voor aanhoudend antisemitisme en toenemende islamofobie in Australië.
+
+### [Voici les 5 arnaques en ligne les plus fréquentes: « Six Belges sur dix ont déjà été confrontés à une tentative de fraude qui n’a pas abouti »](https://www.sudinfo.be/id1242467/article/2026-12-18/voici-les-5-arnaques-en-ligne-les-plus-frequentes-six-belges-sur-dix-ont-deja)
+
+**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 18/12/2026 à 11:39 · score `17`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; chiffres, étude ou évaluation ; contrôle, droits ou responsabilité publique.
+
+> Extrait fourni par la source : Faux colis, comptes piratés, produits contrefaits… Quelles sont les arnaques en ligne qui piègent le plus les consommateurs? Une enquête révèle les cinq fraudes les plus fréquentes. Et contrairement aux idées reçues, les jeunes sont loin d’être épargnés: ils sont même plus souvent victimes que les seniors!
+
+### [Meilleurs Voeux](https://www.ccrek.be/fr/actualites/meilleurs-voeux)
+
+**Cour des comptes** · source publique officielle · 18/12/2026 à 10:00 · score `16`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type rapports ; contenu de type actualités ; publié depuis moins de 6 heures.
+
+## Économie, emploi et consommateurs — autres pistes
+
+### [Le Programme statistique annuel 2027 de la Région de Bruxelles-Capitale et de la COCOM est disponible!](https://ibsa.brussels/node/3630)
+
+**Institut Bruxellois de Statistique et d'Analyse** · source publique officielle · 18/12/2026 à 12:05 · score `16`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type statistiques ; contenu de type actualités ; nouvel élément d'un flux sans date fournie ; chiffres, étude ou évaluation.
+
+> Extrait fourni par la source : Ce programme offre un aperçu de la production statistique bruxelloise pour l’année à venir. Vous y retrouverez la liste des statistiques: qui seront
+
+### [Un objectif de croissance malgré la récession: le budget argentin adopté](https://www.lecho.be/r/t/1/id/10709946)
+
+**L'Echo** · média d'information · article possiblement réservé aux abonnés · 18/12/2026 à 07:08 · score `15`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique.
+
+> Extrait fourni par la source : Le Sénat a approuvé le budget 2027 du président Javier Milei. Il a également adopté des incitants fiscaux pour attirer les géants de la tech.
 
 ## Méthode et limites
 

@@ -1,12 +1,12 @@
 # Collecte des contenus structurés
 
-Généré le `2026-12-17T11:33:14.134644Z` par `veille-redaction-belge/collector-0.1.0`.
+Généré le `2026-12-18T11:05:59.425007Z` par `veille-redaction-belge/collector-0.1.0`.
 
 - Flux configurés : **63**
 - Flux collectés : **59**
 - Flux en erreur : **4**
-- Éléments conservés : **3828**
-- Sources contributrices : **44**
+- Éléments conservés : **3877**
+- Sources contributrices : **41**
 
 | Source | Flux | Statut | Format | Éléments | Erreur |
 | --- | --- | --- | --- | ---: | --- |
@@ -16,7 +16,7 @@ Généré le `2026-12-17T11:33:14.134644Z` par `veille-redaction-belge/collector
 | `bx1` | `bx1_rss` | `http_error` | `unknown` | 0 | HTTP 403: Forbidden |
 | `cawab` | `cawab_news` | `ok` | `rss` | 10 | — |
 | `cdv_party` | `cdv_party_rss` | `ok` | `rss` | 20 | — |
-| `chamber` | `chamber_live` | `ok` | `json` | 3 | — |
+| `chamber` | `chamber_live` | `ok` | `json` | 0 | — |
 | `cire` | `cire_press` | `ok` | `rss` | 8 | — |
 | `court_of_audit` | `court_audit_rss` | `ok` | `rss` | 20 | — |
 | `csa` | `csa_press_rss` | `ok` | `rss` | 10 | — |
@@ -28,7 +28,7 @@ Généré le `2026-12-17T11:33:14.134644Z` par `veille-redaction-belge/collector
 | `de_tijd` | `de_tijd_rss` | `ok` | `rss` | 10 | — |
 | `defence` | `defence_rss` | `ok` | `rss` | 259 | — |
 | `dhnet` | `dhnet_rss` | `ok` | `rss` | 100 | — |
-| `ecb` | `ecb_press_rss` | `ok` | `rss` | 15 | — |
+| `ecb` | `ecb_press_rss` | `ok` | `rss` | 14 | — |
 | `ecolo_party` | `ecolo_party_rss` | `ok` | `rss` | 10 | — |
 | `eu_commission` | `eu_commission_press_rss` | `ok` | `rss` | 10 | — |
 | `federal_press` | `federal_rss` | `ok` | `rss` | 10 | — |
@@ -49,7 +49,7 @@ Généré le `2026-12-17T11:33:14.134644Z` par `veille-redaction-belge/collector
 | `inami` | `inami_news` | `ok` | `html` | 15 | — |
 | `inami` | `inami_press` | `ok` | `html` | 15 | — |
 | `la_libre` | `la_libre_rss` | `ok` | `rss` | 100 | — |
-| `lavenir` | `lavenir_rss` | `ok` | `rss` | 99 | — |
+| `lavenir` | `lavenir_rss` | `ok` | `rss` | 100 | — |
 | `le_soir` | `le_soir_rss` | `ok` | `rss` | 10 | — |
 | `lecho` | `lecho_rss` | `ok` | `rss` | 10 | — |
 | `ligue_droits_humains` | `ldh_wp` | `ok` | `rss` | 9 | — |
