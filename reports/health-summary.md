@@ -1,6 +1,6 @@
 # Santé des accès
 
-Généré le `2026-12-18T11:16:22.088785Z` par `veille-redaction-belge/0.1.0`.
+Généré le `2026-12-19T10:45:05.464727Z` par `veille-redaction-belge/0.1.0`.
 
 - Accès configurés et actifs : **286**
 - Accès testés : **286**
@@ -106,7 +106,7 @@ Généré le `2026-12-18T11:16:22.088785Z` par `veille-redaction-belge/0.1.0`.
 | DH Les Sports+ | Flux actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Défense belge | Actualités | `ok` | 200 | `html → html` | `allowed` | 1 |
 | Défense belge | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
-| Défenseur des droits de l'enfant | Actualités et publications | `network_error` | — | `html → unknown` | `allowed` | 0 |
+| Défenseur des droits de l'enfant | Actualités et publications | `ok` | 200 | `html → html` | `allowed` | 0 |
 | DéFI | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Ecolo | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Ecolo Ostbelgien | Aktuelles | `network_error` | — | `html → unknown` | `unknown` | 0 |
@@ -157,7 +157,7 @@ Généré le `2026-12-18T11:16:22.088785Z` par `veille-redaction-belge/0.1.0`.
 | Le Soir | Flux principal | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Le Vif | Accueil et actualités | `http_error` | 405 | `html → unknown` | `allowed` | 0 |
 | Les Engagés | Actualités du parti | `ok` | 200 | `html → html` | `allowed` | 1 |
-| Liga voor Mensenrechten | Mensenrechtennieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Liga voor Mensenrechten | Mensenrechtennieuws | `http_error` | 503 | `html → unknown` | `unknown` | 0 |
 | Ligue des droits humains | Flux des publications | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Ligue des familles | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Matélé | Actualités régionales | `ok` | 200 | `html → html` | `allowed` | 2 |
@@ -179,7 +179,7 @@ Généré le `2026-12-18T11:16:22.088785Z` par `veille-redaction-belge/0.1.0`.
 | Office national de sécurité sociale | Actualités | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Orde van Vlaamse Balies | Nieuws en events | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Ostbelgien Statistik | Aktuelles | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Parlement de la Communauté germanophone | Termine | `network_error` | — | `html → unknown` | `allowed` | 0 |
+| Parlement de la Communauté germanophone | Termine | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Parlement de la Fédération Wallonie-Bruxelles | Agenda | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Parlement de la Région de Bruxelles-Capitale | Agenda | `ok` | 200 | `html → html` | `allowed` | 0 |
 | Parlement de Wallonie | Actualités et travaux | `network_error` | — | `html → unknown` | `unknown` | 0 |
@@ -263,7 +263,7 @@ Généré le `2026-12-18T11:16:22.088785Z` par `veille-redaction-belge/0.1.0`.
 | Trends Z | Trends Z francophone | `http_error` | 405 | `html → unknown` | `allowed` | 0 |
 | Trends Z | Trends Z Nederlandstalig | `http_error` | 405 | `html → unknown` | `allowed` | 0 |
 | Trends-Tendances | Accueil et actualités économiques | `http_error` | 405 | `html → unknown` | `allowed` | 0 |
-| TV Com | Actualités régionales | `ok` | 200 | `html → html` | `allowed` | 0 |
+| TV Com | Actualités régionales | `network_error` | — | `html → unknown` | `unknown` | 0 |
 | TV Limburg | Regionaal nieuws | `ok` | 200 | `html → html` | `allowed` | 0 |
 | TV Lux | Actualités régionales | `ok` | 200 | `html → html` | `allowed` | 1 |
 | TV Lux | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
