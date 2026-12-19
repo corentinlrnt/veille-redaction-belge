@@ -1,11 +1,11 @@
 # Collecte des contenus structurés
 
-Généré le `2026-12-18T11:05:59.425007Z` par `veille-redaction-belge/collector-0.1.0`.
+Généré le `2026-12-19T10:36:42.911927Z` par `veille-redaction-belge/collector-0.1.0`.
 
 - Flux configurés : **63**
 - Flux collectés : **59**
 - Flux en erreur : **4**
-- Éléments conservés : **3877**
+- Éléments conservés : **3851**
 - Sources contributrices : **41**
 
 | Source | Flux | Statut | Format | Éléments | Erreur |
