@@ -1,11 +1,11 @@
 # Collecte des contenus structurés
 
-Généré le `2026-12-20T10:42:07.764624Z` par `veille-redaction-belge/collector-0.1.0`.
+Généré le `2026-12-21T12:49:42.050965Z` par `veille-redaction-belge/collector-0.1.0`.
 
 - Flux configurés : **63**
-- Flux collectés : **59**
-- Flux en erreur : **4**
-- Éléments conservés : **3833**
+- Flux collectés : **62**
+- Flux en erreur : **1**
+- Éléments conservés : **3845**
 - Sources contributrices : **41**
 
 | Source | Flux | Statut | Format | Éléments | Erreur |
@@ -23,7 +23,7 @@ Généré le `2026-12-20T10:42:07.764624Z` par `veille-redaction-belge/collector
 | `csp_dg_party` | `csp_dg_party_rss` | `ok` | `rss` | 20 | — |
 | `cwape` | `cwape_rss` | `ok` | `rss` | 10 | — |
 | `de_lijn` | `de_lijn_press_rss` | `ok` | `rss` | 10 | — |
-| `de_morgen` | `de_morgen_rss` | `ok` | `rss` | 25 | — |
+| `de_morgen` | `de_morgen_rss` | `ok` | `rss` | 26 | — |
 | `de_standaard` | `de_standaard_rss` | `ok` | `rss` | 50 | — |
 | `de_tijd` | `de_tijd_rss` | `ok` | `rss` | 10 | — |
 | `defence` | `defence_rss` | `ok` | `rss` | 259 | — |
@@ -70,6 +70,6 @@ Généré le `2026-12-20T10:42:07.764624Z` par `veille-redaction-belge/collector
 | `tv_lux` | `tv_lux_rss` | `ok` | `rss` | 24 | — |
 | `vivant_dg_party` | `vivant_dg_party_rss` | `ok` | `rss` | 10 | — |
 | `vrt_nws` | `vrt_nws_rss` | `ok` | `atom` | 50 | — |
-| `walloon_parliament` | `walloon_parliament_calendar_rss` | `network_error` | `unknown` | 0 | Connexion impossible: timed out |
-| `walloon_parliament` | `walloon_parliament_current_questions_rss` | `network_error` | `unknown` | 0 | Connexion impossible: timed out |
-| `walloon_parliament` | `walloon_parliament_written_questions_rss` | `network_error` | `unknown` | 0 | Connexion impossible: timed out |
+| `walloon_parliament` | `walloon_parliament_calendar_rss` | `ok` | `rss` | 1 | — |
+| `walloon_parliament` | `walloon_parliament_current_questions_rss` | `ok` | `rss` | 6 | — |
+| `walloon_parliament` | `walloon_parliament_written_questions_rss` | `ok` | `rss` | 7 | — |
