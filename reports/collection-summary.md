@@ -1,12 +1,12 @@
 # Collecte des contenus structurés
 
-Généré le `2026-12-21T12:49:42.050965Z` par `veille-redaction-belge/collector-0.1.0`.
+Généré le `2026-12-22T12:31:35.077728Z` par `veille-redaction-belge/collector-0.1.0`.
 
 - Flux configurés : **63**
 - Flux collectés : **62**
 - Flux en erreur : **1**
-- Éléments conservés : **3845**
-- Sources contributrices : **41**
+- Éléments conservés : **3849**
+- Sources contributrices : **38**
 
 | Source | Flux | Statut | Format | Éléments | Erreur |
 | --- | --- | --- | --- | ---: | --- |
@@ -26,7 +26,7 @@ Généré le `2026-12-21T12:49:42.050965Z` par `veille-redaction-belge/collector
 | `de_morgen` | `de_morgen_rss` | `ok` | `rss` | 26 | — |
 | `de_standaard` | `de_standaard_rss` | `ok` | `rss` | 50 | — |
 | `de_tijd` | `de_tijd_rss` | `ok` | `rss` | 10 | — |
-| `defence` | `defence_rss` | `ok` | `rss` | 259 | — |
+| `defence` | `defence_rss` | `ok` | `rss` | 261 | — |
 | `dhnet` | `dhnet_rss` | `ok` | `rss` | 100 | — |
 | `ecb` | `ecb_press_rss` | `ok` | `rss` | 14 | — |
 | `ecolo_party` | `ecolo_party_rss` | `ok` | `rss` | 10 | — |
