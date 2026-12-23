@@ -1,308 +1,314 @@
-# Veille rédaction belge — 22 décembre 2026
+# Veille rédaction belge — 23 décembre 2026
 
-Générée à **13:31** (heure de Bruxelles) à partir de **3849 éléments collectés**.
+Générée à **13:06** (heure de Bruxelles) à partir de **3760 éléments collectés**.
 
 > Ce document propose des pistes, pas des faits validés pour diffusion. Chaque entrée renvoie à sa source. Le score est déterministe et explicable ; il ne remplace pas le jugement journalistique.
 
 ## À regarder en priorité
 
+### [Nouvelle réforme de David Clarinval | Mise en place d'un crédit familial: cinq jours de congé supplémentaires pour les jeunes parents](https://www.mr.be/actu/actualites-2/nouvelle-réforme-de-david-clarinval-mise-en-place-d-un-crédit-familial-cinq-jours-de-congé-supplémentaires-pour-les-jeunes-parents-2499)
+
+**Mouvement Réformateur** · acteur politique · 23/12/2026 à 11:31 · score `27`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population.
+
+> Extrait fourni par la source : Mieux concilier vie professionnelle et vie familiale, c’est permettre à chaque parent de consacrer davantage de temps à son enfant. À l’initiative du vice-Premier ministre et ministre de l’Emploi, Dav...
+
+### [Accord de coopération relatif aux zones de soutien en cas de licenciement collectif de à grande échelle](https://news.belgium.be/fr/accord-de-cooperation-relatif-aux-zones-de-soutien-en-cas-de-licenciement-collectif-de-grande)
+
+**Presscenter fédéral** · source publique officielle · 23/12/2026 à 09:11 · score `26`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population ; agenda institutionnel proche.
+
+> Extrait fourni par la source : Sur proposition du ministre des Finances Jan Jambon, le Conseil des ministres a marqué son accord sur un projet d’accord de coopération entre l’État fédéral et la Région de Bruxelles-Capitale concernant la mise en œuvre de l'article 16 de la loi du 15 mai 2014 portant exécution du pacte de compétitivité, d'emploi et de relance.
+
 ### [PPAGC SRL: maintien de licence de fourniture d'électricité limitée à des clients déterminés / Aufrechterhaltung von einer auf bestimmte Kunden beschränkten Stromversorgungslizenz](https://www.cwape.be/documents-recents/ppagc-srl-maintien-de-licence-de-fourniture-delectricite-limitee-des-clients)
 
-**Commission wallonne pour l'Énergie** · source publique officielle · 22/12/2026 à 10:49 · score `29`
+**Commission wallonne pour l'Énergie** · source publique officielle · 22/12/2026 à 10:49 · score `26`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type décisions ; contenu de type avis ; publié depuis moins de 6 heures ; décision ou réforme publique ; chiffres, étude ou évaluation.
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type décisions ; contenu de type avis ; publié depuis moins de 36 heures ; décision ou réforme publique ; chiffres, étude ou évaluation.
 
 > Extrait fourni par la source : PPAGC SRL: maintien de licence de fourniture d'électricité limitée à des clients déterminés / Aufrechterhaltung von einer auf bestimmte Kunden beschränkten Stromversorgungslizenz Valerie 22-12-2026 PPAGC SRL: maintien de licence de fourniture d'électricité limitée à des clients déterminés / Aufrechterhaltung von einer auf bestimmte Kunden beschränkten Stromversorgungslizenz 22-12-2026 À la suite d'une modification du siège social de la société PPAGC SRL, après analyse du dossier, la CWaPE a décidé le 26 novembre 2026 le maintien de la licence de fourniture d'électricité limitée à des clients…
 
 Autres publications rapprochées automatiquement : [Commission wallonne pour l'Énergie](https://www.cwape.be/documents-recents/ges-invest-srl-maintien-de-licence-de-fourniture-delectricite-limitee-des-clients).
 
+### [Modifications relatives aux champ d’application des flexi-jobs](https://news.belgium.be/fr/modifications-relatives-aux-champ-dapplication-des-flexi-jobs)
+
+**Presscenter fédéral** · source publique officielle · 23/12/2026 à 09:11 · score `25`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population ; agenda institutionnel proche.
+
+> Extrait fourni par la source : Sur proposition du ministre de l’Emploi David Clarinval et du ministre des Affaires sociales Frank Vandenbroucke, le Conseil des ministres a approuvé un projet d’arrêté royal prévoyant deux exclusions dans le champs d’application des flexi-jobs.
+
 ### [YUSO BV: maintien des licences générales de fourniture d’électricité / Aufrechterhaltung von allgemeinen Stromversorgungslizenzen](https://www.cwape.be/documents-recents/yuso-bv-maintien-des-licences-generales-de-fourniture-delectricite)
 
-**Commission wallonne pour l'Énergie** · source publique officielle · 22/12/2026 à 12:09 · score `25`
+**Commission wallonne pour l'Énergie** · source publique officielle · 22/12/2026 à 12:09 · score `22`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type décisions ; contenu de type avis ; publié depuis moins de 6 heures ; décision ou réforme publique.
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type décisions ; contenu de type avis ; publié depuis moins de 36 heures ; décision ou réforme publique.
 
 > Extrait fourni par la source : YUSO BV: maintien des licences générales de fourniture d’électricité / Aufrechterhaltung von allgemeinen Stromversorgungslizenzen Valerie 22-12-2026 YUSO BV: maintien des licences générales de fourniture d’électricité / Aufrechterhaltung von allgemeinen Stromversorgungslizenzen 22-12-2026 Suite au changement du Conseil d'administration de la société YUSO BV, la CWaPE a décidé le 10 décembre 2026 le maintien de la licence de fourniture d’électricité. Voir la Liste des fournisseurs d'électricité et/ou de gaz en Région wallonne Nach der Änderung des Verwaltungsrats der Gesellschaft YUSO BV,…
 
+### [Proximus n’aura pas recours aux flexi-jobs: l’entreprise exclue par un arrêté royal](https://www.sudinfo.be/id1244737/article/2026-12-23/proximus-naura-pas-recours-aux-flexi-jobs-lentreprise-exclue-par-un-arrete-royal)
+
+**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 23/12/2026 à 12:39 · score `21`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; contrôle, droits ou responsabilité publique ; agenda institutionnel proche.
+
+> Extrait fourni par la source : Le Conseil des ministres a approuvé mardi un arrêté royal excluant Proximus du régime des flexi-jobs. Le texte vise aussi la commission paritaire de l’industrie des tabacs, jusqu’au 31 décembre 2027.
+
+### [Het cijfer is definitief: zoveel stijgt je loon in 2027 (maar centenindex snoept een deel af)](https://www.gva.be/economie/het-cijfer-is-definitief-zoveel-stijgt-je-loon-in-2027-maar-centenindex-snoept-een-deel-af/165376974.html)
+
+**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 23/12/2026 à 11:30 · score `21`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; chiffres, étude ou évaluation ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : Goed nieuws voor meer dan één miljoen werknemers: op 1 januari stijgt hun loon met 4,35 procent door de automatische indexering. Maar de omstreden “centenindex” hapt voor velen voor het eerst een stuk van de stijging weg. “Onderschat het effect niet.”
+
+Autres publications rapprochées automatiquement : [Het Belang van Limburg](https://www.hbvl.be/economie/het-cijfer-is-definitief-zoveel-stijgt-je-loon-in-2027-maar-centenindex-snoept-een-deel-af/165377579.html), [Het Nieuwsblad](https://www.nieuwsblad.be/economie/het-cijfer-is-definitief-zoveel-stijgt-je-loon-in-2027-maar-centenindex-snoept-een-deel-af/164667411.html).
+
+### [Prolongation des contrats de bail d’ immeubles situés à Liège et à Bruxelles](https://news.belgium.be/fr/prolongation-des-contrats-de-bail-d-immeubles-situes-liege-et-bruxelles)
+
+**Presscenter fédéral** · source publique officielle · 23/12/2026 à 09:11 · score `21`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 6 heures ; décision ou réforme publique ; agenda institutionnel proche.
+
+> Extrait fourni par la source : Sur proposition de la ministre chargée de la Gestion immobilière de l'État Vanessa Matz, le Conseil des ministres a marqué son accord sur la prolongation de trois contrats de bail pour des locaux situés dans des bâtiments à Liège et à Bruxelles.
+
+### [DISCUSSIE. Ministerraad keurt vijf extra dagen geboorteverlof goed. Terecht?](https://www.gva.be/binnenland/discussie.-ministerraad-keurt-vijf-extra-dagen-geboorteverlof-goed.-terecht/166675895.html)
+
+**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 23/12/2026 à 11:56 · score `20`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; changement, alerte ou échéance ; agenda institutionnel proche.
+
+> Extrait fourni par la source : De ministerraad heeft de invoering van een familiekrediet van vijf dagen per kind ook in een tweede lezing goedgekeurd. Die extra verlofdagen kunnen jonge ouders naar verwachting vanaf april 2027 opnemen in het jaar na de bevalling en komen bovenop de bestaande verloven.
+
+### [Promesses tenues: nouvelle avancée dans la réduction des cotisations sociales](https://www.mr.be/actu/actualites-2/promesses-tenues-nouvelle-avancée-dans-la-réduction-des-cotisations-sociales-2498)
+
+**Mouvement Réformateur** · acteur politique · 23/12/2026 à 11:24 · score `20`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 6 heures ; impact concret pour la population.
+
+> Extrait fourni par la source : David Clarinval donne un coup de pouce supplémentaire en faveur de la compétitivité des entreprises. Sur proposition du Vice-Premier ministre et ministre de l'Emploi, de l'Économie et de l'Agriculture...
+
+### [Gezinsbond tevreden dat beloofde extra week geboorteverlof werd goedgekeurd door ministerraad](https://nieuws.gezinsbond.be/gezinsbond-tevreden-dat-beloofde-extra-week-geboorteverlof-werd-goedgekeurd-door-ministerraad)
+
+**Gezinsbond** · organisation de la société civile · 23/12/2026 à 10:59 · score `20`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 6 heures ; décision ou réforme publique ; agenda institutionnel proche.
+
+### [Vijf extra dagen geboorteverlof goedgekeurd: maatregel geldt ook voor ouders die in 2026 kind kregen](https://www.gva.be/binnenland/vijf-extra-dagen-geboorteverlof-goedgekeurd-maatregel-geldt-ook-voor-ouders-die-in-2026-kind-kregen/166667589.html)
+
+**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 23/12/2026 à 10:06 · score `20`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; changement, alerte ou échéance ; agenda institutionnel proche.
+
+> Extrait fourni par la source : De ministerraad heeft de invoering van een familiekrediet van vijf dagen per kind ook in een tweede lezing goedgekeurd. Die extra verlofdagen kunnen jonge ouders naar verwachting vanaf april 2027 opnemen in het jaar na de bevalling en komen bovenop de bestaande verloven.
+
+Autres publications rapprochées automatiquement : [Het Belang van Limburg](https://www.hbvl.be/binnenland/vijf-extra-dagen-geboorteverlof-goedgekeurd-maatregel-geldt-ook-voor-ouders-die-in-2026-kind-kregen/166667748.html).
+
+## Politiques publiques et société — autres pistes
+
 ### [JOULZ SUN4BUSINESS 4 NV (anciennement / früher ENGIE SUN4BUSINESS 4 SA) SRL: maintien de la licence générale de fourniture d'électricité / Aufrechterhaltung von der allgemeinen Stromversorgungslizenz](https://www.cwape.be/documents-recents/joulz-sun4business-4-nv-anciennement-fruher-engie-sun4business-4-sa-srl-maintien)
 
-**Commission wallonne pour l'Énergie** · source publique officielle · 22/12/2026 à 11:35 · score `23`
+**Commission wallonne pour l'Énergie** · source publique officielle · 22/12/2026 à 11:35 · score `20`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type décisions ; contenu de type avis ; publié depuis moins de 6 heures ; chiffres, étude ou évaluation.
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type décisions ; contenu de type avis ; publié depuis moins de 36 heures ; chiffres, étude ou évaluation.
 
 > Extrait fourni par la source : JOULZ SUN4BUSINESS 4 NV (anciennement / früher ENGIE SUN4BUSINESS 4 SA) SRL: maintien de la licence générale de fourniture d'électricité / Aufrechterhaltung von der allgemeinen Stromversorgungslizenz Valerie 22-12-2026 JOULZ SUN4BUSINESS 4 NV (anciennement / früher ENGIE SUN4BUSINESS 4 SA) SRL: maintien de la licence générale de fourniture d'électricité / Aufrechterhaltung von der allgemeinen Stromversorgungslizenz 22-12-2026 Suite au changement de dénomination de la société ENGIE SUN4BUSINESS 4 SA devenue JOULZ SUN4BUSINESS 4 NV, à la demande du fournisseur et après analyse du dossier, la…
 
 Autres publications rapprochées automatiquement : [Commission wallonne pour l'Énergie](https://www.cwape.be/documents-recents/joulz-sun4business-3-nv-anciennement-fruher-engie-sun4business-3-sa-srl-maintien), [Commission wallonne pour l'Énergie](https://www.cwape.be/documents-recents/joulz-sun4business-1-nv-anciennement-fruher-engie-sun4business-1-sa-srl-maintien).
 
-### [Votre facture d’électricité et de gaz va augmenter en Wallonie dès le 1er janvier: voici de combien](https://www.rtbf.be/article/votre-facture-d-electricite-et-de-gaz-va-augmenter-en-wallonie-des-le-1er-janvier-voici-de-combien-11833319)
+### [Cyberattaque chez bpost impactant les données de 300.000 personnes: la ministre Matz demande des explications](https://www.lavenir.net/actu/belgique/2026/12/23/cyberattaque-chez-bpost-impactant-les-donnees-de-300000-personnes-la-ministre-matz-demande-des-explications-WEYVLK6LW5GTLAKSVUEAXZZY7Q/)
 
-**RTBF Info** · média d'information · 21/12/2026 à 12:13 · score `23`
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 23/12/2026 à 12:53 · score `19`
 
-**Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; impact concret pour la population ; changement, alerte ou échéance ; agenda institutionnel proche.
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; contrôle, droits ou responsabilité publique.
 
-> Extrait fourni par la source : La Commission wallonne pour l’Énergie (Cwape) a approuvé en octobre la révision à la hausse des revenus autorisés...
+> Extrait fourni par la source : La ministre des Entreprises publiques et de la Protection de la vie privée Vanessa Matz a décidé d'interpeller la direction de bpost à la suite de la cyberattaque dont l'entreprise a été victime et du vol de données personnelles de près de 300.000 personnes et d'environ 100.000 coordonnées professionnelles....
+
+### [Ministerraad keurt 5 extra dagen geboorteverlof goed, op te nemen vanaf april 2027](https://vrtnws.be/p.vLlOVY1dx)
+
+**VRT NWS** · média d'information · 23/12/2026 à 09:18 · score `19`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; changement, alerte ou échéance ; agenda institutionnel proche.
+
+> Extrait fourni par la source : Er komen 5 dagen geboorteverlof bij voor vaders of meeouders. De federale ministerraad heeft dat wetsontwerp goedgekeurd. De extra dagen gelden met terugwerkende kracht vanaf 1 januari 2026 en kunnen vanaf 1 april 2027 worden opgenomen.
+
+### [APE: MR/Engagés votent le plus grand plan de licenciements que la Wallonie ait connu](http://www.ps.be/mr-et-engages-11000-emplois-ape-menaces)
+
+**Parti Socialiste** · acteur politique · 22/12/2026 à 15:30 · score `19`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 24 heures ; décision ou réforme publique.
+
+> Extrait fourni par la source : 11 000 emplois de proximité menacés. C’est fait, le MR et Les Engagés ont voté le décret qui supprime le dispositif des APE.
 
 ### [Réformer l’école tout en protégeant l’emploi des enseignants](https://www.mr.be/actu/actualites-2/réformer-l-école-tout-en-protégeant-l-emploi-des-enseignants-2497)
 
-**Mouvement Réformateur** · acteur politique · 22/12/2026 à 12:15 · score `21`
+**Mouvement Réformateur** · acteur politique · 22/12/2026 à 12:15 · score `18`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 6 heures ; impact concret pour la population.
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 36 heures ; impact concret pour la population.
 
 > Extrait fourni par la source : Faire évoluer notre enseignement pour mieux préparer les élèves aux défis de demain, tout en préservant l’emploi et l’expérience des enseignants. C’est le double engagement de la ministre de l’Éducati...
 
+Autres publications rapprochées automatiquement : [Mouvement Réformateur](https://www.mr.be/actu/actualites-2/reformer-l-ecole-tout-en-protegeant-l-emploi-des-enseignants-2497).
+
+### [Le ministre de l'Emploi David Clarinval annonce une nouvelle réduction des cotisations patronales](https://www.lalibre.be/economie/conjoncture/2026/12/22/le-ministre-de-lemploi-david-clarinval-annonce-une-nouvelle-reduction-des-cotisations-patronales-IUHYGOSTKFGCXBIR7WTI35Q4OU/)
+
+**La Libre Belgique** · média d'information · article possiblement réservé aux abonnés · 22/12/2026 à 20:23 · score `17`
+
+**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; impact concret pour la population.
+
+> Extrait fourni par la source : Le gouvernement approuve de nouvelles réductions des charges patronales d’ici 2029....
+
+### [Gros changements en vue pour le logement social: fusions des sociétés, nouvelle condition pour les ménages candidats…](https://www.dhnet.be/actu/belgique/2026/12/22/gros-changements-en-vue-pour-le-logement-social-fusions-des-societes-nouvelle-condition-pour-les-menages-candidats-JD7UGNSD35G4LP5QNHPPPBTBBA/)
+
+**DH Les Sports+** · média d'information · article possiblement réservé aux abonnés · 22/12/2026 à 19:26 · score `17`
+
+**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; impact concret pour la population.
+
+> Extrait fourni par la source : "La plus importante réforme du logement depuis près de 30 ans": Cécile Neven plante le décor....
+
 ### [Top managers: le Conseil d’État rejette les recours, les recrutements peuvent commencer](https://www.lavenir.net/actu/belgique/politique/2026/12/22/top-managers-le-conseil-detat-rejette-les-recours-les-recrutements-peuvent-commencer-3XFT2V67CZC5FNMDEU2ASTSIDI/)
 
-**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 22/12/2026 à 12:16 · score `20`
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 22/12/2026 à 12:16 · score `17`
 
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; contrôle, droits ou responsabilité publique.
+**Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; contrôle, droits ou responsabilité publique.
 
 > Extrait fourni par la source : La ministre Galant voit son horizon se dégager. Les trois syndicats avaient introduit des recours en suspension devant le Conseil d’État contre la réforme de la haute fonction publique, en Wallonie et à la Communauté française. Tous rejetés. Le processus d’embauche sortira du frigo dès janvier....
 
-### [La Ligue des droits humains attaque le décret « neutralité » dans l’enseignement](https://www.liguedh.be/chronique/la-ligue-des-droits-humains-attaque-le-decret-neutralite-dans-lenseignement/)
+### [Regering wil inlichtingendiensten bevoegdheid geven om dreigingen te verstoren](https://www.nieuwsblad.be/binnenland/regering-wil-inlichtingendiensten-bevoegdheid-geven-om-dreigingen-te-verstoren/166679331.html)
 
-**Ligue des droits humains** · organisation de la société civile · 21/12/2026 à 20:06 · score `20`
+**Het Nieuwsblad** · média d'information · article possiblement réservé aux abonnés · 23/12/2026 à 12:55 · score `16`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type droits ; contenu de type communiqués ; publié depuis moins de 24 heures ; décision ou réforme publique.
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; agenda institutionnel proche.
 
-> Extrait fourni par la source : L’article La Ligue des droits humains attaque le décret « neutralité » dans l’enseignement est apparu en premier sur La Ligue des Droits Humains.
+> Extrait fourni par la source : De federale regering in lopende zaken wil de Belgische inlichtingendiensten de wettelijke bevoegdheid geven om dreigingen niet alleen te detecteren, maar ook actief te verstoren en te neutraliseren. Dat melden de ministers van Justitie Annelies Verlinden (CD&V), van Defensie Theo Francken (N-VA) en van Binnenlandse Zaken Bernard Quintin (MR). De ministerraad heeft een voorontwerp van wet in die zin in tweede lezing goedgekeurd.
+
+### [Belangrijke som voor tunnelwerken: federale regering keurt 286 miljoen goed voor Brussel](https://www.bruzz.be/actua/samenleving/belangrijke-som-voor-tunnelwerken-federale-regering-keurt-286-miljoen-goed-voor-brussel-2026-12-23)
+
+**BRUZZ** · média d'information · 23/12/2026 à 10:12 · score `16`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; agenda institutionnel proche.
+
+> Extrait fourni par la source : De federale regering in lopende zaken heeft dinsdag, tijdens de ministerraad, de overeenkomst over het 16e aanvullend akkoord van Beliris goedgekeurd.
+
+Autres publications rapprochées automatiquement : [VRT NWS](https://vrtnws.be/p.vLlOlM3mm).
+
+### [Cinq jours de congé supplémentaires par enfant: ce que prévoit le nouvel accord sur le crédit familial](https://www.lesoir.be/789975/article/2026-12-23/cinq-jours-de-conge-supplementaires-par-enfant-ce-que-prevoit-le-nouvel-accord)
+
+**Le Soir** · média d'information · article possiblement réservé aux abonnés · 23/12/2026 à 10:02 · score `16`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; agenda institutionnel proche.
+
+> Extrait fourni par la source : Le Conseil des ministres a approuvé un crédit familial de cinq jours par enfant. Ce congé supplémentaire, prévu pour les naissances à partir de janvier 2026, sera accessible dès avril 2027.
+
+### [Un futur cadre légal pour permettre aux entreprises de tester leurs solutions IA](https://www.lalibre.be/dernieres-depeches/2026/12/23/un-futur-cadre-legal-pour-permettre-aux-entreprises-de-tester-leurs-solutions-ia-ADF5CPKUMNHWXMA2NFPKYN2M2E/)
+
+**La Libre Belgique** · média d'information · article possiblement réservé aux abonnés · 23/12/2026 à 09:34 · score `16`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; agenda institutionnel proche.
+
+> Extrait fourni par la source : Le Conseil des ministres en affaires courantes a approuvé mardi, sur proposition de la ministre chargée du Numérique, Vanessa Matz, et du ministre de l'Économie David Clarinval, un avant-projet de loi visant à créer des environnements de test encadrés afin de permettre aux entreprises de tester leurs solutions d'intelligence artificielle (IA) avant leur mise sur le marché, annoncent leurs cabinets mercredi matin dans un communiqué....
 
 ### [La Wallonie réforme le logement social: les chômeurs devront chercher un emploi pour obtenir ou garder leur logement](https://www.rtbf.be/article/la-wallonie-reforme-le-logement-social-les-chomeurs-devront-chercher-un-emploi-pour-obtenir-ou-garder-leur-logement-11833669)
 
-**RTBF Info** · média d'information · 22/12/2026 à 12:06 · score `19`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population.
-
-> Extrait fourni par la source : Un logement social comme filet de sécurité, mais aussi comme tremplin vers l’emploi. C’est la philosophie défendue...
-
-### [Réforme de la fonction publique en Wallonie: le Conseil d’État rejette 3 recours syndicaux](https://www.sudinfo.be/id1244365/article/2026-12-22/reforme-de-la-fonction-publique-en-wallonie-le-conseil-detat-rejette-3-recours)
-
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 22/12/2026 à 11:52 · score `19`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; contrôle, droits ou responsabilité publique.
-
-> Extrait fourni par la source : Le Conseil d’État a rejeté les recours en suspension déposés par la CSC, la CGSP et le SLFP contre la réforme de la haute fonction publique en Wallonie. Les recrutements peuvent reprendre.
-
-### [Les kinés passent au digital, quelles conséquences pour le patient?](https://www.lecho.be/r/t/1/id/10710320)
-
-**L'Echo** · média d'information · article possiblement réservé aux abonnés · 22/12/2026 à 11:57 · score `18`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Dès le 1ᵉʳ janvier, les kinés abandonneront les attestations papier pour une version numérique. Les échanges plus efficaces avec les mutuelles devraient largement accélérer les procédures de remboursement.
-
-### [Koen Kennis wordt directeur Nationale Bank, benoeming gebeurde daags voor val regering](https://www.tijd.be/r/t/1/id/10710321)
-
-**De Tijd** · média d'information · article possiblement réservé aux abonnés · 22/12/2026 à 11:05 · score `18`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Minister van Financiën Jan Jambon heeft op 11 december, daags voor de val van de regering, bij koninklijk besluit Koen Kennis benoemd tot directeur van de Nationale Bank. Vanaf 1 februari volgt de Antwerpse schepen Tom Dechaene op als vicegouverneur, wat een opstapje moet worden naar het gouverneurschap.
-
-### [Le prix de l’eau va augmenter dès le 1er janvier 2027 dans cette province wallonne](https://www.sudinfo.be/id1244304/article/2026-12-22/le-prix-de-leau-va-augmenter-des-le-1er-janvier-2027-dans-cette-province)
-
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 22/12/2026 à 09:43 · score `18`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Il s’agit de faire face à la hausse des coûts de l’énergie, des matériaux, des travaux, des produits de traitement de l’eau ainsi qu’aux indexations salariales.
-
-## Politiques publiques et société — autres pistes
-
-### [Gros changements en vue pour le logement social: fusions des sociétés, nouvelle condition pour les ménages candidats…](https://www.lavenir.net/actu/belgique/politique/2026/12/21/gros-changements-en-vue-pour-le-logement-social-fusions-des-societes-nouvelle-condition-pour-les-menages-candidats-XMAQDLJBB5CZPJVS2KMHF65K7I/)
-
-**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 21/12/2026 à 18:13 · score `18`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; impact concret pour la population.
-
-> Extrait fourni par la source : “La plus importante réforme du logement depuis près de 30 ans”: Cécile Neven plante le décor. La ministre a quelques infos à faire passer auprès des sociétés de logement public de Wallonie, dont la moitié est “dans le rouge”. Elle veut mettre de l'ordre. Message aussi aux locataires et aux candidats locataires....
-
-### [La réforme APE passe mal auprès des syndicats](https://www.tvlux.be/actu/info/la-reforme-ape-passe-mal-aupres-des-syndicats_53443)
-
-**TV Lux** · média d'information · 21/12/2026 à 18:23 · score `17`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; impact concret pour la population.
-
-> Extrait fourni par la source : La réforme des APE, les aAides à la Promotion de l’Emploi a été adoptée majorité contre opposition fin de semaine dernière. Une adoption en force dénoncée par les syndicats.
-
-### [Don de matériel corporel humain en Belgique: le nombre de déclarations de volonté relatives à un consentement explicite continue de diminuer pour l’année 2025](https://news.belgium.be/fr/don-de-materiel-corporel-humain-en-belgique-le-nombre-de-declarations-de-volonte-relatives-un)
-
-**Presscenter fédéral** · source publique officielle · 21/12/2026 à 11:47 · score `17`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 36 heures ; chiffres, étude ou évaluation ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Le rapport annuel Orgadon rassemble les principales données quantitatives relatives au don de matériel corporel humain en Belgique depuis 2020. Les données de l’année 2025 montrent une stabilité du nombre de donneurs de matériel corporel humain effectifs décédés, tandis que la tendance à la baisse pour les déclarations de consentement explicite se poursuit.
-
-### [L’immobilier en hausse au 3e trimestre en Belgique: le prix médian d’une maison de type ouvert atteint 415.000€ et grimpe à 1,1 million à Bruxelles](https://www.lavenir.net/actu/belgique/2026/12/22/les-prix-de-limmobilier-en-hausse-au-troisieme-trimestre-en-belgique-le-prix-median-dune-maison-de-type-ouvert-atteint-415000-euros-7XFFGDEKSNE4XCFEJK367OIWJU/)
-
-**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 22/12/2026 à 13:06 · score `16`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Cela représente une hausse de 5,6 %: le prix médian d’une maison de type fermé ou demi-fermé en Belgique s’élevait à 295.000 euros au troisième trimestre 2026, indique ce mardi l’office belge de statistiques Statbel...
-
-### [Met bezoek van Stefan Hertmans en Rotterdamse stadsdichter: Vrijdagen van de Poëzie strijken neer in Harmonie en bib Permeke](https://www.gva.be/regio/antwerpen/regio-antwerpen/antwerpen/met-bezoek-van-stefan-hertmans-en-rotterdamse-stadsdichter-vrijdagen-van-de-poezie-strijken-neer-in-harmonie-en-bib-permeke/166616955.html)
-
-**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 22/12/2026 à 11:52 · score `16`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : De Vrijdagen van de Poëzie strijken vanaf volgend jaar afwisselend neer in het districtshuis in het Harmoniepark en bibliotheek Permeke aan het De Coninckplein. Piet Piryns en Johan de Boose gaan er in gesprek met dichters over hun werk en inspiratie. Stefan Hertmans is de eerste gast.
-
-Autres publications rapprochées automatiquement : [Het Nieuwsblad](https://www.nieuwsblad.be/regio/antwerpen/regio-antwerpen/antwerpen/met-bezoek-van-stefan-hertmans-en-rotterdamse-stadsdichter-vrijdagen-van-de-poezie-strijken-neer-in-harmonie-en-bib-permeke/166620415.html).
-
-### [Avantage de toute nature: émission de référence de CO₂ pour 2027](https://finances.belgium.be/fr/Actualites/avantage-de-toute-nature-%C3%A9mission-de-r%C3%A9f%C3%A9rence-de-co%E2%82%82-pour-2027)
-
-**SPF Finances** · source publique officielle · 22/12/2026 à 00:00 · score `16`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; contenu de type actualités ; publié depuis moins de 24 heures ; décision ou réforme publique.
-
-> Extrait fourni par la source : L'émission de référence-CO₂ pour la détermination de l’avantage de toute nature résultant de l’utilisation à des fins personnelles d’un véhicule mis gratuitement à disposition est fixée comme suit pour l’année civile 2027: Véhicules à moteur alimenté à l'essence, au LPG ou au gaz naturel: 66 g/km; Véhicules à moteur alimenté au diesel: 55 g/km. L’arrêté royal sera publié au Moniteur belge dans les meilleurs délais au début de l’année prochaine.
-
-### [Crevits hervormt inburgeringstraject: hogere bijdrage en strengere sancties voor nieuwkomers](https://vrtnws.be/p.KK8NY5GBG)
-
-**VRT NWS** · média d'information · 21/12/2026 à 06:30 · score `16`
+**RTBF Info** · média d'information · 22/12/2026 à 12:06 · score `16`
 
 **Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; impact concret pour la population.
 
-> Extrait fourni par la source : Meer Nederlands, een financiële bijdrage en duidelijkere sancties. Dat zijn de belangrijkste pijlers van de hervorming van het inburgeringstraject door Vlaams minister van Integratie en Inburgering Hilde Crevits (CD&V). Met het vernieuwde traject wil ze nieuwkomers beter begeleiden naar de arbeidsmarkt en hun kennis van het Nederlands versterken. Tegelijk wordt het traject duurder en worden de sancties voor wie de inburgeringsverplichtingen niet nakomt, aangescherpt.
+> Extrait fourni par la source : Un logement social comme filet de sécurité, mais aussi comme tremplin vers l’emploi. C’est la philosophie défendue...
 
-### [Les CPAS wallons intégrés dans les instances communales dès 2031](https://www.lalibre.be/belgique/2026/12/22/les-cpas-wallons-integres-dans-les-instances-communales-des-2031-YLJVVRWOVRG5JL75KLD2PPFGEA/)
+### [La Défense belge déploiera plusieurs nouvelles capacités militaires en 2027, donc 6 F-35](https://www.lavenir.net/actu/belgique/2026/12/23/la-defense-belge-deploiera-plusieurs-nouvelles-capacites-militaires-en-2027-donc-6-f-35-IJ5A5ONYYVGOHMWNMSDPGNQRYE/)
 
-**La Libre Belgique** · média d'information · article possiblement réservé aux abonnés · 22/12/2026 à 12:56 · score `14`
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 23/12/2026 à 08:43 · score `15`
 
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique.
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; agenda institutionnel proche.
 
-> Extrait fourni par la source : La réforme élaborée par le ministre Desquesnes entrera en vigueur à partir de 2031....
+> Extrait fourni par la source : La Défense déploiera plusieurs nouvelles capacités militaires en 2027, dont six avions de combat F-35 en Islande, ressort-il du plan d'opérations approuvé en Conseil des ministres....
 
-### [Entry into force or application of EU legislation - Key milestones (1 - 31 January 2027)](https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2909)
+### [Read-out from delegation trip to Israel*](https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914)
 
-**Commission européenne** · source publique officielle · 22/12/2026 à 10:29 · score `14`
+**Commission européenne** · source publique officielle · 23/12/2026 à 07:56 · score `15`
 
 **Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 6 heures ; agenda institutionnel proche.
 
-> Extrait fourni par la source : European Commission Factsheet Brussels, 22 Dec 2026 Entry into force or application of EU legislation - Key milestones (1 - 31 January 2027) Entry into force or application of EU legislation - Key milestones (1...
+> Extrait fourni par la source : European Commission Read-out Brussels, 23 Dec 2026 As stated by the President of the European Commission Ursula von der Leyen, the incoming government led by Prime Minister Gadi Eisenkot presents us with an oppo...
 
-### [Parken in Malmedy wird teurer](https://brf.be/regional/2135450/)
+### [Cinéma et café Le Parc: fermeture partielle pour sauver les Grignoux](https://www.qu4tre.be/culture/cinema-et-cafe-le-parc-fermeture-partielle-pour-sauver-les-grignoux/2018243)
 
-**BRF Nachrichten** · média d'information · 21/12/2026 à 13:39 · score `14`
+**Qu4tre** · média d'information · 22/12/2026 à 14:16 · score `15`
 
-**Signal éditorial :** publié depuis moins de 24 heures ; impact concret pour la population ; changement, alerte ou échéance.
+**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : Wer in Malmedys Innenstadt parkt, muss künftig mehr bezahlen. Der Gemeinderat hat eine Erhöhung der Parkgebühren beschlossen. Eine halbe Stunde kostet weiterhin 75 Cent. Für eine Stunde steigt der Preis um 25 Cent von 1,50 auf 1,75 Euro. Die Pauschale für einen halben Tag kostet künftig 30 statt 25 Euro. Mit der blauen Parkscheibe bleibt […]
-
-### [Près de 900 bouteilles de mousseux interceptées par la Douane sur la E40 à l'approche des fêtes](https://news.belgium.be/fr/pres-de-900-bouteilles-de-mousseux-interceptees-par-la-douane-sur-la-e40-lapproche-des-fetes)
-
-**Presscenter fédéral** · source publique officielle · 21/12/2026 à 11:35 · score `14`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 36 heures ; impact concret pour la population.
-
-> Extrait fourni par la source : Le samedi 19 décembre 2026, la brigade mobile des Douanes et Accises de Grâce-Hollogne a intercepté un transport de près de 900 bouteilles de vin mousseux qui n'avaient pas été déclarées. Une amende de 6.920 euros a été infligée.
-
-### [Comment la Belgique aide une brigade américaine à rentrer chez elle](https://www.mil.be/fr/news/comment-la-belgique-aide-une-brigade-americaine-a-rentrer-chez-elle/)
-
-**Défense belge** · source publique officielle · 22/12/2026 à 04:20 · score `12`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; contenu de type actualités ; publié depuis moins de 12 heures.
-
-> Extrait fourni par la source : Une trentaine de trains, quatre navires et quelque 3.500 pièces de matériel: après neuf mois passés sur le flanc est de l'OTAN, une brigade blindée américaine rentre chez elle via la Belgique. Plus de 145 de nos militaires l'y aident. Une répétition grandeur nature avant Steadfast Defender, l’exercice de l’OTAN.
-
-### [Commission disburses more than €29 billion to Belgium, Cyprus, Ireland, Lithuania, Malta, Portugal, Spain and Slovenia under NextGenerationEU](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2905)
-
-**Commission européenne** · source publique officielle · 22/12/2026 à 00:00 · score `12`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 24 heures ; agenda institutionnel proche.
-
-> Extrait fourni par la source : European Commission Press release Brussels, 22 Dec 2026 Today, the European Commission disbursed more than €29 billion to Belgium, Cyprus, Ireland, Lithuania, Malta, Portugal, Spain and Slovenia in support of key investments and reforms set out in their national recovery and resilience plans.
-
-### [Commission disburses nearly €10 billion to Ukraine under the €90 billion Ukraine Support Loan*](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2898)
-
-**Commission européenne** · source publique officielle · 22/12/2026 à 00:00 · score `12`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 24 heures ; agenda institutionnel proche.
-
-> Extrait fourni par la source : European Commission Press release Brussels, 22 Dec 2026 Today, the European Commission disbursed nearly €10 billion to Ukraine under the Ukraine Support Loan (UASL).
-
-### [Ils ont fait revivre les recettes de Charlotte Rops](https://www.province.namur.be/2026/12/21/ils-ont-fait-revivre-les-recettes-de-charlotte-rops/)
-
-**Province de Namur** · source publique officielle · 21/12/2026 à 10:21 · score `12`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type terrain ; contenu de type actualités ; publié depuis moins de 36 heures.
-
-> Extrait fourni par la source : Une idée des « petits plats » qui étaient préparés au XIXᵉ siècle? Le livre Nourrir l’absence – Les […]
-
-### [Services adaptés des Douanes et Accises pendant la période de fin d’année de 2026](https://finances.belgium.be/fr/Actualites/services-adaptes-douanes-accises-fin-dannee-2026)
-
-**SPF Finances** · source publique officielle · 22/12/2026 à 00:00 · score `10`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; contenu de type actualités ; publié depuis moins de 24 heures.
-
-> Extrait fourni par la source : La plupart des services de l’Administration générale des Douanes et Accises seront fermés du 25 au 31 décembre 2026 inclus ou fonctionneront avec des effectifs réduits, sauf les services liés aux activités portuaires, aéroportuaires, ferroviaires et aux contrôles sur la voie publique qui sont organisés 7j/7. Une permanence sera également assurée par une grande majorité de nos succursales (gestion des déclarations) du 28 au 31 décembre 2026 inclus aux heures habituelles et pour les traitements des demandes habituelles. Pour rechercher l’adresse d’une succursale, utilisez la page internet « à…
-
-## Justice, droits et contrôle — autres pistes
-
-### [La neutralité en matière judiciaire: voile invisible d’une subjectivité dominante](https://www.liguedh.be/chronique/la-neutralite-en-matiere-judiciaire-voile-invisible-dune-subjectivite-dominante/)
-
-**Ligue des droits humains** · organisation de la société civile · 21/12/2026 à 20:18 · score `15`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type droits ; contenu de type communiqués ; publié depuis moins de 24 heures.
-
-> Extrait fourni par la source : L’article La neutralité en matière judiciaire: voile invisible d’une subjectivité dominante est apparu en premier sur La Ligue des Droits Humains.
-
-### [Port du foulard et neutralité: l’« universel » devient-il une frontière?](https://www.liguedh.be/chronique/port-du-foulard-et-neutralite-l-universel-devient-il-une-frontiere/)
-
-**Ligue des droits humains** · organisation de la société civile · 21/12/2026 à 20:26 · score `14`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type droits ; contenu de type communiqués ; publié depuis moins de 24 heures.
-
-> Extrait fourni par la source : L’article Port du foulard et neutralité: l’« universel » devient-il une frontière? est apparu en premier sur La Ligue des Droits Humains.
+> Extrait fourni par la source : Trois jours d'ouverture seulement pour le cinéma Le Parc, à Droixhe, et la fermeture de son café! C'est la décision de l'asbl des Grignoux pour assurer la poursuite de ses activités. L'asbl, qui gère 3 cinémas à Liège, a dû prendre une décision difficile Les Grignoux gèrent trois salles de cinéma à Liège – le Sauvenière, le Churchill et le Parc – ainsi que le Caméo à Namur. À partir du 4 janvier, le cinéma Le Parc, situé à Droixhe et qui ne compte qu’une seule salle, ne sera plus ouvert sept jours sur sept, mais uniquement les vendredis, samedis et dimanches, ainsi qu’à l’occasion…
 
 ## Économie, emploi et consommateurs — autres pistes
 
-### [Bonne nouvelle à la pompe avant Noël: le prix de l’essence sera moins cher dès ce mercredi](https://www.sudinfo.be/id1244308/article/2026-12-22/bonne-nouvelle-la-pompe-avant-noel-le-prix-de-lessence-sera-moins-cher-des-ce)
+### [L’inflation en Belgique atteint 5,15% en décembre, les prix de l’électricité en forte hausse](https://www.lecho.be/r/t/1/id/10710448)
 
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 22/12/2026 à 09:59 · score `17`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Le prix maximum du diesel B7 baissera à 2,093 euros le litre dès mercredi en Belgique, a annoncé mardi le SPF Économie. La baisse atteint 1,7 centime par litre.
-
-### [Fien Reekmans wordt nieuw nethoofd van Radio 1: "Heldere visie en frisse blik"](https://vrtnws.be/p.KK8oKxbVm)
-
-**VRT NWS** · média d'information · 22/12/2026 à 13:00 · score `16`
+**L'Echo** · média d'information · article possiblement réservé aux abonnés · 23/12/2026 à 11:38 · score `19`
 
 **Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : Fien Reekmans wordt het nieuwe nethoofd van Radio 1, de actua- en nieuwsradiozender van VRT. Reekmans neemt vanaf januari de leiding over van Jan Knudde, die met pensioen gaat.
+> Extrait fourni par la source : L’inflation est repartie légèrement à la hausse en Belgique. La flambée des prix de l’énergie continue de peser sur le portefeuille des ménages, notamment avec une nouvelle hausse marquée de l’électricité. Les carburants et le gaz naturel ont, en revanche, baissé sur un mois.
 
-### [Kurt Moens stopt na meer dan 20 jaar in gemeentepolitiek Evergem](https://vrtnws.be/p.VLNJxL0am)
+### [Les salaires des travailleurs du privé augmenteront de 4,35 % en janvier 2027, une hausse rarement vue depuis 17 ans](https://www.dhnet.be/actu/economie/2026/12/23/les-salaires-des-travailleurs-du-prive-augmenteront-de-435-en-janvier-2027-une-hausse-rarement-vue-depuis-17-ans-MMSSZTB3N5E23A5QWLR6YTVDLE/)
 
-**VRT NWS** · média d'information · 22/12/2026 à 07:52 · score `16`
+**DH Les Sports+** · média d'information · article possiblement réservé aux abonnés · 23/12/2026 à 12:43 · score `17`
 
 **Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : Na meer dan 20 jaar in de Evergemse gemeentepolitiek neemt Kurt Moens (N-VA) afscheid van de gemeenteraad. Hij geeft zijn zitje door aan partijgenoot Pauli Amani en stopt ook als gemeenteraadsvoorzitter. Vanaf 2027 wil Moens zich volledig toeleggen op zijn werk als gedeputeerde van de provincie Oost-Vlaanderen. De combinatie van beide politieke functies werd naar eigen zeggen te zwaar.
+> Extrait fourni par la source : Excellente nouvelle pour plus d’un demi-million d'employés du secteur privé: leur salaire va augmenter de plus de 4 % dès le mois prochain. Qui est réellement concerné? On fait le point....
 
-### [Intradel: la cotisation des communes augmentera de 4,12 euros par habitant](https://www.qu4tre.be/infos/intradel-la-cotisation-des-communes-augmentera-de-412-euros-par-habitant/2018233)
+Autres publications rapprochées automatiquement : [L'Avenir](https://www.lavenir.net/actu/societe/2026/12/23/les-salaires-des-travailleurs-du-prive-augmenteront-de-435-en-janvier-2027-une-hausse-rarement-vue-depuis-17-ans-ZR3BWK36M5HYPMPWY3GGWVJYAI/).
 
-**Qu4tre** · média d'information · 21/12/2026 à 15:12 · score `15`
+### [Inflatie stijgt in december naar 5,15 procent: lonen bedienden stijgen in januari met 4,35 procent](https://www.hln.be/mijn-geld/inflatie-stijgt-in-december-naar-5-15-procent-lonen-bedienden-stijgen-in-januari-met-4-35-procent~a16a6724/)
 
-**Signal éditorial :** publié depuis moins de 24 heures ; impact concret pour la population ; changement, alerte ou échéance.
+**Het Laatste Nieuws** · média d'information · article possiblement réservé aux abonnés · 23/12/2026 à 11:32 · score `17`
 
-> Extrait fourni par la source : Intradel doit revoir à la hausse les cotisations de ses communes affiliées. Confrontée à un déficit prévisionnel de 5,2 millions d’euros pour 2027, l’intercommunale a actualisé son plan stratégique afin de retrouver l’équilibre budgétaire. La situation financière d’Intradel est sous pression depuis plusieurs mois. L’intercommunale a entrepris différentes réorganisations, notamment au niveau des collectes de déchets. La fermeture du biocentre de Soumagne, contestée par plusieurs communes, s’inscrit également dans cette recherche d’économies. De nouvelles modalités d’accès aux recyparcs…
+**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
 
-### [Les Engagés ouverts à une modernisation de l'État, pas à une «aventure communautaire»](https://www.lecho.be/r/t/1/id/10710329)
+> Extrait fourni par la source : De inflatie in België is in december gestegen van 5,09 procent naar 5,15 procent. Daarmee is de spilindex overschreden, meldt het statistiekbureau Statbel. Op 1 januari zien meer dan 1 miljoen werknemers in de private sector automatisch hun loon stijgen door indexering, al verschilt het percentage van sector tot sector. De ambtenarenlonen en sociale uitkeringen zullen in maart 2027 met 2 procent stijgen.
 
-**L'Echo** · média d'information · article possiblement réservé aux abonnés · 22/12/2026 à 11:41 · score `14`
+### [Inflatie blijft maar stijgen: loon van half miljoen bedienden stijgt binnenkort fors](https://www.tijd.be/r/t/1/id/10710457)
 
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique.
+**De Tijd** · média d'information · article possiblement réservé aux abonnés · 23/12/2026 à 11:30 · score `17`
 
-> Extrait fourni par la source : Alors que MR et PS s’opposent à toute réforme de l'État, Les Engagés se disent ouverts à une modernisation de l'État, mais pas à «une grande aventure communautaire».
+**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
 
-### [Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html)
+> Extrait fourni par la source : De inflatie in ons land is verder gestegen en bedraagt voor de derde maand op rij meer dan 5 procent. Als gevolg daarvan zullen begin volgend jaar de lonen van veel werknemers stijgen, al verschilt het percentage van sector tot sector.
 
-**Banque centrale européenne** · source publique officielle · 21/12/2026 à 12:00 · score `14`
+### [Pas de miracle de Noël à la pompe…: le prix de l’essence repart à la hausse dès demain](https://www.sudinfo.be/id1244673/article/2026-12-23/pas-de-miracle-de-noel-la-pompe-le-prix-de-lessence-repart-la-hausse-des-demain)
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; publié depuis moins de 36 heures ; décision ou réforme publique.
+**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 23/12/2026 à 10:23 · score `17`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : Le SPF Économie annonce une hausse du prix maximal de l’essence dès jeudi en Belgique. Le litre de 95 (E10) atteindra 1,808 euro, celui de 98 (E5) 1,888 euro.
+
+### [Indexation des salaires: c’est officiel, voici de combien va augmenter votre salaire!](https://www.sudinfo.be/id1244704/article/2026-12-23/indexation-des-salaires-cest-officiel-voici-de-combien-va-augmenter-votre)
+
+**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 23/12/2026 à 11:43 · score `16`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; agenda institutionnel proche.
+
+> Extrait fourni par la source : Dès janvier 2027, plus de 520.000 employés belges de la commission paritaire 200 verront leur salaire augmenter de 4,35 %, selon le calcul définitif de SD Worx basé sur l’inflation de décembre.
+
+### [Remboursement commun d’impôt – Mention erronée d’une séparation de fait dans certains courriers](https://finances.belgium.be/fr/Actualites/remboursement-commun-d%E2%80%99imp%C3%B4t-%E2%80%93-mention-erron%C3%A9e-d%E2%80%99une-s%C3%A9paration-de-fait-dans-certains)
+
+**SPF Finances** · source publique officielle · 23/12/2026 à 00:00 · score `16`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; contenu de type actualités ; publié depuis moins de 24 heures ; impact concret pour la population.
+
+> Extrait fourni par la source : Vous avez reçu un courrier daté du 21 décembre 2026 concernant la répartition de votre remboursement commun d’impôt en raison d’une séparation de fait? A la suite d’un problème technique, nos applications ont identifié à tort certains contribuables mariés ou cohabitants légaux comme séparés de fait. Vous n’êtes pas séparés de fait? Vous pouvez ignorer ce courrier. Vous ne devez entreprendre aucune démarche, ni répondre à ce courrier, ni nous contacter. Votre remboursement commun d’impôt sera effectué comme prévu, fin février 2027. Nous vous prions de nous excuser pour la confusion occasionnée.
+
+### [Pénuries d’énergie en Iran: "La population est fatiguée, déprimée, prise entre le marteau et l’enclume"](https://www.rtbf.be/article/penuries-d-energie-en-iran-la-population-est-fatiguee-deprimee-prise-entre-le-marteau-et-l-enclume-11833892)
+
+**RTBF Info** · média d'information · 23/12/2026 à 06:30 · score `15`
+
+**Signal éditorial :** publié depuis moins de 12 heures ; décision ou réforme publique ; agenda institutionnel proche.
+
+> Extrait fourni par la source : "Sur décision du Conseil des ministres, et afin d’économiser l’énergie, l’ensemble des administrations et...
 
 ## Méthode et limites
 
