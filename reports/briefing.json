@@ -1,26 +1,189 @@
 {
   "schema_version": 1,
   "generator": "veille-redaction-belge/briefing-0.1.0",
-  "generated_at": "2026-12-23T12:06:47.979651Z",
+  "generated_at": "2026-12-24T12:16:10.675851Z",
   "summary": {
-    "collected_items": 3760,
+    "collected_items": 3426,
     "selected_items": 36,
-    "excluded_items": 5,
+    "excluded_items": 1,
     "excluded_by_rule": {
-      "acte administratif individuel sans effet collectif explicite": 2,
-      "actualité étrangère sans angle belge ou effet concret identifié": 1,
-      "agrégat institutionnel sans sujet unique": 2
+      "agrégat institutionnel sans sujet unique": 1
     },
     "minimum_score": 10,
     "minimum_score_by_source_class": {
       "news_media": 14
     },
     "by_section": {
-      "politics": 26,
-      "economy": 10
+      "politics": 24,
+      "economy": 10,
+      "justice": 2
     }
   },
   "items": [
+    {
+      "item_id": "88aca05b2219b68df50c9084",
+      "source_id": "rbdh",
+      "source_name": "Rassemblement bruxellois pour le droit à l'habitat",
+      "source_class": "civil_society",
+      "institution_level": "région",
+      "geography": "Bruxelles",
+      "official_status": "civil_society",
+      "access_model": "",
+      "endpoint_id": "rbdh_news",
+      "endpoint_label": "Actualités et actions",
+      "content_scope": "actualités|communiqués|logement|terrain",
+      "language": "fr|nl",
+      "title": "Analyse conventionnement",
+      "url": "https://rbdh-bbrow.be/10546-2/",
+      "summary": "LES ANALYSES DU RBDH Le gouvernement bruxellois veut étendre la prime Be Home aux bailleurs qui louent à des loyers inférieurs ou égaux à la référence. Cette prime unique, dotée de 5 millions d’euros, ne fera pourtant baisser le loyer d’aucun locataire. Quel est son véritable objectif? Prépare-t-elle une politique de conventionnement? Notre analyse décrypte la mesure, ses limites et les pistes du RBDH pour un logement réellement abordable. Lire l’analyse complète",
+      "published_at": "2026-12-24T10:07:01Z",
+      "retrieved_at": "2026-12-24T12:16:02.373343Z",
+      "categories": [
+        "Analyses",
+        "Etudes"
+      ],
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 26,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 12,
+      "matched_signals": [
+        "citizen_impact",
+        "evidence"
+      ],
+      "score_reasons": [
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type terrain",
+        "contenu de type communiqués",
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "chiffres, étude ou évaluation"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "255d0d56fb081f0196359043",
+      "source_id": "fps_finance",
+      "source_name": "SPF Finances",
+      "source_class": "public_body",
+      "institution_level": "fédéral",
+      "geography": "Belgique",
+      "official_status": "official_public",
+      "access_model": "",
+      "endpoint_id": "finance_rss",
+      "endpoint_label": "Flux des actualités",
+      "content_scope": "actualités|communiqués",
+      "language": "fr",
+      "title": "TVA - Modification des règles relatives à la restitution de la taxe à partir du 1er janvier 2027",
+      "url": "https://finances.belgium.be/fr/Actualites/modification-regles-restitution-tva-janvier-2027",
+      "summary": "À la suite de l’ arrêt Euler Hermes du 9 février 2023 (C-482/21) et de l’arrêt Mokoryte du 22 avril 2026 (T-233/25), une modification de l’ article 1 er de l’arrêté royal n° 4 du 29 décembre 1969, relatif aux restitutions en matière de taxe sur la valeur ajoutée (TVA), est prévue afin de mettre la réglementation belge en conformité avec la jurisprudence européenne. Modification à partir du 1 er janvier 2027 Cette modification, qui entrera en vigueur le 1 er janvier 2027, prévoit notamment la suppression de l’article 1 er, alinéa 3 de l’arrêté royal n° 4 précité. Cette disposition permettait…",
+      "published_at": "2026-12-23T23:00:00Z",
+      "retrieved_at": "2026-12-24T12:15:56.502852Z",
+      "categories": [],
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 25,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 6,
+      "matched_signals": [
+        "public_decision",
+        "citizen_impact",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type communiqués",
+        "contenu de type actualités",
+        "publié depuis moins de 24 heures",
+        "décision ou réforme publique",
+        "impact concret pour la population"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "24fef1ffc194717373215971",
+      "source_id": "mr_party",
+      "source_name": "Mouvement Réformateur",
+      "source_class": "political_party",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "political_actor",
+      "access_model": "",
+      "endpoint_id": "mr_party_rss",
+      "endpoint_label": "Flux des actualités",
+      "content_scope": "actualités|communiqués|réformes",
+      "language": "fr",
+      "title": "Wallonie: la fin du « on a toujours fait comme ça »",
+      "url": "https://www.mr.be/actu/actualites-2/wallonie-la-fin-du-on-a-toujours-fait-comme-ca-2501",
+      "summary": "Plus de 400 mesures pour réduire la paperasserie, réforme des APE pour mieux utiliser l’argent public, un budget voté sans nouvel impôt et avec des taxes réduites. En 2026, le MR a continué à démontre...",
+      "published_at": "2026-12-23T16:40:18Z",
+      "retrieved_at": "2026-12-24T12:16:10.367206Z",
+      "categories": [],
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 24,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 10,
+      "matched_signals": [
+        "public_decision",
+        "citizen_impact"
+      ],
+      "score_reasons": [
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type réformes",
+        "contenu de type communiqués",
+        "publié depuis moins de 24 heures",
+        "décision ou réforme publique",
+        "impact concret pour la population"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "7625f976cfe67fc6bbb26b72",
+      "source_id": "mr_party",
+      "source_name": "Mouvement Réformateur",
+      "source_class": "political_party",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "political_actor",
+      "access_model": "",
+      "endpoint_id": "mr_party_rss",
+      "endpoint_label": "Flux des actualités",
+      "content_scope": "actualités|communiqués|réformes",
+      "language": "fr",
+      "title": "2026: le MR avait promis de réformer. Il a réformé.",
+      "url": "https://www.mr.be/actu/actualites-2/2026-le-mr-avait-promis-de-reformer-il-a-reforme-2500",
+      "summary": "Réforme fiscale, extension des flexi-jobs, limitation du chômage dans le temps, relance du nucléaire: en 2026, les promesses du MR sont devenues des réformes concrètes. Et vous commencez à le voir su...",
+      "published_at": "2026-12-23T16:36:07Z",
+      "retrieved_at": "2026-12-24T12:16:10.367206Z",
+      "categories": [],
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 24,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 8,
+      "matched_signals": [
+        "public_decision",
+        "citizen_impact"
+      ],
+      "score_reasons": [
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type réformes",
+        "contenu de type communiqués",
+        "publié depuis moins de 24 heures",
+        "décision ou réforme publique",
+        "impact concret pour la population"
+      ],
+      "related_items": []
+    },
     {
       "item_id": "a52a1ccf1368a84fcd9233ec",
       "source_id": "mr_party",
@@ -41,9 +204,9 @@
       "retrieved_at": "2026-12-23T12:06:40.438535Z",
       "categories": [],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 27,
+      "score": 24,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 12,
@@ -55,11 +218,18 @@
         "producteur institutionnel ou collectif identifié",
         "contenu de type réformes",
         "contenu de type communiqués",
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "impact concret pour la population"
       ],
-      "related_items": []
+      "related_items": [
+        {
+          "source_id": "mr_party",
+          "source_name": "Mouvement Réformateur",
+          "title": "Nouvelle réforme de David Clarinval | Mise en place d'un crédit familial: cinq jours de congé supplémentaires pour les jeunes parents",
+          "url": "https://www.mr.be/actu/actualites-2/nouvelle-reforme-de-david-clarinval-mise-en-place-d-un-credit-familial-cinq-jours-de-conge-supplementaires-pour-les-jeunes-parents-2499"
+        }
+      ]
     },
     {
       "item_id": "73907d5288f1c11f4008b7d5",
@@ -78,12 +248,12 @@
       "url": "https://news.belgium.be/fr/accord-de-cooperation-relatif-aux-zones-de-soutien-en-cas-de-licenciement-collectif-de-grande",
       "summary": "Sur proposition du ministre des Finances Jan Jambon, le Conseil des ministres a marqué son accord sur un projet d’accord de coopération entre l’État fédéral et la Région de Bruxelles-Capitale concernant la mise en œuvre de l'article 16 de la loi du 15 mai 2014 portant exécution du pacte de compétitivité, d'emploi et de relance.",
       "published_at": "2026-12-23T08:11:38Z",
-      "retrieved_at": "2026-12-23T12:06:36.499530Z",
+      "retrieved_at": "2026-12-24T12:15:57.048864Z",
       "categories": [],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 26,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 23,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 10,
@@ -95,59 +265,12 @@
       "score_reasons": [
         "producteur institutionnel ou collectif identifié",
         "contenu de type communiqués",
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "impact concret pour la population",
         "agenda institutionnel proche"
       ],
       "related_items": []
-    },
-    {
-      "item_id": "e73f17ef310b89437827c63d",
-      "source_id": "cwape",
-      "source_name": "Commission wallonne pour l'Énergie",
-      "source_class": "regulator",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "official_public",
-      "access_model": "",
-      "endpoint_id": "cwape_rss",
-      "endpoint_label": "Flux des documents récents",
-      "content_scope": "décisions|avis|publications",
-      "language": "fr",
-      "title": "PPAGC SRL: maintien de licence de fourniture d'électricité limitée à des clients déterminés / Aufrechterhaltung von einer auf bestimmte Kunden beschränkten Stromversorgungslizenz",
-      "url": "https://www.cwape.be/documents-recents/ppagc-srl-maintien-de-licence-de-fourniture-delectricite-limitee-des-clients",
-      "summary": "PPAGC SRL: maintien de licence de fourniture d'électricité limitée à des clients déterminés / Aufrechterhaltung von einer auf bestimmte Kunden beschränkten Stromversorgungslizenz Valerie 22-12-2026 PPAGC SRL: maintien de licence de fourniture d'électricité limitée à des clients déterminés / Aufrechterhaltung von einer auf bestimmte Kunden beschränkten Stromversorgungslizenz 22-12-2026 À la suite d'une modification du siège social de la société PPAGC SRL, après analyse du dossier, la CWaPE a décidé le 26 novembre 2026 le maintien de la licence de fourniture d'électricité limitée à des clients…",
-      "published_at": "2026-12-22T09:49:11Z",
-      "retrieved_at": "2026-12-23T12:06:39.118289Z",
-      "categories": [],
-      "first_seen_at": "2026-12-22T12:31:34.964030Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 26,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "evidence"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type décisions",
-        "contenu de type avis",
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "chiffres, étude ou évaluation"
-      ],
-      "related_items": [
-        {
-          "source_id": "cwape",
-          "source_name": "Commission wallonne pour l'Énergie",
-          "title": "GES INVEST SRL: maintien de licence de fourniture d'électricité limitée à des clients déterminés / Aufrechterhaltung von einer auf bestimmte Kunden beschränkten Stromversorgungslizenz",
-          "url": "https://www.cwape.be/documents-recents/ges-invest-srl-maintien-de-licence-de-fourniture-delectricite-limitee-des-clients"
-        }
-      ]
     },
     {
       "item_id": "c073d0e4826f4853c21d424b",
@@ -166,12 +289,12 @@
       "url": "https://news.belgium.be/fr/modifications-relatives-aux-champ-dapplication-des-flexi-jobs",
       "summary": "Sur proposition du ministre de l’Emploi David Clarinval et du ministre des Affaires sociales Frank Vandenbroucke, le Conseil des ministres a approuvé un projet d’arrêté royal prévoyant deux exclusions dans le champs d’application des flexi-jobs.",
       "published_at": "2026-12-23T08:11:38Z",
-      "retrieved_at": "2026-12-23T12:06:36.499530Z",
+      "retrieved_at": "2026-12-24T12:15:57.048864Z",
       "categories": [],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 25,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 22,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 6,
@@ -183,7 +306,7 @@
       "score_reasons": [
         "producteur institutionnel ou collectif identifié",
         "contenu de type communiqués",
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "impact concret pour la population",
         "agenda institutionnel proche"
@@ -191,40 +314,155 @@
       "related_items": []
     },
     {
-      "item_id": "a1d961b2e0400daae3c7ae5b",
-      "source_id": "cwape",
-      "source_name": "Commission wallonne pour l'Énergie",
-      "source_class": "regulator",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "official_public",
-      "access_model": "",
-      "endpoint_id": "cwape_rss",
-      "endpoint_label": "Flux des documents récents",
-      "content_scope": "décisions|avis|publications",
+      "item_id": "0bd0c880808287628ce5798b",
+      "source_id": "le_soir",
+      "source_name": "Le Soir",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "le_soir_rss",
+      "endpoint_label": "Flux principal",
+      "content_scope": "actualités|presse|Belgique",
       "language": "fr",
-      "title": "YUSO BV: maintien des licences générales de fourniture d’électricité / Aufrechterhaltung von allgemeinen Stromversorgungslizenzen",
-      "url": "https://www.cwape.be/documents-recents/yuso-bv-maintien-des-licences-generales-de-fourniture-delectricite",
-      "summary": "YUSO BV: maintien des licences générales de fourniture d’électricité / Aufrechterhaltung von allgemeinen Stromversorgungslizenzen Valerie 22-12-2026 YUSO BV: maintien des licences générales de fourniture d’électricité / Aufrechterhaltung von allgemeinen Stromversorgungslizenzen 22-12-2026 Suite au changement du Conseil d'administration de la société YUSO BV, la CWaPE a décidé le 10 décembre 2026 le maintien de la licence de fourniture d’électricité. Voir la Liste des fournisseurs d'électricité et/ou de gaz en Région wallonne Nach der Änderung des Verwaltungsrats der Gesellschaft YUSO BV,…",
-      "published_at": "2026-12-22T11:09:20Z",
-      "retrieved_at": "2026-12-23T12:06:39.118289Z",
-      "categories": [],
-      "first_seen_at": "2026-12-22T12:31:34.964030Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 22,
+      "title": "La CSC critique le projet de réforme du logement social en Wallonie portée par Cécile Neven (MR)",
+      "url": "https://www.lesoir.be/790174/article/2026-12-24/la-csc-critique-le-projet-de-reforme-du-logement-social-en-wallonie-portee-par",
+      "summary": "La CSC wallonne a critiqué jeudi le projet de réforme du logement social porté par la ministre Cécile Neven, en Wallonie, et rejette notamment l’idée de conditionner l’accès au logement public à l’emploi.",
+      "published_at": "2026-12-24T11:49:20Z",
+      "retrieved_at": "2026-12-24T12:16:01.649638Z",
+      "categories": [
+        "Politique"
+      ],
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 20,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
-      "section_strength": 4,
+      "section_strength": 8,
       "matched_signals": [
-        "public_decision"
+        "public_decision",
+        "citizen_impact"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique",
+        "impact concret pour la population"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "63b461d2ff68ce376d3d41de",
+      "source_id": "fps_finance",
+      "source_name": "SPF Finances",
+      "source_class": "public_body",
+      "institution_level": "fédéral",
+      "geography": "Belgique",
+      "official_status": "official_public",
+      "access_model": "",
+      "endpoint_id": "finance_rss",
+      "endpoint_label": "Flux des actualités",
+      "content_scope": "actualités|communiqués",
+      "language": "fr",
+      "title": "Nouveautés fiscales à partir du 1er janvier 2027",
+      "url": "https://finances.belgium.be/fr/Actualites/nouveaut%C3%A9s-fiscales-%C3%A0-partir-du-1er-janvier-2027",
+      "summary": "Plusieurs changements fiscaux entrent en vigueur en 2027. Ils concernent l'impôt des personnes physiques, la fiscalité automobile, la TVA et certaines obligations administratives des professionnels. Voici les principales nouveautés à retenir: Fiscalité automobile: la déductibilité des frais professionnels liés à certains véhicules évolue, notamment pour les véhicules zéro émission. Pensions et revenus complémentaires: de nouvelles dispositions concernent les pensionnés qui poursuivent une activité professionnelle dans le secteur des soins. Pensions alimentaires: modification du pourcentage…",
+      "published_at": "2026-12-23T23:00:00Z",
+      "retrieved_at": "2026-12-24T12:15:56.502852Z",
+      "categories": [],
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 20,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 8,
+      "matched_signals": [
+        "citizen_impact",
+        "change_alert"
       ],
       "score_reasons": [
         "producteur institutionnel ou collectif identifié",
-        "contenu de type décisions",
-        "contenu de type avis",
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique"
+        "contenu de type communiqués",
+        "contenu de type actualités",
+        "publié depuis moins de 24 heures",
+        "impact concret pour la population",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "ca006e2ba141a675f46cfb3c",
+      "source_id": "hln",
+      "source_name": "Het Laatste Nieuws",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "hln_rss",
+      "endpoint_label": "Nieuwsfeed",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "nl",
+      "title": "Rechter verbiedt Meta-bril in Nederland na zorgen over privacy",
+      "url": "https://www.hln.be/buitenland/rechter-verbiedt-meta-bril-in-nederland-na-zorgen-over-privacy~a4325e1c/",
+      "summary": "Meta, het moederbedrijf van onder andere Facebook en Instagram, mag zijn camerabril in Nederland niet langer verkopen. Dat heeft de rechtbank in Amsterdam beslist. Volgens de rechter is het met de bril te gemakkelijk om de privacy van mensen te schenden.",
+      "published_at": "2026-12-24T11:59:00Z",
+      "retrieved_at": "2026-12-24T12:16:02.175439Z",
+      "categories": [],
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 18,
+      "section_id": "justice",
+      "section_label": "Justice, droits et contrôle",
+      "section_strength": 2,
+      "matched_signals": [
+        "public_decision",
+        "accountability"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique",
+        "contrôle, droits ou responsabilité publique"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "a48dee8aaf58a1d9dec9fde5",
+      "source_id": "vrt_nws",
+      "source_name": "VRT NWS",
+      "source_class": "news_media",
+      "institution_level": "communauté",
+      "geography": "Flandre|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "open",
+      "endpoint_id": "vrt_nws_rss",
+      "endpoint_label": "Flux VRT NWS",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "nl",
+      "title": "Rechter in Nederland verbiedt de verkoop van camerabril van Meta: privacy wordt te gemakkelijk geschonden",
+      "url": "https://vrtnws.be/p.Yb5vA1wj4",
+      "summary": "In Nederland wordt het verboden om de camerabril van Meta te verkopen. Dat heeft de rechtbank van Amsterdam beslist. Volgens de rechter is het met de bril te gemakkelijk om de privacy van mensen te schenden.",
+      "published_at": "2026-12-24T11:20:00Z",
+      "retrieved_at": "2026-12-24T12:16:02.957192Z",
+      "categories": [],
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 18,
+      "section_id": "justice",
+      "section_label": "Justice, droits et contrôle",
+      "section_strength": 2,
+      "matched_signals": [
+        "public_decision",
+        "accountability"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique",
+        "contrôle, droits ou responsabilité publique"
       ],
       "related_items": []
     },
@@ -250,9 +488,9 @@
         "Belgique"
       ],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 21,
+      "score": 18,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 4,
@@ -262,7 +500,7 @@
         "agenda"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "contrôle, droits ou responsabilité publique",
         "agenda institutionnel proche"
@@ -291,9 +529,9 @@
         "Economie"
       ],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 21,
+      "score": 18,
       "section_id": "economy",
       "section_label": "Économie, emploi et consommateurs",
       "section_strength": 6,
@@ -303,7 +541,7 @@
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population",
         "chiffres, étude ou évaluation",
         "changement, alerte ou échéance"
@@ -340,12 +578,12 @@
       "url": "https://news.belgium.be/fr/prolongation-des-contrats-de-bail-d-immeubles-situes-liege-et-bruxelles",
       "summary": "Sur proposition de la ministre chargée de la Gestion immobilière de l'État Vanessa Matz, le Conseil des ministres a marqué son accord sur la prolongation de trois contrats de bail pour des locaux situés dans des bâtiments à Liège et à Bruxelles.",
       "published_at": "2026-12-23T08:11:38Z",
-      "retrieved_at": "2026-12-23T12:06:36.499530Z",
+      "retrieved_at": "2026-12-24T12:15:57.048864Z",
       "categories": [],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 21,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 18,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 8,
@@ -356,7 +594,7 @@
       "score_reasons": [
         "producteur institutionnel ou collectif identifié",
         "contenu de type communiqués",
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "agenda institutionnel proche"
       ],
@@ -384,9 +622,9 @@
         "Binnenland"
       ],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 20,
+      "score": 17,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 6,
@@ -396,48 +634,10 @@
         "agenda"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "changement, alerte ou échéance",
         "agenda institutionnel proche"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "7f7f52ddbef5dc6c6094b344",
-      "source_id": "mr_party",
-      "source_name": "Mouvement Réformateur",
-      "source_class": "political_party",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "political_actor",
-      "access_model": "",
-      "endpoint_id": "mr_party_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|communiqués|réformes",
-      "language": "fr",
-      "title": "Promesses tenues: nouvelle avancée dans la réduction des cotisations sociales",
-      "url": "https://www.mr.be/actu/actualites-2/promesses-tenues-nouvelle-avancée-dans-la-réduction-des-cotisations-sociales-2498",
-      "summary": "David Clarinval donne un coup de pouce supplémentaire en faveur de la compétitivité des entreprises. Sur proposition du Vice-Premier ministre et ministre de l'Emploi, de l'Économie et de l'Agriculture...",
-      "published_at": "2026-12-23T10:24:10Z",
-      "retrieved_at": "2026-12-23T12:06:40.438535Z",
-      "categories": [],
-      "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 20,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 8,
-      "matched_signals": [
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type communiqués",
-        "publié depuis moins de 6 heures",
-        "impact concret pour la population"
       ],
       "related_items": []
     },
@@ -458,12 +658,12 @@
       "url": "https://nieuws.gezinsbond.be/gezinsbond-tevreden-dat-beloofde-extra-week-geboorteverlof-werd-goedgekeurd-door-ministerraad",
       "summary": "",
       "published_at": "2026-12-23T09:59:00Z",
-      "retrieved_at": "2026-12-23T12:06:42.337316Z",
+      "retrieved_at": "2026-12-24T12:16:01.254639Z",
       "categories": [],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 20,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 17,
       "section_id": "economy",
       "section_label": "Économie, emploi et consommateurs",
       "section_strength": 6,
@@ -474,7 +674,7 @@
       "score_reasons": [
         "producteur institutionnel ou collectif identifié",
         "contenu de type communiqués",
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "agenda institutionnel proche"
       ],
@@ -502,9 +702,9 @@
         "Binnenland"
       ],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 20,
+      "score": 17,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 6,
@@ -514,7 +714,7 @@
         "agenda"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "changement, alerte ou échéance",
         "agenda institutionnel proche"
@@ -529,55 +729,158 @@
       ]
     },
     {
-      "item_id": "91d927fa3779323ea7bfae79",
-      "source_id": "cwape",
-      "source_name": "Commission wallonne pour l'Énergie",
-      "source_class": "regulator",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "official_public",
-      "access_model": "",
-      "endpoint_id": "cwape_rss",
-      "endpoint_label": "Flux des documents récents",
-      "content_scope": "décisions|avis|publications",
-      "language": "fr",
-      "title": "JOULZ SUN4BUSINESS 4 NV (anciennement / früher ENGIE SUN4BUSINESS 4 SA) SRL: maintien de la licence générale de fourniture d'électricité / Aufrechterhaltung von der allgemeinen Stromversorgungslizenz",
-      "url": "https://www.cwape.be/documents-recents/joulz-sun4business-4-nv-anciennement-fruher-engie-sun4business-4-sa-srl-maintien",
-      "summary": "JOULZ SUN4BUSINESS 4 NV (anciennement / früher ENGIE SUN4BUSINESS 4 SA) SRL: maintien de la licence générale de fourniture d'électricité / Aufrechterhaltung von der allgemeinen Stromversorgungslizenz Valerie 22-12-2026 JOULZ SUN4BUSINESS 4 NV (anciennement / früher ENGIE SUN4BUSINESS 4 SA) SRL: maintien de la licence générale de fourniture d'électricité / Aufrechterhaltung von der allgemeinen Stromversorgungslizenz 22-12-2026 Suite au changement de dénomination de la société ENGIE SUN4BUSINESS 4 SA devenue JOULZ SUN4BUSINESS 4 NV, à la demande du fournisseur et après analyse du dossier, la…",
-      "published_at": "2026-12-22T10:35:56Z",
-      "retrieved_at": "2026-12-23T12:06:39.118289Z",
+      "item_id": "579742ade11b7d885a71bac1",
+      "source_id": "hln",
+      "source_name": "Het Laatste Nieuws",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "hln_rss",
+      "endpoint_label": "Nieuwsfeed",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "nl",
+      "title": "Marjan en Mattias vonden elkaar in ‘Blind Getrouwd’: “Mensen vertellen ons: ‘Dankzij jullie besef ik dat het kán’”",
+      "url": "https://www.hln.be/binnenland/marjan-en-mattias-vonden-elkaar-in-blind-getrouwd-mensen-vertellen-ons-dankzij-jullie-besef-ik-dat-het-kan~af0314b4/",
+      "summary": "Slechts één koppel hield z’n ringen aan en daarmee deed ‘Blind Getrouwd’ het in 2026 even goed als vorige jaren. Of even slecht, zo u wil, maar dat zal Marjan en Mattias geen zorg wezen, want zij staan aan de zonnige kant van de statistiek, goed voor een 47ste plaats in onze rangschikking van Belg van het Jaar. Maar hoe zit het met die vaste stek samen? “De immomarkt, het is een verschrikking.”",
+      "published_at": "2026-12-24T10:30:08Z",
+      "retrieved_at": "2026-12-24T12:16:02.175439Z",
       "categories": [],
-      "first_seen_at": "2026-12-22T12:31:34.964030Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 20,
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 16,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
-      "section_strength": 4,
+      "section_strength": 2,
       "matched_signals": [
+        "citizen_impact",
         "evidence"
       ],
       "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type décisions",
-        "contenu de type avis",
-        "publié depuis moins de 36 heures",
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
         "chiffres, étude ou évaluation"
       ],
-      "related_items": [
-        {
-          "source_id": "cwape",
-          "source_name": "Commission wallonne pour l'Énergie",
-          "title": "JOULZ SUN4BUSINESS 3 NV (anciennement / früher ENGIE SUN4BUSINESS 3 SA) SRL: maintien de la licence générale de fourniture d'électricité / Aufrechterhaltung von der allgemeinen Stromversorgungslizenz",
-          "url": "https://www.cwape.be/documents-recents/joulz-sun4business-3-nv-anciennement-fruher-engie-sun4business-3-sa-srl-maintien"
-        },
-        {
-          "source_id": "cwape",
-          "source_name": "Commission wallonne pour l'Énergie",
-          "title": "JOULZ SUN4BUSINESS 1 NV (anciennement / früher ENGIE SUN4BUSINESS 1 SA) SRL: maintien de la licence générale de fourniture d'électricité / Aufrechterhaltung von der allgemeinen Stromversorgungslizenz",
-          "url": "https://www.cwape.be/documents-recents/joulz-sun4business-1-nv-anciennement-fruher-engie-sun4business-1-sa-srl-maintien"
-        }
-      ]
+      "related_items": []
+    },
+    {
+      "item_id": "28efc3ddce04ebc7ecad1644",
+      "source_id": "sudinfo",
+      "source_name": "Sudinfo",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "sudinfo_rss",
+      "endpoint_label": "Flux principal",
+      "content_scope": "actualités|presse|terrain",
+      "language": "fr",
+      "title": "Le prix de cette VE baisse de 1.000 € par jour (et c’est fait exprès)",
+      "url": "https://www.sudinfo.be/id1244991/article/2026-12-24/le-prix-de-cette-ve-baisse-de-1000-eu-par-jour-et-cest-fait-expres",
+      "summary": "Nous avons déjà parlé ici de la SC01, petite sportive électrique « à la Lotus Elise ». Les premiers exemplaires sont en vente, mais ne vous précipitez pas. Attention, n’attendez pas trop non plus.",
+      "published_at": "2026-12-24T08:35:43Z",
+      "retrieved_at": "2026-12-24T12:16:02.668210Z",
+      "categories": [
+        "Auto-moto"
+      ],
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 16,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 2,
+      "matched_signals": [
+        "citizen_impact",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "7e1b0c3d3bfc554528a845c1",
+      "source_id": "lavenir",
+      "source_name": "L'Avenir",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "lavenir_rss",
+      "endpoint_label": "Flux Belgique",
+      "content_scope": "actualités|presse|Belgique|terrain",
+      "language": "fr",
+      "title": "Le mazout de chauffage baisse en Belgique le jour de Noël, les prix à la pompe restent stables (infographies)",
+      "url": "https://www.lavenir.net/actu/conso/2026/12/24/le-mazout-de-chauffage-baisse-en-belgique-le-jour-de-noel-les-prix-a-la-pompe-restent-stables-infographies-YI566VMQDZDNPBFOZDUM3TJYNY/",
+      "summary": "Cadeau de Noël sous le sapin: le prix du mazout baisse en Belgique ce vendredi 25 décembre 2026. Le carburant à la pompe reste stable. Voici les nouveaux tarifs....",
+      "published_at": "2026-12-24T08:11:24Z",
+      "retrieved_at": "2026-12-24T12:16:03.424893Z",
+      "categories": [
+        "Conso"
+      ],
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 16,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 2,
+      "matched_signals": [
+        "citizen_impact",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "3eefc1a37d1a5a60c53cee6e",
+      "source_id": "lavenir",
+      "source_name": "L'Avenir",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "lavenir_rss",
+      "endpoint_label": "Flux Belgique",
+      "content_scope": "actualités|presse|Belgique|terrain",
+      "language": "fr",
+      "title": "Deux Belges sur trois sont favorables à une augmentation des impôts sur les grandes fortunes: une diminution par rapport à 2014",
+      "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/23/deux-belges-sur-trois-sont-favorables-a-une-augmentation-des-impots-sur-les-grandes-fortunes-une-diminution-par-rapport-a-2014-AX7GWIRUERCMXOQOKU6EDCRGKA/",
+      "summary": "Deux Belges sur trois (67 %) estiment que les grandes fortunes devraient être davantage taxées. Seuls 10 % ne sont pas d’accord. C’est ce qui ressort d’une nouvelle analyse de la KU Leuven....",
+      "published_at": "2026-12-23T19:26:12Z",
+      "retrieved_at": "2026-12-24T12:16:03.424893Z",
+      "categories": [
+        "Politique"
+      ],
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 16,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 6,
+      "matched_signals": [
+        "public_decision",
+        "evidence"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 24 heures",
+        "décision ou réforme publique",
+        "chiffres, étude ou évaluation"
+      ],
+      "related_items": []
     },
     {
       "item_id": "f2469dee61ee2d4394837c1b",
@@ -596,14 +899,14 @@
       "url": "https://www.lavenir.net/actu/belgique/2026/12/23/cyberattaque-chez-bpost-impactant-les-donnees-de-300000-personnes-la-ministre-matz-demande-des-explications-WEYVLK6LW5GTLAKSVUEAXZZY7Q/",
       "summary": "La ministre des Entreprises publiques et de la Protection de la vie privée Vanessa Matz a décidé d'interpeller la direction de bpost à la suite de la cyberattaque dont l'entreprise a été victime et du vol de données personnelles de près de 300.000 personnes et d'environ 100.000 coordonnées professionnelles....",
       "published_at": "2026-12-23T11:53:46Z",
-      "retrieved_at": "2026-12-23T12:06:44.652951Z",
+      "retrieved_at": "2026-12-24T12:16:03.424893Z",
       "categories": [
         "Belgique"
       ],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 19,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 16,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 4,
@@ -612,7 +915,7 @@
         "accountability"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "contrôle, droits ou responsabilité publique"
       ],
@@ -640,9 +943,9 @@
         "Economie & Politique"
       ],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 19,
+      "score": 16,
       "section_id": "economy",
       "section_label": "Économie, emploi et consommateurs",
       "section_strength": 14,
@@ -651,7 +954,7 @@
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population",
         "changement, alerte ou échéance"
       ],
@@ -677,9 +980,9 @@
       "retrieved_at": "2026-12-23T12:06:44.738648Z",
       "categories": [],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 19,
+      "score": 16,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 0,
@@ -689,7 +992,7 @@
         "agenda"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "changement, alerte ou échéance",
         "agenda institutionnel proche"
@@ -697,28 +1000,30 @@
       "related_items": []
     },
     {
-      "item_id": "7a283def73d493b617a9ab0e",
-      "source_id": "ps_party",
-      "source_name": "Parti Socialiste",
-      "source_class": "political_party",
+      "item_id": "b1cac828852fc56ea5e38e72",
+      "source_id": "le_soir",
+      "source_name": "Le Soir",
+      "source_class": "news_media",
       "institution_level": "national",
       "geography": "Belgique",
-      "official_status": "political_actor",
-      "access_model": "",
-      "endpoint_id": "ps_party_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|communiqués|réformes",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "le_soir_rss",
+      "endpoint_label": "Flux principal",
+      "content_scope": "actualités|presse|Belgique",
       "language": "fr",
-      "title": "APE: MR/Engagés votent le plus grand plan de licenciements que la Wallonie ait connu",
-      "url": "http://www.ps.be/mr-et-engages-11000-emplois-ape-menaces",
-      "summary": "11 000 emplois de proximité menacés. C’est fait, le MR et Les Engagés ont voté le décret qui supprime le dispositif des APE.",
-      "published_at": "2026-12-22T14:30:00Z",
-      "retrieved_at": "2026-12-23T12:06:38.881416Z",
-      "categories": [],
-      "first_seen_at": "2026-12-23T12:06:47.458346Z",
+      "title": "Pour Noël, Philippe administre une correction royale aux politiques",
+      "url": "https://www.lesoir.be/790176/article/2026-12-24/pour-noel-philippe-administre-une-correction-royale-aux-politiques",
+      "summary": "Dans son allocution de Noël, Philippe fait la leçon à son gouvernement qui n’a pu se mettre d’accord sur un budget et a chuté.",
+      "published_at": "2026-12-24T12:01:06Z",
+      "retrieved_at": "2026-12-24T12:16:01.649638Z",
+      "categories": [
+        "Politique"
+      ],
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
       "observation_status": "new",
       "seen_count": 1,
-      "score": 19,
+      "score": 15,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 8,
@@ -726,104 +1031,163 @@
         "public_decision"
       ],
       "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type communiqués",
-        "publié depuis moins de 24 heures",
+        "publié depuis moins de 6 heures",
         "décision ou réforme publique"
       ],
       "related_items": []
     },
     {
-      "item_id": "cfce37b68cdf3988251886f6",
-      "source_id": "mr_party",
-      "source_name": "Mouvement Réformateur",
-      "source_class": "political_party",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "political_actor",
-      "access_model": "",
-      "endpoint_id": "mr_party_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|communiqués|réformes",
-      "language": "fr",
-      "title": "Réformer l’école tout en protégeant l’emploi des enseignants",
-      "url": "https://www.mr.be/actu/actualites-2/réformer-l-école-tout-en-protégeant-l-emploi-des-enseignants-2497",
-      "summary": "Faire évoluer notre enseignement pour mieux préparer les élèves aux défis de demain, tout en préservant l’emploi et l’expérience des enseignants. C’est le double engagement de la ministre de l’Éducati...",
-      "published_at": "2026-12-22T11:15:22Z",
-      "retrieved_at": "2026-12-22T12:31:27.687582Z",
-      "categories": [],
-      "first_seen_at": "2026-12-22T12:31:34.964030Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 18,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 12,
-      "matched_signals": [
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type communiqués",
-        "publié depuis moins de 36 heures",
-        "impact concret pour la population"
-      ],
-      "related_items": [
-        {
-          "source_id": "mr_party",
-          "source_name": "Mouvement Réformateur",
-          "title": "Réformer l’école tout en protégeant l’emploi des enseignants",
-          "url": "https://www.mr.be/actu/actualites-2/reformer-l-ecole-tout-en-protegeant-l-emploi-des-enseignants-2497"
-        }
-      ]
-    },
-    {
-      "item_id": "12530d60415a52d92f6aecdd",
-      "source_id": "dhnet",
-      "source_name": "DH Les Sports+",
+      "item_id": "427153c12d6c24802eabe475",
+      "source_id": "la_libre",
+      "source_name": "La Libre Belgique",
       "source_class": "news_media",
       "institution_level": "national",
       "geography": "Belgique",
       "official_status": "editorial_media",
       "access_model": "mixed_paywall",
-      "endpoint_id": "dhnet_rss",
-      "endpoint_label": "Flux actualités",
+      "endpoint_id": "la_libre_rss",
+      "endpoint_label": "Flux Belgique",
       "content_scope": "actualités|presse|Belgique",
       "language": "fr",
-      "title": "Les salaires des travailleurs du privé augmenteront de 4,35 % en janvier 2027, une hausse rarement vue depuis 17 ans",
-      "url": "https://www.dhnet.be/actu/economie/2026/12/23/les-salaires-des-travailleurs-du-prive-augmenteront-de-435-en-janvier-2027-une-hausse-rarement-vue-depuis-17-ans-MMSSZTB3N5E23A5QWLR6YTVDLE/",
-      "summary": "Excellente nouvelle pour plus d’un demi-million d'employés du secteur privé: leur salaire va augmenter de plus de 4 % dès le mois prochain. Qui est réellement concerné? On fait le point....",
-      "published_at": "2026-12-23T11:43:10Z",
-      "retrieved_at": "2026-12-23T12:06:43.863483Z",
+      "title": "Un nouveau crédit familial de cinq jours de congé va être mis en place en Belgique",
+      "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/23/un-nouveau-credit-familial-de-cinq-jours-de-conge-va-etre-mis-en-place-en-belgique-AXP3LFGSF5DX5AYU6ZMX5NZOA4/",
+      "summary": "Cinq jours de congé supplémentaires pour chaque naissance: c’est la nouvelle mesure annoncée par le ministre de l’Emploi, David Clarinval....",
+      "published_at": "2026-12-23T14:49:02Z",
+      "retrieved_at": "2026-12-24T12:16:01.878741Z",
       "categories": [
-        "Economie"
+        "Politique belge"
       ],
-      "first_seen_at": "2026-12-23T12:06:47.458346Z",
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
       "observation_status": "new",
       "seen_count": 1,
-      "score": 17,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 6,
+      "score": 15,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 4,
       "matched_signals": [
         "citizen_impact",
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 24 heures",
         "impact concret pour la population",
         "changement, alerte ou échéance"
       ],
-      "related_items": [
-        {
-          "source_id": "lavenir",
-          "source_name": "L'Avenir",
-          "title": "Les salaires des travailleurs du privé augmenteront de 4,35 % en janvier 2027, une hausse rarement vue depuis 17 ans",
-          "url": "https://www.lavenir.net/actu/societe/2026/12/23/les-salaires-des-travailleurs-du-prive-augmenteront-de-435-en-janvier-2027-une-hausse-rarement-vue-depuis-17-ans-ZR3BWK36M5HYPMPWY3GGWVJYAI/"
-        }
-      ]
+      "related_items": []
+    },
+    {
+      "item_id": "79229b6924c6e41907de1e79",
+      "source_id": "qu4tre",
+      "source_name": "Qu4tre",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie",
+      "official_status": "editorial_media",
+      "access_model": "open",
+      "endpoint_id": "qu4tre_rss",
+      "endpoint_label": "Flux des actualités",
+      "content_scope": "actualités|presse|terrain|politique|économie",
+      "language": "fr",
+      "title": "Remplacer un commerce par du logement pour redynamiser la ville",
+      "url": "https://www.qu4tre.be/infos/economie/remplacer-un-commerce-par-du-logement-pour-redynamiser-la-ville/2018248",
+      "summary": "A Liège, au centre-ville, une propriétaire privée a transformé un rez-de-chaussée commercial en 2 appartements. Alors que les surfaces commerciales vides sont très nombreuses, cela peut aider à rendre la ville plus attractive. C’est un phénomène visible dans tous les centres urbains: les locaux commerciaux vides sont très nombreux. Selon le SEGEFA (Service d’étude en géographie économique fondamentale et appliquée de l’ULiège), la Région wallonne compte 800 000 mètres carrés de cellules commerciales inoccupées. Pour la plupart des surfaces concernées, il faudra envisager d’autres types…",
+      "published_at": "2026-12-23T12:55:00Z",
+      "retrieved_at": "2026-12-24T12:16:04.504408Z",
+      "categories": [
+        "Economie"
+      ],
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 15,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 6,
+      "matched_signals": [
+        "citizen_impact",
+        "evidence"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 24 heures",
+        "impact concret pour la population",
+        "chiffres, étude ou évaluation"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "9b71236ac59d1b6b0a3034e0",
+      "source_id": "rtbf_info",
+      "source_name": "RTBF Info",
+      "source_class": "news_media",
+      "institution_level": "communauté",
+      "geography": "Wallonie|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "open",
+      "endpoint_id": "rtbf_info_rss",
+      "endpoint_label": "Flux RTBF Info",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "fr",
+      "title": "Expérimentation animale en Belgique: la tendance est à la baisse",
+      "url": "https://www.rtbf.be/article/experimentation-animale-en-belgique-la-tendance-est-a-la-baisse-11827081",
+      "summary": "Le Département du Bien-être animal du Service Public de Wallonie a publié son rapport annuel concernant les statistiques...",
+      "published_at": "2026-12-24T06:01:39Z",
+      "retrieved_at": "2026-12-24T12:16:03.436289Z",
+      "categories": [],
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 14,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 2,
+      "matched_signals": [
+        "evidence",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 12 heures",
+        "chiffres, étude ou évaluation",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "d7118d43664cf14f42285e79",
+      "source_id": "fps_finance",
+      "source_name": "SPF Finances",
+      "source_class": "public_body",
+      "institution_level": "fédéral",
+      "geography": "Belgique",
+      "official_status": "official_public",
+      "access_model": "",
+      "endpoint_id": "finance_rss",
+      "endpoint_label": "Flux des actualités",
+      "content_scope": "actualités|communiqués",
+      "language": "fr",
+      "title": "Déforestation (EUDR): déclaration des marchandises placées sous un régime hors du champ d'application",
+      "url": "https://finances.belgium.be/fr/Actualites/deforestation-eudr-declaration-des-marchandises-placees-sous-un-regime-hors-du-champ",
+      "summary": "À partir du 30/12/2026, de nouvelles obligations s'appliquent à l'importation et à l'exportation des produits relevant du règlement européen sur la déforestation (EUDR). Vous trouverez plus d'informations dans cette communication précédente. Vous placez ces marchandises sous un autre régime, par exemple l'entrepôt douanier (71) ou la réexportation (31)? Mentionnez alors dans votre déclaration la référence additionnelle 5700 dans l'élément de données 12 04 002 000. Un code de certificat EUDR (Cxxx ou Yxxx) n'est alors pas nécessaire. Le code 5700 ne peut pas être utilisé lors de la mise en…",
+      "published_at": "2026-12-24T00:00:00Z",
+      "retrieved_at": "2026-12-24T12:15:56.502852Z",
+      "categories": [],
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 14,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 4,
+      "matched_signals": [
+        "change_alert"
+      ],
+      "score_reasons": [
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type communiqués",
+        "contenu de type actualités",
+        "publié depuis moins de 24 heures",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
     },
     {
       "item_id": "78ec7dece7942930fd478cf3",
@@ -845,9 +1209,9 @@
       "retrieved_at": "2026-12-23T12:06:43.425905Z",
       "categories": [],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 17,
+      "score": 14,
       "section_id": "economy",
       "section_label": "Économie, emploi et consommateurs",
       "section_strength": 4,
@@ -856,7 +1220,7 @@
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population",
         "changement, alerte ou échéance"
       ],
@@ -884,9 +1248,9 @@
         "Netto"
       ],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 17,
+      "score": 14,
       "section_id": "economy",
       "section_label": "Économie, emploi et consommateurs",
       "section_strength": 6,
@@ -895,7 +1259,7 @@
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population",
         "changement, alerte ou échéance"
       ],
@@ -923,9 +1287,9 @@
         "Conso"
       ],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 17,
+      "score": 14,
       "section_id": "economy",
       "section_label": "Économie, emploi et consommateurs",
       "section_strength": 6,
@@ -934,442 +1298,9 @@
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population",
         "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "24848cf1b15f57fab49eda3e",
-      "source_id": "la_libre",
-      "source_name": "La Libre Belgique",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "la_libre_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Le ministre de l'Emploi David Clarinval annonce une nouvelle réduction des cotisations patronales",
-      "url": "https://www.lalibre.be/economie/conjoncture/2026/12/22/le-ministre-de-lemploi-david-clarinval-annonce-une-nouvelle-reduction-des-cotisations-patronales-IUHYGOSTKFGCXBIR7WTI35Q4OU/",
-      "summary": "Le gouvernement approuve de nouvelles réductions des charges patronales d’ici 2029....",
-      "published_at": "2026-12-22T19:23:03Z",
-      "retrieved_at": "2026-12-23T12:06:42.881290Z",
-      "categories": [
-        "Conjoncture"
-      ],
-      "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 17,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "4ccf6f05566fca7bbdfdebe6",
-      "source_id": "dhnet",
-      "source_name": "DH Les Sports+",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "dhnet_rss",
-      "endpoint_label": "Flux actualités",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Gros changements en vue pour le logement social: fusions des sociétés, nouvelle condition pour les ménages candidats…",
-      "url": "https://www.dhnet.be/actu/belgique/2026/12/22/gros-changements-en-vue-pour-le-logement-social-fusions-des-societes-nouvelle-condition-pour-les-menages-candidats-JD7UGNSD35G4LP5QNHPPPBTBBA/",
-      "summary": "\"La plus importante réforme du logement depuis près de 30 ans\": Cécile Neven plante le décor....",
-      "published_at": "2026-12-22T18:26:53Z",
-      "retrieved_at": "2026-12-23T12:06:43.863483Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 17,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "753db137ed5668197e9bb513",
-      "source_id": "lavenir",
-      "source_name": "L'Avenir",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lavenir_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique|terrain",
-      "language": "fr",
-      "title": "Top managers: le Conseil d’État rejette les recours, les recrutements peuvent commencer",
-      "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/22/top-managers-le-conseil-detat-rejette-les-recours-les-recrutements-peuvent-commencer-3XFT2V67CZC5FNMDEU2ASTSIDI/",
-      "summary": "La ministre Galant voit son horizon se dégager. Les trois syndicats avaient introduit des recours en suspension devant le Conseil d’État contre la réforme de la haute fonction publique, en Wallonie et à la Communauté française. Tous rejetés. Le processus d’embauche sortira du frigo dès janvier....",
-      "published_at": "2026-12-22T11:16:25Z",
-      "retrieved_at": "2026-12-23T12:06:44.652951Z",
-      "categories": [
-        "Politique"
-      ],
-      "first_seen_at": "2026-12-22T12:31:34.964030Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 17,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 8,
-      "matched_signals": [
-        "public_decision",
-        "accountability"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "8e86b215bf87a86166d54dc3",
-      "source_id": "het_nieuwsblad",
-      "source_name": "Het Nieuwsblad",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "het_nieuwsblad_rss",
-      "endpoint_label": "Nieuwsfeed",
-      "content_scope": "actualités|presse|terrain",
-      "language": "nl",
-      "title": "Regering wil inlichtingendiensten bevoegdheid geven om dreigingen te verstoren",
-      "url": "https://www.nieuwsblad.be/binnenland/regering-wil-inlichtingendiensten-bevoegdheid-geven-om-dreigingen-te-verstoren/166679331.html",
-      "summary": "De federale regering in lopende zaken wil de Belgische inlichtingendiensten de wettelijke bevoegdheid geven om dreigingen niet alleen te detecteren, maar ook actief te verstoren en te neutraliseren. Dat melden de ministers van Justitie Annelies Verlinden (CD&V), van Defensie Theo Francken (N-VA) en van Binnenlandse Zaken Bernard Quintin (MR). De ministerraad heeft een voorontwerp van wet in die zin in tweede lezing goedgekeurd.",
-      "published_at": "2026-12-23T11:55:57Z",
-      "retrieved_at": "2026-12-23T12:06:43.539864Z",
-      "categories": [
-        "Binnenland"
-      ],
-      "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "agenda"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique",
-        "agenda institutionnel proche"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "50cb34e12cb79b35f0ab7c3d",
-      "source_id": "sudinfo",
-      "source_name": "Sudinfo",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "sudinfo_rss",
-      "endpoint_label": "Flux principal",
-      "content_scope": "actualités|presse|terrain",
-      "language": "fr",
-      "title": "Indexation des salaires: c’est officiel, voici de combien va augmenter votre salaire!",
-      "url": "https://www.sudinfo.be/id1244704/article/2026-12-23/indexation-des-salaires-cest-officiel-voici-de-combien-va-augmenter-votre",
-      "summary": "Dès janvier 2027, plus de 520.000 employés belges de la commission paritaire 200 verront leur salaire augmenter de 4,35 %, selon le calcul définitif de SD Worx basé sur l’inflation de décembre.",
-      "published_at": "2026-12-23T10:43:48Z",
-      "retrieved_at": "2026-12-23T12:06:43.262211Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 8,
-      "matched_signals": [
-        "citizen_impact",
-        "agenda"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "impact concret pour la population",
-        "agenda institutionnel proche"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "6e7cdf9bb87b17894f3a2a1d",
-      "source_id": "bruzz",
-      "source_name": "BRUZZ",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "bruzz_rss",
-      "endpoint_label": "Flux général",
-      "content_scope": "actualités|presse|terrain|Bruxelles",
-      "language": "nl|fr|en",
-      "title": "Belangrijke som voor tunnelwerken: federale regering keurt 286 miljoen goed voor Brussel",
-      "url": "https://www.bruzz.be/actua/samenleving/belangrijke-som-voor-tunnelwerken-federale-regering-keurt-286-miljoen-goed-voor-brussel-2026-12-23",
-      "summary": "De federale regering in lopende zaken heeft dinsdag, tijdens de ministerraad, de overeenkomst over het 16e aanvullend akkoord van Beliris goedgekeurd.",
-      "published_at": "2026-12-23T09:12:00Z",
-      "retrieved_at": "2026-12-23T12:06:44.874286Z",
-      "categories": [
-        "Samenleving"
-      ],
-      "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "agenda"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique",
-        "agenda institutionnel proche"
-      ],
-      "related_items": [
-        {
-          "source_id": "vrt_nws",
-          "source_name": "VRT NWS",
-          "title": "Belangrijke som voor tunnelwerken: federale regering keurt 286 miljoen goed voor Brussel",
-          "url": "https://vrtnws.be/p.vLlOlM3mm"
-        }
-      ]
-    },
-    {
-      "item_id": "93009b9e0ea11a3c66f83f82",
-      "source_id": "le_soir",
-      "source_name": "Le Soir",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "le_soir_rss",
-      "endpoint_label": "Flux principal",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Cinq jours de congé supplémentaires par enfant: ce que prévoit le nouvel accord sur le crédit familial",
-      "url": "https://www.lesoir.be/789975/article/2026-12-23/cinq-jours-de-conge-supplementaires-par-enfant-ce-que-prevoit-le-nouvel-accord",
-      "summary": "Le Conseil des ministres a approuvé un crédit familial de cinq jours par enfant. Ce congé supplémentaire, prévu pour les naissances à partir de janvier 2026, sera accessible dès avril 2027.",
-      "published_at": "2026-12-23T09:02:54Z",
-      "retrieved_at": "2026-12-23T12:06:42.487212Z",
-      "categories": [
-        "Société"
-      ],
-      "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "agenda"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique",
-        "agenda institutionnel proche"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "7007eb8dbe1011a404762262",
-      "source_id": "la_libre",
-      "source_name": "La Libre Belgique",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "la_libre_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Un futur cadre légal pour permettre aux entreprises de tester leurs solutions IA",
-      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/23/un-futur-cadre-legal-pour-permettre-aux-entreprises-de-tester-leurs-solutions-ia-ADF5CPKUMNHWXMA2NFPKYN2M2E/",
-      "summary": "Le Conseil des ministres en affaires courantes a approuvé mardi, sur proposition de la ministre chargée du Numérique, Vanessa Matz, et du ministre de l'Économie David Clarinval, un avant-projet de loi visant à créer des environnements de test encadrés afin de permettre aux entreprises de tester leurs solutions d'intelligence artificielle (IA) avant leur mise sur le marché, annoncent leurs cabinets mercredi matin dans un communiqué....",
-      "published_at": "2026-12-23T08:34:06Z",
-      "retrieved_at": "2026-12-23T12:06:42.881290Z",
-      "categories": [
-        "Politique belge"
-      ],
-      "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [
-        "public_decision",
-        "agenda"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique",
-        "agenda institutionnel proche"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "08c3ed7aa5d16c3c1ce1ef62",
-      "source_id": "fps_finance",
-      "source_name": "SPF Finances",
-      "source_class": "public_body",
-      "institution_level": "fédéral",
-      "geography": "Belgique",
-      "official_status": "official_public",
-      "access_model": "",
-      "endpoint_id": "finance_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|communiqués",
-      "language": "fr",
-      "title": "Remboursement commun d’impôt – Mention erronée d’une séparation de fait dans certains courriers",
-      "url": "https://finances.belgium.be/fr/Actualites/remboursement-commun-d%E2%80%99imp%C3%B4t-%E2%80%93-mention-erron%C3%A9e-d%E2%80%99une-s%C3%A9paration-de-fait-dans-certains",
-      "summary": "Vous avez reçu un courrier daté du 21 décembre 2026 concernant la répartition de votre remboursement commun d’impôt en raison d’une séparation de fait? A la suite d’un problème technique, nos applications ont identifié à tort certains contribuables mariés ou cohabitants légaux comme séparés de fait. Vous n’êtes pas séparés de fait? Vous pouvez ignorer ce courrier. Vous ne devez entreprendre aucune démarche, ni répondre à ce courrier, ni nous contacter. Votre remboursement commun d’impôt sera effectué comme prévu, fin février 2027. Nous vous prions de nous excuser pour la confusion occasionnée.",
-      "published_at": "2026-12-22T23:00:00Z",
-      "retrieved_at": "2026-12-23T12:06:35.468282Z",
-      "categories": [],
-      "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 8,
-      "matched_signals": [
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type communiqués",
-        "contenu de type actualités",
-        "publié depuis moins de 24 heures",
-        "impact concret pour la population"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "263bf1b763ab7b537bf36875",
-      "source_id": "rtbf_info",
-      "source_name": "RTBF Info",
-      "source_class": "news_media",
-      "institution_level": "communauté",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "rtbf_info_rss",
-      "endpoint_label": "Flux RTBF Info",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "La Wallonie réforme le logement social: les chômeurs devront chercher un emploi pour obtenir ou garder leur logement",
-      "url": "https://www.rtbf.be/article/la-wallonie-reforme-le-logement-social-les-chomeurs-devront-chercher-un-emploi-pour-obtenir-ou-garder-leur-logement-11833669",
-      "summary": "Un logement social comme filet de sécurité, mais aussi comme tremplin vers l’emploi. C’est la philosophie défendue...",
-      "published_at": "2026-12-22T11:06:30Z",
-      "retrieved_at": "2026-12-22T12:31:33.115879Z",
-      "categories": [],
-      "first_seen_at": "2026-12-22T12:31:34.964030Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "f28411886115dcd93bde160d",
-      "source_id": "lavenir",
-      "source_name": "L'Avenir",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lavenir_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique|terrain",
-      "language": "fr",
-      "title": "La Défense belge déploiera plusieurs nouvelles capacités militaires en 2027, donc 6 F-35",
-      "url": "https://www.lavenir.net/actu/belgique/2026/12/23/la-defense-belge-deploiera-plusieurs-nouvelles-capacites-militaires-en-2027-donc-6-f-35-IJ5A5ONYYVGOHMWNMSDPGNQRYE/",
-      "summary": "La Défense déploiera plusieurs nouvelles capacités militaires en 2027, dont six avions de combat F-35 en Islande, ressort-il du plan d'opérations approuvé en Conseil des ministres....",
-      "published_at": "2026-12-23T07:43:09Z",
-      "retrieved_at": "2026-12-23T12:06:44.652951Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 2,
-      "matched_signals": [
-        "public_decision",
-        "agenda"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique",
-        "agenda institutionnel proche"
       ],
       "related_items": []
     },
@@ -1390,14 +1321,14 @@
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914",
       "summary": "European Commission Read-out Brussels, 23 Dec 2026 As stated by the President of the European Commission Ursula von der Leyen, the incoming government led by Prime Minister Gadi Eisenkot presents us with an oppo...",
       "published_at": "2026-12-23T06:56:12Z",
-      "retrieved_at": "2026-12-23T12:06:46.703339Z",
+      "retrieved_at": "2026-12-24T12:16:05.160355Z",
       "categories": [
         "POLICY_AREA=HREXTRELS"
       ],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 15,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 12,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 10,
@@ -1407,84 +1338,119 @@
       "score_reasons": [
         "producteur institutionnel ou collectif identifié",
         "contenu de type communiqués",
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "agenda institutionnel proche"
       ],
       "related_items": []
     },
     {
-      "item_id": "3b2e47b1d05c57f25f9a43be",
-      "source_id": "rtbf_info",
-      "source_name": "RTBF Info",
-      "source_class": "news_media",
-      "institution_level": "communauté",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
+      "item_id": "44e665a4bced68041be20989",
+      "source_id": "ecb",
+      "source_name": "Banque centrale européenne",
+      "source_class": "regulator",
+      "institution_level": "européen",
+      "geography": "Union européenne",
+      "official_status": "official_public",
       "access_model": "open",
-      "endpoint_id": "rtbf_info_rss",
-      "endpoint_label": "Flux RTBF Info",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Pénuries d’énergie en Iran: \"La population est fatiguée, déprimée, prise entre le marteau et l’enclume\"",
-      "url": "https://www.rtbf.be/article/penuries-d-energie-en-iran-la-population-est-fatiguee-deprimee-prise-entre-le-marteau-et-l-enclume-11833892",
-      "summary": "\"Sur décision du Conseil des ministres, et afin d’économiser l’énergie, l’ensemble des administrations et...",
-      "published_at": "2026-12-23T05:30:50Z",
-      "retrieved_at": "2026-12-23T12:06:44.668450Z",
+      "endpoint_id": "ecb_press_rss",
+      "endpoint_label": "Communiqués de presse RSS",
+      "content_scope": "politique_monétaire|inflation|banques|économie",
+      "language": "en",
+      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+      "summary": "",
+      "published_at": "2026-12-24T07:00:00Z",
+      "retrieved_at": "2026-12-24T12:16:05.487511Z",
       "categories": [],
-      "first_seen_at": "2026-12-23T12:06:47.458346Z",
+      "first_seen_at": "2026-12-24T12:16:10.369278Z",
       "observation_status": "new",
       "seen_count": 1,
-      "score": 15,
+      "score": 11,
       "section_id": "economy",
       "section_label": "Économie, emploi et consommateurs",
       "section_strength": 6,
+      "matched_signals": [],
+      "score_reasons": [
+        "producteur institutionnel ou collectif identifié",
+        "publié depuis moins de 6 heures"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "a5b84d1f8add5013b6b8cd31",
+      "source_id": "eu_commission",
+      "source_name": "Commission européenne",
+      "source_class": "institution",
+      "institution_level": "européen",
+      "geography": "Union européenne",
+      "official_status": "official_public",
+      "access_model": "open",
+      "endpoint_id": "eu_commission_press_rss",
+      "endpoint_label": "Press Corner RSS",
+      "content_scope": "communiqués|politique|économie|justice",
+      "language": "en",
+      "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+      "summary": "European Commission Press release Brussels, 23 Dec 2026 Today, the European Commission disbursed more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland to support key investments and reforms included in their national recovery and resilience plans.",
+      "published_at": "2026-12-23T09:53:25Z",
+      "retrieved_at": "2026-12-24T12:16:05.160355Z",
+      "categories": [
+        "POLICY_AREA=RECOVERY"
+      ],
+      "first_seen_at": "2026-12-23T12:06:47.458346Z",
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 11,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 6,
       "matched_signals": [
-        "public_decision",
         "agenda"
       ],
       "score_reasons": [
-        "publié depuis moins de 12 heures",
-        "décision ou réforme publique",
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type communiqués",
+        "publié depuis moins de 36 heures",
         "agenda institutionnel proche"
       ],
       "related_items": []
     },
     {
-      "item_id": "bd31a3620d55c7596f62d347",
-      "source_id": "qu4tre",
-      "source_name": "Qu4tre",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "editorial_media",
+      "item_id": "2286c1539e0b49340f4786f3",
+      "source_id": "eu_commission",
+      "source_name": "Commission européenne",
+      "source_class": "institution",
+      "institution_level": "européen",
+      "geography": "Union européenne",
+      "official_status": "official_public",
       "access_model": "open",
-      "endpoint_id": "qu4tre_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|presse|terrain|politique|économie",
-      "language": "fr",
-      "title": "Cinéma et café Le Parc: fermeture partielle pour sauver les Grignoux",
-      "url": "https://www.qu4tre.be/culture/cinema-et-cafe-le-parc-fermeture-partielle-pour-sauver-les-grignoux/2018243",
-      "summary": "Trois jours d'ouverture seulement pour le cinéma Le Parc, à Droixhe, et la fermeture de son café! C'est la décision de l'asbl des Grignoux pour assurer la poursuite de ses activités. L'asbl, qui gère 3 cinémas à Liège, a dû prendre une décision difficile Les Grignoux gèrent trois salles de cinéma à Liège – le Sauvenière, le Churchill et le Parc – ainsi que le Caméo à Namur. À partir du 4 janvier, le cinéma Le Parc, situé à Droixhe et qui ne compte qu’une seule salle, ne sera plus ouvert sept jours sur sept, mais uniquement les vendredis, samedis et dimanches, ainsi qu’à l’occasion…",
-      "published_at": "2026-12-22T13:16:00Z",
-      "retrieved_at": "2026-12-23T12:06:46.536083Z",
+      "endpoint_id": "eu_commission_press_rss",
+      "endpoint_label": "Press Corner RSS",
+      "content_scope": "communiqués|politique|économie|justice",
+      "language": "en",
+      "title": "Factsheet: Europe chooses science - 2026 in review",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919",
+      "summary": "European Commission Factsheet Brussels, 23 Dec 2026 Factsheet: Europe chooses science - 2026 in review Factsheet: Europe chooses science - 2026 in review",
+      "published_at": "2026-12-23T09:26:54Z",
+      "retrieved_at": "2026-12-24T12:16:05.160355Z",
       "categories": [
-        "Culture"
+        "POLICY_AREA=RESINSC"
       ],
       "first_seen_at": "2026-12-23T12:06:47.458346Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 15,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 11,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
-      "section_strength": 2,
+      "section_strength": 6,
       "matched_signals": [
-        "public_decision",
-        "change_alert"
+        "agenda"
       ],
       "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type communiqués",
+        "publié depuis moins de 36 heures",
+        "agenda institutionnel proche"
       ],
       "related_items": []
     }
