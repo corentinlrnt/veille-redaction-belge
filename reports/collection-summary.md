@@ -1,12 +1,12 @@
 # Collecte des contenus structurés
 
-Généré le `2026-12-24T12:16:10.430164Z` par `veille-redaction-belge/collector-0.1.0`.
+Généré le `2026-12-25T12:01:23.315942Z` par `veille-redaction-belge/collector-0.1.0`.
 
 - Flux configurés : **63**
-- Flux collectés : **62**
-- Flux en erreur : **1**
-- Éléments conservés : **3426**
-- Sources contributrices : **38**
+- Flux collectés : **61**
+- Flux en erreur : **2**
+- Éléments conservés : **3315**
+- Sources contributrices : **33**
 
 | Source | Flux | Statut | Format | Éléments | Erreur |
 | --- | --- | --- | --- | ---: | --- |
@@ -54,7 +54,7 @@ Généré le `2026-12-24T12:16:10.430164Z` par `veille-redaction-belge/collector
 | `lecho` | `lecho_rss` | `ok` | `rss` | 10 | — |
 | `ligue_droits_humains` | `ldh_wp` | `ok` | `rss` | 9 | — |
 | `medor` | `medor_rss` | `ok` | `rss` | 30 | — |
-| `mr_party` | `mr_party_rss` | `ok` | `atom` | 15 | — |
+| `mr_party` | `mr_party_rss` | `http_error` | `unknown` | 0 | HTTP 503: Service Unavailable |
 | `mutualities_free` | `free_mutualities_news` | `ok` | `html` | 1 | — |
 | `mutualities_liberal` | `liberal_mutualities_news` | `ok` | `html` | 1 | — |
 | `province_namur` | `province_namur_rss` | `ok` | `rss` | 10 | — |
