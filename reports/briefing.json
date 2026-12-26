@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "generator": "veille-redaction-belge/briefing-0.1.0",
-  "generated_at": "2026-12-25T12:01:23.710887Z",
+  "generated_at": "2026-12-26T11:32:53.413410Z",
   "summary": {
-    "collected_items": 3315,
-    "selected_items": 12,
+    "collected_items": 3200,
+    "selected_items": 7,
     "excluded_items": 0,
     "excluded_by_rule": {},
     "minimum_score": 10,
@@ -12,92 +12,124 @@
       "news_media": 14
     },
     "by_section": {
-      "politics": 7,
-      "economy": 2,
-      "justice": 3
+      "politics": 6,
+      "justice": 1
     }
   },
   "items": [
     {
-      "item_id": "88aca05b2219b68df50c9084",
-      "source_id": "rbdh",
-      "source_name": "Rassemblement bruxellois pour le droit à l'habitat",
-      "source_class": "civil_society",
+      "item_id": "70c7fd0c7de6c92a25271bac",
+      "source_id": "sudinfo",
+      "source_name": "Sudinfo",
+      "source_class": "news_media",
       "institution_level": "région",
-      "geography": "Bruxelles",
-      "official_status": "civil_society",
-      "access_model": "",
-      "endpoint_id": "rbdh_news",
-      "endpoint_label": "Actualités et actions",
-      "content_scope": "actualités|communiqués|logement|terrain",
-      "language": "fr|nl",
-      "title": "Analyse conventionnement",
-      "url": "https://rbdh-bbrow.be/10546-2/",
-      "summary": "LES ANALYSES DU RBDH Le gouvernement bruxellois veut étendre la prime Be Home aux bailleurs qui louent à des loyers inférieurs ou égaux à la référence. Cette prime unique, dotée de 5 millions d’euros, ne fera pourtant baisser le loyer d’aucun locataire. Quel est son véritable objectif? Prépare-t-elle une politique de conventionnement? Notre analyse décrypte la mesure, ses limites et les pistes du RBDH pour un logement réellement abordable. Lire l’analyse complète",
-      "published_at": "2026-12-24T10:07:01Z",
-      "retrieved_at": "2026-12-25T12:01:19.521538Z",
+      "geography": "Wallonie|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "sudinfo_rss",
+      "endpoint_label": "Flux principal",
+      "content_scope": "actualités|presse|terrain",
+      "language": "fr",
+      "title": "Indemnités de départ des députés wallons limitées à un an: le PTB est le seul parti à avoir unanimement voté... contre, voici pourquoi",
+      "url": "https://www.sudinfo.be/id1245348/article/2026-12-26/indemnites-de-depart-des-deputes-wallons-limitees-un-le-ptb-est-le-seul-parti",
+      "summary": "Les députés wallons verront leurs indemnités de départ plafonnées à un an dès le 1er janvier, après un vote qui a aussi révélé l’opposition du PTB au texte adopté au Parlement wallon.",
+      "published_at": "2026-12-26T05:30:00Z",
+      "retrieved_at": "2026-12-26T11:32:48.686298Z",
       "categories": [
-        "Analyses",
-        "Etudes"
+        "Politique"
       ],
-      "first_seen_at": "2026-12-24T12:16:10.369278Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 23,
+      "first_seen_at": "2026-12-26T11:32:52.170722Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 18,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
-      "section_strength": 12,
+      "section_strength": 8,
       "matched_signals": [
-        "citizen_impact",
-        "evidence"
+        "public_decision",
+        "change_alert"
       ],
       "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type terrain",
-        "contenu de type communiqués",
-        "publié depuis moins de 36 heures",
-        "impact concret pour la population",
-        "chiffres, étude ou évaluation"
+        "publié depuis moins de 12 heures",
+        "décision ou réforme publique",
+        "changement, alerte ou échéance"
       ],
       "related_items": []
     },
     {
-      "item_id": "888205e0b495855e90d8ac97",
-      "source_id": "qu4tre",
-      "source_name": "Qu4tre",
+      "item_id": "c57addd668a77e9e175fcd93",
+      "source_id": "sudinfo",
+      "source_name": "Sudinfo",
       "source_class": "news_media",
       "institution_level": "région",
-      "geography": "Wallonie",
+      "geography": "Wallonie|Bruxelles",
       "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "qu4tre_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|presse|terrain|politique|économie",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "sudinfo_rss",
+      "endpoint_label": "Flux principal",
+      "content_scope": "actualités|presse|terrain",
       "language": "fr",
-      "title": "Le budget cadeaux de Noël es-il revu à la baisse cette année?",
-      "url": "https://www.qu4tre.be/infos/le-budget-cadeaux-de-noel-es-il-revu-a-la-baisse-cette-annee/2018263",
-      "summary": "Des cadeaux sous le sapin, mais à quel prix? En pleine crise du pouvoir d’achat, les Belges, et particulièrement les liégeois, revoient-ils leurs ambitions pour Noël? Le cœur a ses raisons, mais le portefeuille a ses limites. En cette veille de Noël, les Belges doivent plus que jamais jongler entre le plaisir d’offrir et la réalité de leur budget. Selon une enquête de Test Achats, ils comptent dépenser en moyenne 198 euros pour leurs cadeaux de Noël. Mais près d’un Belge sur quatre prévoit de dépenser moins que l’an dernier, contre seulement 11 % qui comptent augmenter leur budget. Petits…",
-      "published_at": "2026-12-24T14:10:44Z",
-      "retrieved_at": "2026-12-25T12:01:22.274836Z",
+      "title": "Oui, le salaire de plus d’un million de Belges va augmenter au 1er janvier... mais certains vont avoir une mauvaise surprise sur le fiche de paye...",
+      "url": "https://www.sudinfo.be/id1245323/article/2026-12-25/oui-le-salaire-de-plus-dun-million-de-belges-va-augmenter-au-1er-janvier-mais",
+      "summary": "La nouvelle mesure de l’Arizona entre en vigueur et certains vont la voir passer...",
+      "published_at": "2026-12-25T18:30:00Z",
+      "retrieved_at": "2026-12-26T11:32:48.686298Z",
       "categories": [
-        "Infos"
+        "Conso"
       ],
-      "first_seen_at": "2026-12-25T12:01:23.203633Z",
+      "first_seen_at": "2026-12-26T11:32:52.170722Z",
       "observation_status": "new",
       "seen_count": 1,
-      "score": 19,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 6,
+      "score": 16,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 2,
       "matched_signals": [
-        "citizen_impact",
-        "evidence",
+        "public_decision",
+        "citizen_impact"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 24 heures",
+        "décision ou réforme publique",
+        "impact concret pour la population"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "3a01751e325b873b08fa073c",
+      "source_id": "sudinfo",
+      "source_name": "Sudinfo",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "sudinfo_rss",
+      "endpoint_label": "Flux principal",
+      "content_scope": "actualités|presse|terrain",
+      "language": "fr",
+      "title": "C’est un changement qui va modifier le quotidien de nombreux employés communaux: la semaine de travail de 36 heures appartient désormais au passé!",
+      "url": "https://www.sudinfo.be/id1245234/article/2026-12-25/cest-un-changement-qui-va-modifier-le-quotidien-de-nombreux-employes-communaux",
+      "summary": "Dès le 1er janvier, Zottegem abandonne la semaine de 36 heures pour passer à 38 heures de travail hebdomadaire pour son personnel communal. Une décision qui ne fait toutefois pas l’unanimité en Flandre, puisque certaines communes refusent de changer leurs habitudes.",
+      "published_at": "2026-12-25T11:54:46Z",
+      "retrieved_at": "2026-12-26T11:32:48.686298Z",
+      "categories": [
+        "Belgique"
+      ],
+      "first_seen_at": "2026-12-25T12:01:23.203633Z",
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 15,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 2,
+      "matched_signals": [
+        "public_decision",
         "change_alert"
       ],
       "score_reasons": [
         "publié depuis moins de 24 heures",
-        "impact concret pour la population",
-        "chiffres, étude ou évaluation",
+        "décision ou réforme publique",
         "changement, alerte ou échéance"
       ],
       "related_items": []
@@ -122,9 +154,9 @@
       "retrieved_at": "2026-12-25T12:01:20.705827Z",
       "categories": [],
       "first_seen_at": "2026-12-25T12:01:23.203633Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 18,
+      "score": 15,
       "section_id": "justice",
       "section_label": "Justice, droits et contrôle",
       "section_strength": 2,
@@ -133,48 +165,46 @@
         "accountability"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "décision ou réforme publique",
         "contrôle, droits ou responsabilité publique"
       ],
       "related_items": []
     },
     {
-      "item_id": "3a01751e325b873b08fa073c",
-      "source_id": "sudinfo",
-      "source_name": "Sudinfo",
+      "item_id": "ee564dc30267f07c49b74fed",
+      "source_id": "het_nieuwsblad",
+      "source_name": "Het Nieuwsblad",
       "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie|Bruxelles",
+      "institution_level": "national",
+      "geography": "Belgique",
       "official_status": "editorial_media",
       "access_model": "mixed_paywall",
-      "endpoint_id": "sudinfo_rss",
-      "endpoint_label": "Flux principal",
+      "endpoint_id": "het_nieuwsblad_rss",
+      "endpoint_label": "Nieuwsfeed",
       "content_scope": "actualités|presse|terrain",
-      "language": "fr",
-      "title": "C’est un changement qui va modifier le quotidien de nombreux employés communaux: la semaine de travail de 36 heures appartient désormais au passé!",
-      "url": "https://www.sudinfo.be/id1245234/article/2026-12-25/cest-un-changement-qui-va-modifier-le-quotidien-de-nombreux-employes-communaux",
-      "summary": "Dès le 1er janvier, Zottegem abandonne la semaine de 36 heures pour passer à 38 heures de travail hebdomadaire pour son personnel communal. Une décision qui ne fait toutefois pas l’unanimité en Flandre, puisque certaines communes refusent de changer leurs habitudes.",
-      "published_at": "2026-12-25T11:54:46Z",
-      "retrieved_at": "2026-12-25T12:01:19.430120Z",
+      "language": "nl",
+      "title": "Meer camera’s, een drone en kogelwerende vesten: politiezone investeert in 2027 liefst 700.000 euro",
+      "url": "https://www.nieuwsblad.be/regio/vlaams-brabant/halle-vilvoorde/londerzeel/meer-cameras-een-drone-en-kogelwerende-vesten-politiezone-investeert-in-2027-liefst-700.000-euro/166740323.html",
+      "summary": "Het politiecollege van politiezone Kapelle-op-den-Bos, Londerzeel, Meise (KLM) heeft de begroting voor 2027 goedgekeurd. Met bijna 700.000 euro aan investeringen en een verdere versterking van het personeelskader zet de politiezone volop in op verkeersveiligheid, moderne technologie en een sterke, nabije politiezorg.",
+      "published_at": "2026-12-26T09:52:25Z",
+      "retrieved_at": "2026-12-26T11:32:48.822698Z",
       "categories": [
-        "Belgique"
+        "Londerzeel"
       ],
-      "first_seen_at": "2026-12-25T12:01:23.203633Z",
+      "first_seen_at": "2026-12-26T11:32:52.170722Z",
       "observation_status": "new",
       "seen_count": 1,
-      "score": 17,
+      "score": 14,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
-      "section_strength": 2,
+      "section_strength": 4,
       "matched_signals": [
-        "public_decision",
-        "change_alert"
+        "public_decision"
       ],
       "score_reasons": [
         "publié depuis moins de 6 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
+        "décision ou réforme publique"
       ],
       "related_items": []
     },
@@ -200,263 +230,20 @@
         "Opinions"
       ],
       "first_seen_at": "2026-12-25T12:01:23.203633Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 17,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 2,
-      "matched_signals": [
-        "public_decision",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "5d12772d6f8a1501f76d93ea",
-      "source_id": "sudinfo",
-      "source_name": "Sudinfo",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "sudinfo_rss",
-      "endpoint_label": "Flux principal",
-      "content_scope": "actualités|presse|terrain",
-      "language": "fr",
-      "title": "Le message de notre rédacteur en chef: « Noël, malgré tout! »",
-      "url": "https://www.sudinfo.be/id1245146/article/2026-12-24/le-message-de-notre-redacteur-en-chef-noel-malgre-tout",
-      "summary": "Certes, il y a de bonnes nouvelles en cette veille de Noël. Les prix des carburants et du mazout de chauffage repartent à la baisse et pourraient encore diminuer début 2027. Quelque 520.000 employés belges de la commission paritaire 200 verront leur salaire augmenter de 4,35 % en janvier. Les parents devraient, eux, bénéficier dès le 1er avril d’un nouveau crédit familial de cinq jours de congé par enfant, entièrement financé par l’État.",
-      "published_at": "2026-12-24T18:29:00Z",
-      "retrieved_at": "2026-12-25T12:01:19.430120Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2026-12-25T12:01:23.203633Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 17,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [
-        "citizen_impact",
-        "change_alert",
-        "agenda"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "impact concret pour la population",
-        "changement, alerte ou échéance",
-        "agenda institutionnel proche"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "0bd0c880808287628ce5798b",
-      "source_id": "le_soir",
-      "source_name": "Le Soir",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "le_soir_rss",
-      "endpoint_label": "Flux principal",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "La CSC critique le projet de réforme du logement social en Wallonie portée par Cécile Neven (MR)",
-      "url": "https://www.lesoir.be/790174/article/2026-12-24/la-csc-critique-le-projet-de-reforme-du-logement-social-en-wallonie-portee-par",
-      "summary": "La CSC wallonne a critiqué jeudi le projet de réforme du logement social porté par la ministre Cécile Neven, en Wallonie, et rejette notamment l’idée de conditionner l’accès au logement public à l’emploi.",
-      "published_at": "2026-12-24T11:49:20Z",
-      "retrieved_at": "2026-12-24T12:16:01.649638Z",
-      "categories": [
-        "Politique"
-      ],
-      "first_seen_at": "2026-12-24T12:16:10.369278Z",
       "observation_status": "cached",
-      "seen_count": 1,
-      "score": 17,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 8,
-      "matched_signals": [
-        "public_decision",
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "a50c175496aa5e0e8ddf042a",
-      "source_id": "gva",
-      "source_name": "Gazet van Antwerpen",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Flandre",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "gva_rss",
-      "endpoint_label": "Nieuwsfeed",
-      "content_scope": "actualités|presse|terrain",
-      "language": "nl",
-      "title": "Na waarschuwing van veiligheidsdiensten: geen incidenten rond Belgische defensiebedrijven afgelopen nacht",
-      "url": "https://www.gva.be/binnenland/na-waarschuwing-van-veiligheidsdiensten-geen-incidenten-rond-belgische-defensiebedrijven-afgelopen-nacht/166738500.html",
-      "summary": "Afgelopen nacht werden er geen incidenten gemeld bij Belgische defensiebedrijven. Dat bevestigt het Nationaal Crisiscentrum (NCCN) vrijdag aan Belga. Het Coördinatieorgaan voor de dreigingsanalyse (OCAD) meldt nog dat het dreigingsniveau en de analyse voor de specifieke sites ongewijzigd blijven.",
-      "published_at": "2026-12-25T08:51:09Z",
-      "retrieved_at": "2026-12-25T12:01:20.663896Z",
-      "categories": [
-        "Binnenland"
-      ],
-      "first_seen_at": "2026-12-25T12:01:23.203633Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 2,
-      "matched_signals": [
-        "evidence",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "chiffres, étude ou évaluation",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": [
-        {
-          "source_id": "hbvl",
-          "source_name": "Het Belang van Limburg",
-          "title": "Na waarschuwing van veiligheidsdiensten: geen incidenten rond Belgische defensiebedrijven afgelopen nacht",
-          "url": "https://www.hbvl.be/binnenland/na-waarschuwing-van-veiligheidsdiensten-geen-incidenten-rond-belgische-defensiebedrijven-afgelopen-nacht/166738850.html"
-        },
-        {
-          "source_id": "het_nieuwsblad",
-          "source_name": "Het Nieuwsblad",
-          "title": "Na waarschuwing van veiligheidsdiensten: geen incidenten rond Belgische defensiebedrijven afgelopen nacht",
-          "url": "https://www.nieuwsblad.be/binnenland/na-waarschuwing-van-veiligheidsdiensten-geen-incidenten-rond-belgische-defensiebedrijven-afgelopen-nacht/166738272.html"
-        }
-      ]
-    },
-    {
-      "item_id": "ca006e2ba141a675f46cfb3c",
-      "source_id": "hln",
-      "source_name": "Het Laatste Nieuws",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "hln_rss",
-      "endpoint_label": "Nieuwsfeed",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Rechter verbiedt Meta-bril in Nederland na zorgen over privacy",
-      "url": "https://www.hln.be/buitenland/rechter-verbiedt-meta-bril-in-nederland-na-zorgen-over-privacy~a4325e1c/",
-      "summary": "Meta, het moederbedrijf van onder andere Facebook en Instagram, mag zijn camerabril in Nederland niet langer verkopen. Dat heeft de rechtbank in Amsterdam beslist. Volgens de rechter is het met de bril te gemakkelijk om de privacy van mensen te schenden.",
-      "published_at": "2026-12-24T11:59:00Z",
-      "retrieved_at": "2026-12-24T12:16:02.175439Z",
-      "categories": [],
-      "first_seen_at": "2026-12-24T12:16:10.369278Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "justice",
-      "section_label": "Justice, droits et contrôle",
-      "section_strength": 2,
-      "matched_signals": [
-        "public_decision",
-        "accountability"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "a48dee8aaf58a1d9dec9fde5",
-      "source_id": "vrt_nws",
-      "source_name": "VRT NWS",
-      "source_class": "news_media",
-      "institution_level": "communauté",
-      "geography": "Flandre|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "vrt_nws_rss",
-      "endpoint_label": "Flux VRT NWS",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Rechter in Nederland verbiedt de verkoop van camerabril van Meta: privacy wordt te gemakkelijk geschonden",
-      "url": "https://vrtnws.be/p.Yb5vA1wj4",
-      "summary": "In Nederland wordt het verboden om de camerabril van Meta te verkopen. Dat heeft de rechtbank van Amsterdam beslist. Volgens de rechter is het met de bril te gemakkelijk om de privacy van mensen te schenden.",
-      "published_at": "2026-12-24T11:20:00Z",
-      "retrieved_at": "2026-12-24T12:16:02.957192Z",
-      "categories": [],
-      "first_seen_at": "2026-12-24T12:16:10.369278Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "justice",
-      "section_label": "Justice, droits et contrôle",
-      "section_strength": 2,
-      "matched_signals": [
-        "public_decision",
-        "accountability"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "af05971c3ef2d3f2e559fb79",
-      "source_id": "de_tijd",
-      "source_name": "De Tijd",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "de_tijd_rss",
-      "endpoint_label": "Algemeen nieuws",
-      "content_scope": "actualités|presse|économie",
-      "language": "nl",
-      "title": "Japan verhoogt defensiebudget met bijna de helft in recordbegroting",
-      "url": "https://www.tijd.be/r/t/1/id/10710664",
-      "summary": "De Japanse regering heeft een recordbegroting voor 2027 goedgekeurd. Daarin is ruim 77 miljard euro uitgetrokken voor defensie, de helft meer dan in het huidige boekjaar. Dat gebeurt nu de spanningen in de regio toenemen.",
-      "published_at": "2026-12-25T11:26:48Z",
-      "retrieved_at": "2026-12-25T12:01:19.846727Z",
-      "categories": [
-        "Politiek & Economie"
-      ],
-      "first_seen_at": "2026-12-25T12:01:23.203633Z",
-      "observation_status": "new",
       "seen_count": 1,
       "score": 14,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 6,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 2,
       "matched_signals": [
-        "public_decision"
+        "public_decision",
+        "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique"
+        "publié depuis moins de 36 heures",
+        "décision ou réforme publique",
+        "changement, alerte ou échéance"
       ],
       "related_items": []
     },
@@ -484,9 +271,9 @@
         "Traces audio-visuelles-ecrits"
       ],
       "first_seen_at": "2026-12-25T12:01:23.203633Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 14,
+      "score": 11,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 6,
@@ -495,9 +282,16 @@
         "producteur institutionnel ou collectif identifié",
         "contenu de type réformes",
         "contenu de type actualités",
-        "publié depuis moins de 6 heures"
+        "publié depuis moins de 36 heures"
       ],
-      "related_items": []
+      "related_items": [
+        {
+          "source_id": "rwlp",
+          "source_name": "Réseau wallon de lutte contre la pauvreté",
+          "title": "J4 Viva les DROITS 2026",
+          "url": "https://rwlp.be/j4-viva-les-droits-2026/"
+        }
+      ]
     }
   ]
 }

@@ -1,11 +1,11 @@
 # Collecte des contenus structurés
 
-Généré le `2026-12-25T12:01:23.315942Z` par `veille-redaction-belge/collector-0.1.0`.
+Généré le `2026-12-26T11:32:52.258040Z` par `veille-redaction-belge/collector-0.1.0`.
 
 - Flux configurés : **63**
-- Flux collectés : **61**
-- Flux en erreur : **2**
-- Éléments conservés : **3315**
+- Flux collectés : **62**
+- Flux en erreur : **1**
+- Éléments conservés : **3200**
 - Sources contributrices : **33**
 
 | Source | Flux | Statut | Format | Éléments | Erreur |
@@ -23,7 +23,7 @@ Généré le `2026-12-25T12:01:23.315942Z` par `veille-redaction-belge/collector
 | `csp_dg_party` | `csp_dg_party_rss` | `ok` | `rss` | 20 | — |
 | `cwape` | `cwape_rss` | `ok` | `rss` | 10 | — |
 | `de_lijn` | `de_lijn_press_rss` | `ok` | `rss` | 10 | — |
-| `de_morgen` | `de_morgen_rss` | `ok` | `rss` | 30 | — |
+| `de_morgen` | `de_morgen_rss` | `ok` | `rss` | 31 | — |
 | `de_standaard` | `de_standaard_rss` | `ok` | `rss` | 50 | — |
 | `de_tijd` | `de_tijd_rss` | `ok` | `rss` | 10 | — |
 | `defence` | `defence_rss` | `ok` | `rss` | 262 | — |
@@ -54,7 +54,7 @@ Généré le `2026-12-25T12:01:23.315942Z` par `veille-redaction-belge/collector
 | `lecho` | `lecho_rss` | `ok` | `rss` | 10 | — |
 | `ligue_droits_humains` | `ldh_wp` | `ok` | `rss` | 9 | — |
 | `medor` | `medor_rss` | `ok` | `rss` | 30 | — |
-| `mr_party` | `mr_party_rss` | `http_error` | `unknown` | 0 | HTTP 503: Service Unavailable |
+| `mr_party` | `mr_party_rss` | `ok` | `atom` | 15 | — |
 | `mutualities_free` | `free_mutualities_news` | `ok` | `html` | 1 | — |
 | `mutualities_liberal` | `liberal_mutualities_news` | `ok` | `html` | 1 | — |
 | `province_namur` | `province_namur_rss` | `ok` | `rss` | 10 | — |
