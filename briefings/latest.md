@@ -1,68 +1,50 @@
-# Veille rédaction belge — 26 décembre 2026
+# Veille rédaction belge — 27 décembre 2026
 
-Générée à **12:32** (heure de Bruxelles) à partir de **3200 éléments collectés**.
+Générée à **12:40** (heure de Bruxelles) à partir de **3149 éléments collectés**.
 
 > Ce document propose des pistes, pas des faits validés pour diffusion. Chaque entrée renvoie à sa source. Le score est déterministe et explicable ; il ne remplace pas le jugement journalistique.
 
 ## À regarder en priorité
 
+### [Ce que vous devez savoir avant de ne pas payer entièrement votre loyer: « Ce n’est pas sans conséquences »](https://www.sudinfo.be/id1245549/article/2026-12-27/ce-que-vous-devez-savoir-avant-de-ne-pas-payer-entierement-votre-loyer-ce-nest)
+
+**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 27/12/2026 à 11:00 · score `19`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population.
+
+> Extrait fourni par la source : Quand les problèmes s’accumulent dans un logement, certains locataires sont tentés de retenir une partie de leur loyer. Mais peut-on vraiment prendre cette décision soi-même? Et quels sont les risques?
+
+### [Elle achète une maison et découvre qu'elle est impropre à l'habitation: comment le savoir avant d'acheter et quels sont les recours?](https://www.rtbf.be/article/elle-achete-une-maison-et-decouvre-qu-elle-est-impropre-a-l-habitation-comment-le-savoir-avant-d-acheter-et-quels-sont-les-recours-11817547)
+
+**RTBF Info** · média d'information · 27/12/2026 à 08:00 · score `17`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; contrôle, droits ou responsabilité publique.
+
+> Extrait fourni par la source : Le 24 août 2026, Lysa signe l’acte authentique pour l’acquisition de sa maison, au prix de 228.000 euros. Tout semble...
+
 ### [Indemnités de départ des députés wallons limitées à un an: le PTB est le seul parti à avoir unanimement voté... contre, voici pourquoi](https://www.sudinfo.be/id1245348/article/2026-12-26/indemnites-de-depart-des-deputes-wallons-limitees-un-le-ptb-est-le-seul-parti)
 
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 26/12/2026 à 06:30 · score `18`
-
-**Signal éditorial :** publié depuis moins de 12 heures ; décision ou réforme publique ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Les députés wallons verront leurs indemnités de départ plafonnées à un an dès le 1er janvier, après un vote qui a aussi révélé l’opposition du PTB au texte adopté au Parlement wallon.
-
-### [Oui, le salaire de plus d’un million de Belges va augmenter au 1er janvier... mais certains vont avoir une mauvaise surprise sur le fiche de paye...](https://www.sudinfo.be/id1245323/article/2026-12-25/oui-le-salaire-de-plus-dun-million-de-belges-va-augmenter-au-1er-janvier-mais)
-
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 25/12/2026 à 19:30 · score `16`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; impact concret pour la population.
-
-> Extrait fourni par la source : La nouvelle mesure de l’Arizona entre en vigueur et certains vont la voir passer...
-
-### [C’est un changement qui va modifier le quotidien de nombreux employés communaux: la semaine de travail de 36 heures appartient désormais au passé!](https://www.sudinfo.be/id1245234/article/2026-12-25/cest-un-changement-qui-va-modifier-le-quotidien-de-nombreux-employes-communaux)
-
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 25/12/2026 à 12:54 · score `15`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Dès le 1er janvier, Zottegem abandonne la semaine de 36 heures pour passer à 38 heures de travail hebdomadaire pour son personnel communal. Une décision qui ne fait toutefois pas l’unanimité en Flandre, puisque certaines communes refusent de changer leurs habitudes.
-
-### [Horecazaak aan Amerikalei in Antwerpen moet 2 maanden dicht: cocaïne en lachgas gevonden](https://vrtnws.be/p.jGk0XJ57x)
-
-**VRT NWS** · média d'information · 25/12/2026 à 10:01 · score `15`
-
-**Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; contrôle, droits ou responsabilité publique.
-
-> Extrait fourni par la source : Een horecazaak aan de Amerikalei in Antwerpen moet tijdelijk dicht omdat er ernstige risico's zijn voor de openbare orde, veiligheid en gezondheid. Dat heeft burgemeester Els van Doesburg (N-VA) beslist. De politie vond er tijdens een controle sporen van cocaïne en verschillende flessen lachgas.
-
-### [Meer camera’s, een drone en kogelwerende vesten: politiezone investeert in 2027 liefst 700.000 euro](https://www.nieuwsblad.be/regio/vlaams-brabant/halle-vilvoorde/londerzeel/meer-cameras-een-drone-en-kogelwerende-vesten-politiezone-investeert-in-2027-liefst-700.000-euro/166740323.html)
-
-**Het Nieuwsblad** · média d'information · article possiblement réservé aux abonnés · 26/12/2026 à 10:52 · score `14`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique.
-
-> Extrait fourni par la source : Het politiecollege van politiezone Kapelle-op-den-Bos, Londerzeel, Meise (KLM) heeft de begroting voor 2027 goedgekeurd. Met bijna 700.000 euro aan investeringen en een verdere versterking van het personeelskader zet de politiezone volop in op verkeersveiligheid, moderne technologie en een sterke, nabije politiezorg.
-
-### [Édito | Plus de Belgique, pas plus de chaos](https://www.lecho.be/r/t/1/id/10710400)
-
-**L'Echo** · média d'information · article possiblement réservé aux abonnés · 25/12/2026 à 11:45 · score `14`
+**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 26/12/2026 à 06:30 · score `16`
 
 **Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : PS et MR sont d’accord sur une chose: ils ne veulent pas de nouveau round institutionnel. Ils ont raison. L’urgence est budgétaire. Ensuite, il sera temps de se demander comment on veut faire évoluer l'État, sans tabous, pour plus d’efficacité.
+> Extrait fourni par la source : Les députés wallons verront leurs indemnités de départ plafonnées à un an dès le 1er janvier, après un vote qui a aussi révélé l’opposition du PTB au texte adopté au Parlement wallon.
 
-### [J4 Viva les DROITS 2026](https://rwlp.be/j2-viva-les-droits-2026-2/)
+### [Wat met rellende jongeren na oudjaar? Jeugdrechter in Brussel: “Soms laat je beter iemand vrij onder voorwaarden dan een maand ‘weg te steken’”](https://www.hln.be/brussel/wat-met-rellende-jongeren-na-oudjaar-jeugdrechter-in-brussel-soms-laat-je-beter-iemand-vrij-onder-voorwaarden-dan-een-maand-weg-te-steken~a648bf7d/)
 
-**Réseau wallon de lutte contre la pauvreté** · organisation de la société civile · 25/12/2026 à 10:40 · score `11`
+**Het Laatste Nieuws** · média d'information · article possiblement réservé aux abonnés · 27/12/2026 à 10:20 · score `14`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type actualités ; publié depuis moins de 36 heures.
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique.
 
-> Extrait fourni par la source : Viva les Droits 2026 - J4 Viva les Droits - Démontons la méritocratie! 1/ de 8h15 à 10h Méritocratie et extrême droite2/ de 10h15 à 12h Méritocratie...
+> Extrait fourni par la source : “Je helpt je kind geen meter vooruit door het voortdurend de hand boven het hoofd te houden.” De Brusselse jeugdrechter Tine Suykerbuyk krijgt na oudejaarsnacht niet alleen rellende jongeren, maar ook hun ouders voor zich. Ze vertelt wat hun reactie haar leert, waarom jongeren deelnemen aan rellen en hoe ze beslist welke maatregel de juiste is. “Mochten we het gevoel hebben dat het dweilen met de kraan open was, dan zouden we deze job niet volhouden.”
 
-Autres publications rapprochées automatiquement : [Réseau wallon de lutte contre la pauvreté](https://rwlp.be/j4-viva-les-droits-2026/).
+### [Bangladesh: condamnée à mort, l'ex-Première ministre Sheikh Hasina sera "immédiatement arrêtée" si elle revient](https://www.rtbf.be/article/bangladesh-condamnee-a-mort-l-ex-premiere-ministre-sheikh-hasina-sera-immediatement-arretee-si-elle-revient-11835039)
+
+**RTBF Info** · média d'information · 27/12/2026 à 08:01 · score `14`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique.
+
+> Extrait fourni par la source : "Si quiconque ayant commis un crime est aperçu à la frontière, lui ou elle sera arrêté en vertu de la loi relative aux...
 
 ## Méthode et limites
 

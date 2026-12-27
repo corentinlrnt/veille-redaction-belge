@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "generator": "veille-redaction-belge/briefing-0.1.0",
-  "generated_at": "2026-12-26T11:32:53.413410Z",
+  "generated_at": "2026-12-27T11:40:41.625880Z",
   "summary": {
-    "collected_items": 3200,
-    "selected_items": 7,
+    "collected_items": 3149,
+    "selected_items": 5,
     "excluded_items": 0,
     "excluded_by_rule": {},
     "minimum_score": 10,
@@ -12,11 +12,89 @@
       "news_media": 14
     },
     "by_section": {
-      "politics": 6,
+      "politics": 4,
       "justice": 1
     }
   },
   "items": [
+    {
+      "item_id": "28242f60fd8258609f01cd63",
+      "source_id": "sudinfo",
+      "source_name": "Sudinfo",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "sudinfo_rss",
+      "endpoint_label": "Flux principal",
+      "content_scope": "actualités|presse|terrain",
+      "language": "fr",
+      "title": "Ce que vous devez savoir avant de ne pas payer entièrement votre loyer: « Ce n’est pas sans conséquences »",
+      "url": "https://www.sudinfo.be/id1245549/article/2026-12-27/ce-que-vous-devez-savoir-avant-de-ne-pas-payer-entierement-votre-loyer-ce-nest",
+      "summary": "Quand les problèmes s’accumulent dans un logement, certains locataires sont tentés de retenir une partie de leur loyer. Mais peut-on vraiment prendre cette décision soi-même? Et quels sont les risques?",
+      "published_at": "2026-12-27T10:00:00Z",
+      "retrieved_at": "2026-12-27T11:40:37.853478Z",
+      "categories": [
+        "Belgique"
+      ],
+      "first_seen_at": "2026-12-27T11:40:41.174374Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 19,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 4,
+      "matched_signals": [
+        "public_decision",
+        "citizen_impact"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique",
+        "impact concret pour la population"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "591cd2872178eab3c3b0dcbc",
+      "source_id": "rtbf_info",
+      "source_name": "RTBF Info",
+      "source_class": "news_media",
+      "institution_level": "communauté",
+      "geography": "Wallonie|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "open",
+      "endpoint_id": "rtbf_info_rss",
+      "endpoint_label": "Flux RTBF Info",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "fr",
+      "title": "Elle achète une maison et découvre qu'elle est impropre à l'habitation: comment le savoir avant d'acheter et quels sont les recours?",
+      "url": "https://www.rtbf.be/article/elle-achete-une-maison-et-decouvre-qu-elle-est-impropre-a-l-habitation-comment-le-savoir-avant-d-acheter-et-quels-sont-les-recours-11817547",
+      "summary": "Le 24 août 2026, Lysa signe l’acte authentique pour l’acquisition de sa maison, au prix de 228.000 euros. Tout semble...",
+      "published_at": "2026-12-27T07:00:20Z",
+      "retrieved_at": "2026-12-27T11:40:39.131006Z",
+      "categories": [
+        "SOCIETE"
+      ],
+      "first_seen_at": "2026-12-27T11:40:41.174374Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 17,
+      "section_id": "justice",
+      "section_label": "Justice, droits et contrôle",
+      "section_strength": 2,
+      "matched_signals": [
+        "citizen_impact",
+        "accountability"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "contrôle, droits ou responsabilité publique"
+      ],
+      "related_items": []
+    },
     {
       "item_id": "70c7fd0c7de6c92a25271bac",
       "source_id": "sudinfo",
@@ -39,9 +117,9 @@
         "Politique"
       ],
       "first_seen_at": "2026-12-26T11:32:52.170722Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 18,
+      "score": 16,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 8,
@@ -50,149 +128,32 @@
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 12 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "c57addd668a77e9e175fcd93",
-      "source_id": "sudinfo",
-      "source_name": "Sudinfo",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "sudinfo_rss",
-      "endpoint_label": "Flux principal",
-      "content_scope": "actualités|presse|terrain",
-      "language": "fr",
-      "title": "Oui, le salaire de plus d’un million de Belges va augmenter au 1er janvier... mais certains vont avoir une mauvaise surprise sur le fiche de paye...",
-      "url": "https://www.sudinfo.be/id1245323/article/2026-12-25/oui-le-salaire-de-plus-dun-million-de-belges-va-augmenter-au-1er-janvier-mais",
-      "summary": "La nouvelle mesure de l’Arizona entre en vigueur et certains vont la voir passer...",
-      "published_at": "2026-12-25T18:30:00Z",
-      "retrieved_at": "2026-12-26T11:32:48.686298Z",
-      "categories": [
-        "Conso"
-      ],
-      "first_seen_at": "2026-12-26T11:32:52.170722Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 2,
-      "matched_signals": [
-        "public_decision",
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "3a01751e325b873b08fa073c",
-      "source_id": "sudinfo",
-      "source_name": "Sudinfo",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "sudinfo_rss",
-      "endpoint_label": "Flux principal",
-      "content_scope": "actualités|presse|terrain",
-      "language": "fr",
-      "title": "C’est un changement qui va modifier le quotidien de nombreux employés communaux: la semaine de travail de 36 heures appartient désormais au passé!",
-      "url": "https://www.sudinfo.be/id1245234/article/2026-12-25/cest-un-changement-qui-va-modifier-le-quotidien-de-nombreux-employes-communaux",
-      "summary": "Dès le 1er janvier, Zottegem abandonne la semaine de 36 heures pour passer à 38 heures de travail hebdomadaire pour son personnel communal. Une décision qui ne fait toutefois pas l’unanimité en Flandre, puisque certaines communes refusent de changer leurs habitudes.",
-      "published_at": "2026-12-25T11:54:46Z",
-      "retrieved_at": "2026-12-26T11:32:48.686298Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2026-12-25T12:01:23.203633Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 15,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 2,
-      "matched_signals": [
-        "public_decision",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "afc8a0c6b9099c40293dd159",
-      "source_id": "vrt_nws",
-      "source_name": "VRT NWS",
-      "source_class": "news_media",
-      "institution_level": "communauté",
-      "geography": "Flandre|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "vrt_nws_rss",
-      "endpoint_label": "Flux VRT NWS",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Horecazaak aan Amerikalei in Antwerpen moet 2 maanden dicht: cocaïne en lachgas gevonden",
-      "url": "https://vrtnws.be/p.jGk0XJ57x",
-      "summary": "Een horecazaak aan de Amerikalei in Antwerpen moet tijdelijk dicht omdat er ernstige risico's zijn voor de openbare orde, veiligheid en gezondheid. Dat heeft burgemeester Els van Doesburg (N-VA) beslist. De politie vond er tijdens een controle sporen van cocaïne en verschillende flessen lachgas.",
-      "published_at": "2026-12-25T09:01:46Z",
-      "retrieved_at": "2026-12-25T12:01:20.705827Z",
-      "categories": [],
-      "first_seen_at": "2026-12-25T12:01:23.203633Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "justice",
-      "section_label": "Justice, droits et contrôle",
-      "section_strength": 2,
-      "matched_signals": [
-        "public_decision",
-        "accountability"
-      ],
-      "score_reasons": [
         "publié depuis moins de 36 heures",
         "décision ou réforme publique",
-        "contrôle, droits ou responsabilité publique"
+        "changement, alerte ou échéance"
       ],
       "related_items": []
     },
     {
-      "item_id": "ee564dc30267f07c49b74fed",
-      "source_id": "het_nieuwsblad",
-      "source_name": "Het Nieuwsblad",
+      "item_id": "c7e4bd87a0d29185e402bc55",
+      "source_id": "hln",
+      "source_name": "Het Laatste Nieuws",
       "source_class": "news_media",
       "institution_level": "national",
       "geography": "Belgique",
       "official_status": "editorial_media",
       "access_model": "mixed_paywall",
-      "endpoint_id": "het_nieuwsblad_rss",
+      "endpoint_id": "hln_rss",
       "endpoint_label": "Nieuwsfeed",
-      "content_scope": "actualités|presse|terrain",
+      "content_scope": "actualités|presse|Belgique",
       "language": "nl",
-      "title": "Meer camera’s, een drone en kogelwerende vesten: politiezone investeert in 2027 liefst 700.000 euro",
-      "url": "https://www.nieuwsblad.be/regio/vlaams-brabant/halle-vilvoorde/londerzeel/meer-cameras-een-drone-en-kogelwerende-vesten-politiezone-investeert-in-2027-liefst-700.000-euro/166740323.html",
-      "summary": "Het politiecollege van politiezone Kapelle-op-den-Bos, Londerzeel, Meise (KLM) heeft de begroting voor 2027 goedgekeurd. Met bijna 700.000 euro aan investeringen en een verdere versterking van het personeelskader zet de politiezone volop in op verkeersveiligheid, moderne technologie en een sterke, nabije politiezorg.",
-      "published_at": "2026-12-26T09:52:25Z",
-      "retrieved_at": "2026-12-26T11:32:48.822698Z",
-      "categories": [
-        "Londerzeel"
-      ],
-      "first_seen_at": "2026-12-26T11:32:52.170722Z",
+      "title": "Wat met rellende jongeren na oudjaar? Jeugdrechter in Brussel: “Soms laat je beter iemand vrij onder voorwaarden dan een maand ‘weg te steken’”",
+      "url": "https://www.hln.be/brussel/wat-met-rellende-jongeren-na-oudjaar-jeugdrechter-in-brussel-soms-laat-je-beter-iemand-vrij-onder-voorwaarden-dan-een-maand-weg-te-steken~a648bf7d/",
+      "summary": "“Je helpt je kind geen meter vooruit door het voortdurend de hand boven het hoofd te houden.” De Brusselse jeugdrechter Tine Suykerbuyk krijgt na oudejaarsnacht niet alleen rellende jongeren, maar ook hun ouders voor zich. Ze vertelt wat hun reactie haar leert, waarom jongeren deelnemen aan rellen en hoe ze beslist welke maatregel de juiste is. “Mochten we het gevoel hebben dat het dweilen met de kraan open was, dan zouden we deze job niet volhouden.”",
+      "published_at": "2026-12-27T09:20:00Z",
+      "retrieved_at": "2026-12-27T11:40:38.216409Z",
+      "categories": [],
+      "first_seen_at": "2026-12-27T11:40:41.174374Z",
       "observation_status": "new",
       "seen_count": 1,
       "score": 14,
@@ -209,89 +170,41 @@
       "related_items": []
     },
     {
-      "item_id": "5c2eb698eb042d5a6c795f8b",
-      "source_id": "lecho",
-      "source_name": "L'Echo",
+      "item_id": "96653733d3913494cf7edcf0",
+      "source_id": "rtbf_info",
+      "source_name": "RTBF Info",
       "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
+      "institution_level": "communauté",
+      "geography": "Wallonie|Bruxelles",
       "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lecho_rss",
-      "endpoint_label": "Flux actualité",
-      "content_scope": "actualités|presse|économie|Belgique",
+      "access_model": "open",
+      "endpoint_id": "rtbf_info_rss",
+      "endpoint_label": "Flux RTBF Info",
+      "content_scope": "actualités|presse|Belgique",
       "language": "fr",
-      "title": "Édito | Plus de Belgique, pas plus de chaos",
-      "url": "https://www.lecho.be/r/t/1/id/10710400",
-      "summary": "PS et MR sont d’accord sur une chose: ils ne veulent pas de nouveau round institutionnel. Ils ont raison. L’urgence est budgétaire. Ensuite, il sera temps de se demander comment on veut faire évoluer l'État, sans tabous, pour plus d’efficacité.",
-      "published_at": "2026-12-25T10:45:32Z",
-      "retrieved_at": "2026-12-25T12:01:20.967483Z",
+      "title": "Bangladesh: condamnée à mort, l'ex-Première ministre Sheikh Hasina sera \"immédiatement arrêtée\" si elle revient",
+      "url": "https://www.rtbf.be/article/bangladesh-condamnee-a-mort-l-ex-premiere-ministre-sheikh-hasina-sera-immediatement-arretee-si-elle-revient-11835039",
+      "summary": "\"Si quiconque ayant commis un crime est aperçu à la frontière, lui ou elle sera arrêté en vertu de la loi relative aux...",
+      "published_at": "2026-12-27T07:01:26Z",
+      "retrieved_at": "2026-12-27T11:40:39.131006Z",
       "categories": [
-        "Opinions"
+        "SOCIETE"
       ],
-      "first_seen_at": "2026-12-25T12:01:23.203633Z",
-      "observation_status": "cached",
+      "first_seen_at": "2026-12-27T11:40:41.174374Z",
+      "observation_status": "new",
       "seen_count": 1,
       "score": 14,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
-      "section_strength": 2,
+      "section_strength": 4,
       "matched_signals": [
-        "public_decision",
-        "change_alert"
+        "public_decision"
       ],
       "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique"
       ],
       "related_items": []
-    },
-    {
-      "item_id": "02f9ae13ab4fbdf29ac58947",
-      "source_id": "rwlp",
-      "source_name": "Réseau wallon de lutte contre la pauvreté",
-      "source_class": "civil_society",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "civil_society",
-      "access_model": "",
-      "endpoint_id": "rwlp_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|pauvreté|réformes",
-      "language": "fr",
-      "title": "J4 Viva les DROITS 2026",
-      "url": "https://rwlp.be/j2-viva-les-droits-2026-2/",
-      "summary": "Viva les Droits 2026 - J4 Viva les Droits - Démontons la méritocratie! 1/ de 8h15 à 10h Méritocratie et extrême droite2/ de 10h15 à 12h Méritocratie...",
-      "published_at": "2026-12-25T09:40:23Z",
-      "retrieved_at": "2026-12-25T12:01:18.704911Z",
-      "categories": [
-        "2026",
-        "Evénements passés",
-        "Traces audio-visuelles-ecrits"
-      ],
-      "first_seen_at": "2026-12-25T12:01:23.203633Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 11,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type actualités",
-        "publié depuis moins de 36 heures"
-      ],
-      "related_items": [
-        {
-          "source_id": "rwlp",
-          "source_name": "Réseau wallon de lutte contre la pauvreté",
-          "title": "J4 Viva les DROITS 2026",
-          "url": "https://rwlp.be/j4-viva-les-droits-2026/"
-        }
-      ]
     }
   ]
 }
