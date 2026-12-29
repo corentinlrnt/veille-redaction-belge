@@ -1,11 +1,11 @@
 # Santé des accès
 
-Généré le `2026-12-28T14:11:53.456610Z` par `veille-redaction-belge/0.1.0`.
+Généré le `2026-12-29T13:31:29.236761Z` par `veille-redaction-belge/0.1.0`.
 
 - Accès configurés et actifs : **286**
 - Accès testés : **286**
-- Accès opérationnels : **233**
-- Accès en erreur ou bloqués : **53**
+- Accès opérationnels : **231**
+- Accès en erreur ou bloqués : **55**
 - Flux candidats découverts : **100**
 
 | Source | Accès | Statut | HTTP | Format attendu → reçu | Robots | Flux trouvés |
@@ -56,8 +56,8 @@ Généré le `2026-12-28T14:11:53.456610Z` par `veille-redaction-belge/0.1.0`.
 | CD&V | Flux des actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Centre fédéral d'expertise des soins de santé | Communiqués de presse | `ok` | 200 | `html → html` | `allowed` | 0 |
 | CGSLB-Syndicat libéral | Presse | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Chambre des représentants | Agenda de la séance plénière | `ok` | 200 | `html → html` | `allowed` | 0 |
-| Chambre des représentants | Agenda des commissions | `ok` | 200 | `html → html` | `allowed` | 0 |
+| Chambre des représentants | Agenda de la séance plénière | `http_error` | 403 | `html → unknown` | `allowed` | 0 |
+| Chambre des représentants | Agenda des commissions | `http_error` | 403 | `html → unknown` | `allowed` | 0 |
 | Chambre des représentants | Réunions vidéo planifiées | `ok` | 200 | `chamber_live → json` | `unknown` | 0 |
 | CIRÉ | Communiqués de presse | `ok` | 200 | `rss → rss` | `allowed` | 0 |
 | Collectif Accessibilité Wallonie Bruxelles | Actualités | `ok` | 200 | `rss → rss` | `allowed` | 0 |
