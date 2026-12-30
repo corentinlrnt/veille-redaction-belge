@@ -1,66 +1,25 @@
 {
   "schema_version": 1,
   "generator": "veille-redaction-belge/briefing-0.1.0",
-  "generated_at": "2026-12-29T13:25:23.741325Z",
+  "generated_at": "2026-12-30T12:41:02.686540Z",
   "summary": {
-    "collected_items": 3081,
-    "selected_items": 24,
-    "excluded_items": 1,
+    "collected_items": 3048,
+    "selected_items": 26,
+    "excluded_items": 2,
     "excluded_by_rule": {
-      "actualité étrangère sans angle belge ou effet concret identifié": 1
+      "actualité étrangère sans angle belge ou effet concret identifié": 2
     },
     "minimum_score": 10,
     "minimum_score_by_source_class": {
       "news_media": 14
     },
     "by_section": {
-      "politics": 17,
-      "justice": 3,
-      "economy": 4
+      "politics": 16,
+      "economy": 6,
+      "justice": 4
     }
   },
   "items": [
-    {
-      "item_id": "f79aad706bc40aeefaeb8265",
-      "source_id": "cwape",
-      "source_name": "Commission wallonne pour l'Énergie",
-      "source_class": "regulator",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "official_public",
-      "access_model": "",
-      "endpoint_id": "cwape_rss",
-      "endpoint_label": "Flux des documents récents",
-      "content_scope": "décisions|avis|publications",
-      "language": "fr",
-      "title": "Tarifs de transport de l’électricité: une hausse prévue en 2027",
-      "url": "https://www.cwape.be/documents-recents/tarifs-de-transport-de-lelectricite-une-hausse-prevue-en-2027",
-      "summary": "Tarifs de transport de l’électricité: une hausse prévue en 2027 aesp 28-12-2026 Tarifs de transport de l’électricité: une hausse prévue en 2027 28-12-2026 La CWaPE a approuvé les tarifs de refacturation des coûts de transport de l’électricité des cinq gestionnaires de réseau de distribution wallons pour l'année 2027. Pour un ménage de référence raccordé en basse tension, leur évolution représente une augmentation de 18 euros par an. Des tarifs identiques pour les cinq gestionnaires de réseau La CWaPE a approuvé, par sa décision CD-26l10-CWaPE-1342, les propositions de tarifs de refacturation…",
-      "published_at": "2026-12-28T02:30:29Z",
-      "retrieved_at": "2026-12-29T13:25:16.122551Z",
-      "categories": [],
-      "first_seen_at": "2026-12-28T14:01:39.979012Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 31,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [
-        "public_decision",
-        "citizen_impact",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type décisions",
-        "contenu de type avis",
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
-      ],
-      "related_items": []
-    },
     {
       "item_id": "01b7c10b1920ccac66b46470",
       "source_id": "cwape",
@@ -78,12 +37,12 @@
       "url": "https://www.cwape.be/documents-recents/dossier-de-presse-changements-en-2027-pour-les-tarifs-de-distribution-et-de",
       "summary": "Dossier de presse: Changements en 2027 pour les tarifs de distribution et de transport pour l’électricité et le gaz en Wallonie acso 29-12-2026 Dossier de presse: Changements en 2027 pour les tarifs de distribution et de transport pour l’électricité et le gaz en Wallonie 29-12-2026 De nouvelles grilles tarifaires relatives aux tarifs de distribution d'électricité et de gaz de quatre GRD wallons, ainsi qu’aux tarifs de transport de l'électricité, entreront en vigueur au 1er janvier 2027. La CWaPE a rassemblé dans un dossier de presse les informations essentielles pour apporter les éclairages…",
       "published_at": "2026-12-29T08:50:53Z",
-      "retrieved_at": "2026-12-29T13:25:16.122551Z",
+      "retrieved_at": "2026-12-30T12:40:53.254915Z",
       "categories": [],
       "first_seen_at": "2026-12-29T13:25:23.304807Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 24,
+      "observation_status": "existing",
+      "seen_count": 2,
+      "score": 21,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 6,
@@ -94,8 +53,88 @@
         "producteur institutionnel ou collectif identifié",
         "contenu de type décisions",
         "contenu de type avis",
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "42120ff9707082c15ff63ca4",
+      "source_id": "la_libre",
+      "source_name": "La Libre Belgique",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "la_libre_rss",
+      "endpoint_label": "Flux Belgique",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "fr",
+      "title": "Le contrôle technique bientôt autorisé dans des garages agréés en Flandre",
+      "url": "https://www.lalibre.be/belgique/societe/2026/12/29/le-controle-technique-bientot-autorise-dans-des-garages-agrees-en-flandre-AYCNJDOEGBHVVFZNIJZOXIVKWQ/",
+      "summary": "Le gouvernement flamand a approuvé, lors de son dernier Conseil des ministres avant les vacances de fin d'année, l'avant-projet de décret autorisant le contrôle technique dans des garages agréés, annonce la ministre régionale de la Mobilité Annick De Ridder mardi. Il s'agit de la deuxième phase de la réforme du contrôle technique au nord du pays, après l'instauration du passage tous les deux ans, au lieu de chaque année....",
+      "published_at": "2026-12-29T14:36:30Z",
+      "retrieved_at": "2026-12-30T12:40:57.698300Z",
+      "categories": [
+        "Société"
+      ],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 20,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 10,
+      "matched_signals": [
+        "public_decision",
+        "accountability",
+        "agenda"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 24 heures",
+        "décision ou réforme publique",
+        "contrôle, droits ou responsabilité publique",
+        "agenda institutionnel proche"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "af6b019710993510214f2e5b",
+      "source_id": "de_tijd",
+      "source_name": "De Tijd",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "de_tijd_rss",
+      "endpoint_label": "Algemeen nieuws",
+      "content_scope": "actualités|presse|économie",
+      "language": "nl",
+      "title": "CM-patiënt betaalt straks fors meer voor tandprothesen en -implantaten",
+      "url": "https://www.tijd.be/r/t/1/id/10710854",
+      "summary": "De Christelijke Mutualiteit schroeft de terugbetaling voor tandprothesen en -implantaten vanaf 1 januari stevig terug. De kosten werden te groot en zetten andere terugbetalingen onder druk, klinkt het. ‘Ze hebben het onderschat.’",
+      "published_at": "2026-12-30T09:28:22Z",
+      "retrieved_at": "2026-12-30T12:40:58.748995Z",
+      "categories": [
+        "Politiek & Economie"
+      ],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 18,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 8,
+      "matched_signals": [
+        "citizen_impact",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "changement, alerte ou échéance"
       ],
       "related_items": []
     },
@@ -121,9 +160,9 @@
         "Auto-moto"
       ],
       "first_seen_at": "2026-12-29T13:25:23.304807Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 21,
+      "score": 18,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 2,
@@ -133,9 +172,163 @@
         "change_alert"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population",
         "contrôle, droits ou responsabilité publique",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "c8d1e7f9b3ecc4fc5669d053",
+      "source_id": "de_tijd",
+      "source_name": "De Tijd",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "de_tijd_rss",
+      "endpoint_label": "Algemeen nieuws",
+      "content_scope": "actualités|presse|économie",
+      "language": "nl",
+      "title": "Ook zonder loonindexering stijgt uw nettoloon wellicht in januari",
+      "url": "https://www.tijd.be/r/t/1/id/10710967",
+      "summary": "De fiscale hervorming, samen met de indexering van de belastingschalen, zorgt vanaf januari voor een hoger nettoloon. Volgens simulaties van SD Worx bij negen verschillende profielen stijgt het nettoloon bij een gelijkblijvend brutoloon met 14 tot 40 euro.",
+      "published_at": "2026-12-30T09:59:00Z",
+      "retrieved_at": "2026-12-30T12:40:58.748995Z",
+      "categories": [
+        "Netto"
+      ],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 17,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 2,
+      "matched_signals": [
+        "public_decision",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "52d138b2e1b25df9c21d817a",
+      "source_id": "vrt_nws",
+      "source_name": "VRT NWS",
+      "source_class": "news_media",
+      "institution_level": "communauté",
+      "geography": "Flandre|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "open",
+      "endpoint_id": "vrt_nws_rss",
+      "endpoint_label": "Flux VRT NWS",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "nl",
+      "title": "Economische Inspectie start onderzoek naar Telenet: ombudsdienst kreeg al 300 klachten over digitale facturen",
+      "url": "https://vrtnws.be/p.ew4YJWOLP",
+      "summary": "De Economische Inspectie onderzoekt of Telenet de overstap naar digitale facturen correct uitvoert. Dat schrijft Het Laatste Nieuws en bevestigt ontslagnemend minister van Consumentenzaken Rob Beenders. Klanten die toch een papieren factuur willen, botsen op problemen, hoewel Telenet uitzonderingen had beloofd. De ombudsdienst kreeg al 300 klachten binnen.",
+      "published_at": "2026-12-30T09:38:54Z",
+      "retrieved_at": "2026-12-30T12:40:58.882799Z",
+      "categories": [],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 17,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 4,
+      "matched_signals": [
+        "citizen_impact",
+        "evidence"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "chiffres, étude ou évaluation"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "787426465360506d7a8d39bf",
+      "source_id": "lavenir",
+      "source_name": "L'Avenir",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "lavenir_rss",
+      "endpoint_label": "Flux Belgique",
+      "content_scope": "actualités|presse|Belgique|terrain",
+      "language": "fr",
+      "title": "Bonne nouvelle pour terminer l'année: le mazout de chauffage baisse, 950€ d'économie depuis le pic d'octobre (infographies)",
+      "url": "https://www.lavenir.net/actu/conso/2026/12/30/bonne-nouvelle-pour-terminer-lannee-le-mazout-de-chauffage-baisse-950-deconomie-depuis-le-pic-doctobre-infographies-EI4O6H5CSNGX5HGKC4QCGU2OOQ/",
+      "summary": "Le mazout de chauffage baisse de 3 centimes en Belgique à partir de ce jeudi 31 décembre 2026. Les prix à la pompe restent stables pour terminer l'année....",
+      "published_at": "2026-12-30T08:12:48Z",
+      "retrieved_at": "2026-12-30T12:40:59.814974Z",
+      "categories": [
+        "Conso"
+      ],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 17,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 6,
+      "matched_signals": [
+        "citizen_impact",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "64148884dfaf0b21997da13c",
+      "source_id": "sudinfo",
+      "source_name": "Sudinfo",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "sudinfo_rss",
+      "endpoint_label": "Flux principal",
+      "content_scope": "actualités|presse|terrain",
+      "language": "fr",
+      "title": "La Wallonie est la plus impactée: les ventes sont en baisse dans l’immobilier... mais les prix continuent d’augmenter en Belgique",
+      "url": "https://www.sudinfo.be/id1246277/article/2026-12-30/la-wallonie-est-la-plus-impactee-les-ventes-sont-en-baisse-dans-limmobilier-mais",
+      "summary": "Comme pressenti, les Belges ont été moins nombreux à acheter un logement en 2026. C’est en Wallonie que les ventes ralentissent le plus. Pour autant, les prix du marché continuent d’augmenter.",
+      "published_at": "2026-12-30T05:00:00Z",
+      "retrieved_at": "2026-12-30T12:40:58.722710Z",
+      "categories": [
+        "Belgique"
+      ],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 16,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 4,
+      "matched_signals": [
+        "citizen_impact",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 12 heures",
+        "impact concret pour la population",
         "changement, alerte ou échéance"
       ],
       "related_items": []
@@ -160,9 +353,9 @@
       "retrieved_at": "2026-12-29T13:25:20.585876Z",
       "categories": [],
       "first_seen_at": "2026-12-29T13:25:23.304807Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 18,
+      "score": 16,
       "section_id": "justice",
       "section_label": "Justice, droits et contrôle",
       "section_strength": 4,
@@ -172,10 +365,444 @@
         "agenda"
       ],
       "score_reasons": [
-        "publié depuis moins de 12 heures",
+        "publié depuis moins de 36 heures",
         "contrôle, droits ou responsabilité publique",
         "changement, alerte ou échéance",
         "agenda institutionnel proche"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "07fb5f95629c7dc803c6318e",
+      "source_id": "lecho",
+      "source_name": "L'Echo",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "lecho_rss",
+      "endpoint_label": "Flux actualité",
+      "content_scope": "actualités|presse|économie|Belgique",
+      "language": "fr",
+      "title": "À suivre ce mercredi 31 décembre",
+      "url": "https://www.lecho.be/r/t/1/id/10710986",
+      "summary": "L’agenda est réduit à sa plus simple expression. Séance boursière écourtée pour les marchés d’Euronext. Un indice d’activité chinois et des données du marché de l’emploi américain au menu.",
+      "published_at": "2026-12-30T12:19:40Z",
+      "retrieved_at": "2026-12-30T12:40:59.000715Z",
+      "categories": [
+        "Les marchés"
+      ],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 15,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 6,
+      "matched_signals": [
+        "citizen_impact",
+        "agenda"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "agenda institutionnel proche"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "9bd9ef737f43272735698a88",
+      "source_id": "gva",
+      "source_name": "Gazet van Antwerpen",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Flandre",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "gva_rss",
+      "endpoint_label": "Nieuwsfeed",
+      "content_scope": "actualités|presse|terrain",
+      "language": "nl",
+      "title": "Slaapapneu-onderzoek kan vanaf 1 januari in je eigen bed: “Nobel, maar dit gaat voor chaos zorgen”",
+      "url": "https://www.gva.be/gezondheid/slaapapneu-onderzoek-kan-vanaf-1-januari-in-je-eigen-bed-nobel-maar-dit-gaat-voor-chaos-zorgen/166881980.html",
+      "summary": "Snurken, hoofdpijn bij het opstaan, moe overdag. Mensen met een vermoeden van slaapapneu hoeven binnenkort niet altijd meer naar het ziekenhuis voor een slaaponderzoek. Vanaf 1 januari 2027 kan dat ook thuis, in het eigen bed. “Een nobel streven, maar dit gaat voor chaos zorgen.”",
+      "published_at": "2026-12-30T10:53:22Z",
+      "retrieved_at": "2026-12-30T12:40:58.789019Z",
+      "categories": [
+        "Gezondheid"
+      ],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 15,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 2,
+      "matched_signals": [
+        "evidence",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "chiffres, étude ou évaluation",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": [
+        {
+          "source_id": "hbvl",
+          "source_name": "Het Belang van Limburg",
+          "title": "Slaapapneu-onderzoek kan vanaf 1 januari in je eigen bed: “Nobel, maar dit gaat voor chaos zorgen”",
+          "url": "https://www.hbvl.be/gezondheid/slaapapneu-onderzoek-kan-vanaf-1-januari-in-je-eigen-bed-nobel-maar-dit-gaat-voor-chaos-zorgen/166881981.html"
+        },
+        {
+          "source_id": "het_nieuwsblad",
+          "source_name": "Het Nieuwsblad",
+          "title": "Slaapapneu-onderzoek kan vanaf 1 januari in je eigen bed: “Nobel, maar dit gaat voor chaos zorgen”",
+          "url": "https://www.nieuwsblad.be/gezondheid/slaapapneu-onderzoek-kan-vanaf-1-januari-in-je-eigen-bed-nobel-maar-dit-gaat-voor-chaos-zorgen/166836978.html"
+        }
+      ]
+    },
+    {
+      "item_id": "3adc4a037f2dd20a7efbcebf",
+      "source_id": "sudinfo",
+      "source_name": "Sudinfo",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "sudinfo_rss",
+      "endpoint_label": "Flux principal",
+      "content_scope": "actualités|presse|terrain",
+      "language": "fr",
+      "title": "Vers la fin des soldes comme on les a toujours connus? Plusieurs experts appellent à revoir le concept face à la « standardisation des promotions toute l’année »",
+      "url": "https://www.sudinfo.be/id1246324/article/2026-12-30/vers-la-fin-des-soldes-comme-les-toujours-connus-plusieurs-experts-appellent",
+      "summary": "À la veille des soldes, un sondage du SNI montre que 47,4 % des commerçants belges redoutent une baisse de chiffre d’affaires, sur fond de promotions omniprésentes toute l’année.",
+      "published_at": "2026-12-30T09:24:25Z",
+      "retrieved_at": "2026-12-30T12:40:58.722710Z",
+      "categories": [
+        "Conso"
+      ],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 15,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 2,
+      "matched_signals": [
+        "evidence",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "chiffres, étude ou évaluation",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "26621edc339d7b116f176368",
+      "source_id": "lavenir",
+      "source_name": "L'Avenir",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "lavenir_rss",
+      "endpoint_label": "Flux Belgique",
+      "content_scope": "actualités|presse|Belgique|terrain",
+      "language": "fr",
+      "title": "Prix de l'immobilier en Belgique: une maison coûtait 3,6 % plus cher en 2026",
+      "url": "https://www.lavenir.net/actu/conso/2026/12/30/une-maison-coutait-36-plus-cher-en-2026-JGYF65W2JJCOFHX5M6D3IIS22Y/",
+      "summary": "La Fédération du notariat a révélé son baromètre pour l’année (presque) écoulée: le prix des maisons a augmenté… mais on en a vendu moins....",
+      "published_at": "2026-12-30T05:00:00Z",
+      "retrieved_at": "2026-12-30T12:40:59.814974Z",
+      "categories": [
+        "Conso"
+      ],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 15,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 2,
+      "matched_signals": [
+        "citizen_impact",
+        "evidence"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 12 heures",
+        "impact concret pour la population",
+        "chiffres, étude ou évaluation"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "096ba331e5a30044e3082628",
+      "source_id": "de_standaard",
+      "source_name": "De Standaard",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "de_standaard_rss",
+      "endpoint_label": "Binnenland",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "nl",
+      "title": "Op controle tegen huisjesmelkerij: “600 euro per maand voor een matras”",
+      "url": "https://www.standaard.be/binnenland/op-controle-tegen-huisjesmelkerij-600-euro-per-maand-voor-een-matras/166837017.html",
+      "summary": "Ze werken op onze bouwwerven, in onze slachthuizen en distributiecentra, maar waar ze na hun werk verblijven, blijft onzichtbaar. Schimmige uitzendkantoren en makelaars bieden arbeidsmigranten ‘bed en business’ aan. Limburgse gemeenten worstelen om de excessen aan te pakken.",
+      "published_at": "2026-12-29T22:59:00Z",
+      "retrieved_at": "2026-12-30T12:41:00.117487Z",
+      "categories": [
+        "Binnenland"
+      ],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 15,
+      "section_id": "justice",
+      "section_label": "Justice, droits et contrôle",
+      "section_strength": 2,
+      "matched_signals": [
+        "citizen_impact",
+        "accountability"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 24 heures",
+        "impact concret pour la population",
+        "contrôle, droits ou responsabilité publique"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "35f9966205fb5c0df6d07512",
+      "source_id": "lavenir",
+      "source_name": "L'Avenir",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "lavenir_rss",
+      "endpoint_label": "Flux Belgique",
+      "content_scope": "actualités|presse|Belgique|terrain",
+      "language": "fr",
+      "title": "Un corps sans vie retrouvé dans un logement: enquête sur le décès suspect d'une femme à Gand",
+      "url": "https://www.lavenir.net/actu/belgique/2026/12/29/un-corps-sans-vie-retrouve-dans-un-logement-enquete-sur-le-deces-suspect-dune-femme-a-gand-75M2UYACXVFWZPKLVIWOCTAHRM/",
+      "summary": "Une enquête a été ouverte mardi à Ledeberg, section de la ville de Gand, à la suite du décès d'une femme de 42 ans dont les circonstances restent encore inexpliquées, a précisé en soirée le parquet de Flandre orientale....",
+      "published_at": "2026-12-29T20:20:37Z",
+      "retrieved_at": "2026-12-30T12:40:59.814974Z",
+      "categories": [
+        "Belgique"
+      ],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 15,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 4,
+      "matched_signals": [
+        "citizen_impact",
+        "evidence"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 24 heures",
+        "impact concret pour la population",
+        "chiffres, étude ou évaluation"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "a00f4d6a114712ca97e61fec",
+      "source_id": "vrt_nws",
+      "source_name": "VRT NWS",
+      "source_class": "news_media",
+      "institution_level": "communauté",
+      "geography": "Flandre|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "open",
+      "endpoint_id": "vrt_nws_rss",
+      "endpoint_label": "Flux VRT NWS",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "nl",
+      "title": "Roeselaarse persfotograaf Stefaan Beel (68) gaat na 44 jaar met pensioen: \"Het tofste beroep ter wereld\"",
+      "url": "https://vrtnws.be/p.DYMEyQOJw",
+      "summary": "Na 44 jaar als lokale persfotograaf gaat Stefaan Beel uit Roeselare met pensioen. Hij leverde al die jaren beelden voor Het Nieuwsblad en De Weekbode. \"De combinatie van vakkennis en ontmoeting zorgt ervoor dat ik jarenlang het tofste beroep ter wereld mocht uitoefenen\", zegt Beel.",
+      "published_at": "2026-12-29T19:35:30Z",
+      "retrieved_at": "2026-12-30T12:40:58.882799Z",
+      "categories": [],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 15,
+      "section_id": "justice",
+      "section_label": "Justice, droits et contrôle",
+      "section_strength": 2,
+      "matched_signals": [
+        "citizen_impact",
+        "accountability"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 24 heures",
+        "impact concret pour la population",
+        "contrôle, droits ou responsabilité publique"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "3a928bca93f9f29d522a1b0b",
+      "source_id": "lecho",
+      "source_name": "L'Echo",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "lecho_rss",
+      "endpoint_label": "Flux actualité",
+      "content_scope": "actualités|presse|économie|Belgique",
+      "language": "fr",
+      "title": "L’Europe franchit un cap majeur dans la lutte contre la déforestation",
+      "url": "https://www.lecho.be/r/t/1/id/10710973",
+      "summary": "Unique en son genre, le règlement européen contre la déforestation importée est entré en vigueur ce mercredi. Il a déjà des effets mesurables, mais son efficacité dépendra de sa mise en œuvre.",
+      "published_at": "2026-12-30T12:12:15Z",
+      "retrieved_at": "2026-12-30T12:40:59.000715Z",
+      "categories": [
+        "Economie & Politique"
+      ],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 14,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 6,
+      "matched_signals": [
+        "public_decision"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "2fa069a3ba9d22bd6c4fdcd3",
+      "source_id": "qu4tre",
+      "source_name": "Qu4tre",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie",
+      "official_status": "editorial_media",
+      "access_model": "open",
+      "endpoint_id": "qu4tre_rss",
+      "endpoint_label": "Flux des actualités",
+      "content_scope": "actualités|presse|terrain|politique|économie",
+      "language": "fr",
+      "title": "Les inondations des 30 et 31 mai 2026 reconnues calamité naturelle publique",
+      "url": "https://www.qu4tre.be/infos/divers/les-inondations-des-30-et-31-mai-2026-reconnues-calamite-naturelle-publique/2018278",
+      "summary": "Les habitants concernés d'Amay, Engis, Flémalle, Huy, Marchin, Modave, Nandrin, Tinlot, et Wanze pourront introduire une demande de réparation suite aux inondations des 30 et 31 mai 2026. Elle doit être introduite pour le 28 février au plus tard. En mai dernier, suite à de violents orages, de nombreuses communes wallonnes avaient été touchées par des inondations mais aussi, pour certaines, par une tornade et des chutes de grêlons. L’arrêté du Gouvernement wallon reconnaissant ces événements comme calamité naturelle publique et délimitant son étendue géographique a été adopté le 12 novembre…",
+      "published_at": "2026-12-30T08:41:00Z",
+      "retrieved_at": "2026-12-30T12:41:01.452649Z",
+      "categories": [
+        "Divers"
+      ],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 14,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 4,
+      "matched_signals": [
+        "public_decision"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "6a1e95af88e7370d553a3132",
+      "source_id": "le_soir",
+      "source_name": "Le Soir",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "le_soir_rss",
+      "endpoint_label": "Flux principal",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "fr",
+      "title": "Faute de F-35, Theo Francken accélère ses achats de munitions",
+      "url": "https://www.lesoir.be/790891/article/2026-12-30/faute-de-f-35-theo-francken-accelere-ses-achats-de-munitions",
+      "summary": "La Défense belge accélère ses achats de munitions pour compenser l’absence d’accord sur les F-35, les drones MQ-9B et les véhicules CaMo supplémentaires.",
+      "published_at": "2026-12-30T07:44:49Z",
+      "retrieved_at": "2026-12-30T12:40:57.425715Z",
+      "categories": [
+        "Politique"
+      ],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 14,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 4,
+      "matched_signals": [
+        "public_decision"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "5ed5d3d34cc8c570db64e6b6",
+      "source_id": "de_standaard",
+      "source_name": "De Standaard",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "de_standaard_rss",
+      "endpoint_label": "Binnenland",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "nl",
+      "title": "Tevredenheid stijgt bij treinreizigers, maar “er is nog veel verbetering mogelijk”",
+      "url": "https://www.standaard.be/binnenland/tevredenheid-stijgt-bij-treinreizigers-maar-er-is-nog-veel-verbetering-mogelijk/166838929.html",
+      "summary": "Bijna drie op de vier reizigers zijn tevreden over de dienstverlening van de NMBS. Volgens de spoorwegorganisatie is dat te danken aan meer en stiptere treinen. Toch is er volgens de reizigersorganisatie TreinTramBus nog werk aan de winkel.",
+      "published_at": "2026-12-29T14:15:00Z",
+      "retrieved_at": "2026-12-30T12:41:00.117487Z",
+      "categories": [
+        "Binnenland"
+      ],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 14,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 2,
+      "matched_signals": [
+        "citizen_impact",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 24 heures",
+        "impact concret pour la population",
+        "changement, alerte ou échéance"
       ],
       "related_items": []
     },
@@ -201,9 +828,9 @@
         "Binnenland"
       ],
       "first_seen_at": "2026-12-29T13:25:23.304807Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 17,
+      "score": 14,
       "section_id": "justice",
       "section_label": "Justice, droits et contrôle",
       "section_strength": 4,
@@ -212,7 +839,7 @@
         "accountability"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "chiffres, étude ou évaluation",
         "contrôle, droits ou responsabilité publique"
       ],
@@ -257,388 +884,6 @@
         "Westflandern"
       ],
       "first_seen_at": "2026-12-29T13:25:23.304807Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 17,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "citizen_impact",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "impact concret pour la population",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "76d44db5def7a4e1c5b26cf6",
-      "source_id": "la_libre",
-      "source_name": "La Libre Belgique",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "la_libre_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Le nombre de chômeurs indemnisés chute de 38 % en Belgique: Bruxelles et la Wallonie particulièrement concernées",
-      "url": "https://www.lalibre.be/belgique/societe/2026/12/28/le-nombre-de-chomeurs-indemnises-chute-de-38-en-belgique-bruxelles-et-la-wallonie-particulierement-concernees-DB3Y77AZCFDBBNGOJMLUL6DQVU/",
-      "summary": "Les derniers chiffres de l'Onem témoignent des effets de la réforme du chômage menée par le gouvernement fédéral. Depuis le début de l'année 2026, plus de 143.000 personnes ont déjà atteint la fin de leur droit aux allocations....",
-      "published_at": "2026-12-28T14:11:39Z",
-      "retrieved_at": "2026-12-29T13:25:19.611038Z",
-      "categories": [
-        "Société"
-      ],
-      "first_seen_at": "2026-12-29T13:25:23.304807Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 17,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "bf786beee8e8f4fb91e9570f",
-      "source_id": "vrt_nws",
-      "source_name": "VRT NWS",
-      "source_class": "news_media",
-      "institution_level": "communauté",
-      "geography": "Flandre|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "vrt_nws_rss",
-      "endpoint_label": "Flux VRT NWS",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Vaticaan heeft nieuwe inwoner: paus Leo XIV krijgt chow chow-pup Max cadeau",
-      "url": "https://vrtnws.be/p.ZWKmMVE63",
-      "summary": "Het Vaticaan heeft er een nieuwe inwoner bij: Max, een witte chow chow-pup. Dat meldt Vatican News op sociale media. Het dier is een geschenk voor paus Leo XIV van een anonieme afzender. Vanaf nu zijn alle werknemers in het Vaticaan dan ook verantwoordelijk voor de zorg voor Max.",
-      "published_at": "2026-12-29T10:11:38Z",
-      "retrieved_at": "2026-12-29T13:25:20.585876Z",
-      "categories": [],
-      "first_seen_at": "2026-12-29T13:25:23.304807Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 2,
-      "matched_signals": [
-        "citizen_impact",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "impact concret pour la population",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "2091b0ca225b5e61f1a0d6ca",
-      "source_id": "hln",
-      "source_name": "Het Laatste Nieuws",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "hln_rss",
-      "endpoint_label": "Nieuwsfeed",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Annelies (43) wil besparen op energie en boodschappen, experts geven advies: “Draai je elke dag een wasmachine, scheelt dat met zonnepanelen 90 euro per jaar”",
-      "url": "https://www.hln.be/mijn-geld/annelies-43-wil-besparen-op-energie-en-boodschappen-experts-geven-advies-draai-je-elke-dag-een-wasmachine-scheelt-dat-met-zonnepanelen-90-euro-per-jaar~a17c40e6/",
-      "summary": "Annelies Van Hyfte (43) uit Deinze geeft elke maand een goeie 200 euro uit in de supermarkt. Ze eet vegetarisch én glutenvrij. “Waar vind ik zulke duurdere producten tegen een betaalbare prijs?”, vraagt ze aan supermarktexpert Pierre-Alexandre Billiet (Gondola). Voor energie-expert Alex Polfliet heeft ze nog een andere vraag: “Ik heb zonnepanelen geplaatst. Past mijn huidige energiecontract daar nog bij en is een batterij interessant?”",
-      "published_at": "2026-12-28T13:00:00Z",
-      "retrieved_at": "2026-12-28T14:01:35.262388Z",
-      "categories": [],
-      "first_seen_at": "2026-12-28T14:01:39.979012Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 8,
-      "matched_signals": [
-        "citizen_impact",
-        "accountability"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "impact concret pour la population",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "e7b63517c23f5f3b39a35b3b",
-      "source_id": "dhnet",
-      "source_name": "DH Les Sports+",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "dhnet_rss",
-      "endpoint_label": "Flux actualités",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Un rapport inquiétant: le bien-être des Belges francophones à son plus bas depuis 2015",
-      "url": "https://www.dhnet.be/actu/belgique/2026/12/28/une-enquete-inquietante-le-bien-etre-des-belges-francophones-a-son-plus-bas-depuis-2015-UDVG5WG56BEK5NSQIF3S4PZWKY/",
-      "summary": "L'indice de bien-être des Belges francophones est à son niveau le plus bas en dix ans: il s'établissait en 2026 à 51,3 contre 56,9 en 2015, selon le baromètre de Solidaris. La mutualité socialiste constate une dégradation qui touche à la fois la santé mentale, les conditions de vie, la confiance en l'avenir et au rôle protecteur de l'Etat....",
-      "published_at": "2026-12-28T15:07:58Z",
-      "retrieved_at": "2026-12-29T13:25:19.924891Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2026-12-29T13:25:23.304807Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "citizen_impact",
-        "evidence"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "impact concret pour la population",
-        "chiffres, étude ou évaluation"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "fddcb13beb7f53e68456448b",
-      "source_id": "dhnet",
-      "source_name": "DH Les Sports+",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "dhnet_rss",
-      "endpoint_label": "Flux actualités",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Les deux policiers bruxellois interpellés samedi sont placés en détention préventive",
-      "url": "https://www.dhnet.be/actu/belgique/2026/12/28/les-deux-policiers-bruxellois-interpelles-samedi-sont-places-en-detention-preventive-LCOUX5FMVZGKDKIW6QQNHHPOKQ/",
-      "summary": "Le parquet a décidé de ne faire aucun autre commentaire à ce stade, dans l'intérêt de l'enquête....",
-      "published_at": "2026-12-28T11:57:41Z",
-      "retrieved_at": "2026-12-29T13:25:19.924891Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2026-12-28T14:01:39.979012Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 15,
-      "section_id": "justice",
-      "section_label": "Justice, droits et contrôle",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision",
-        "evidence"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "chiffres, étude ou évaluation"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "b385cb5ade3c1db555e1f8d2",
-      "source_id": "bruzz",
-      "source_name": "BRUZZ",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "bruzz_rss",
-      "endpoint_label": "Flux général",
-      "content_scope": "actualités|presse|terrain|Bruxelles",
-      "language": "nl|fr|en",
-      "title": "Minister Van den Brandt wil strengere controles op private e-steps",
-      "url": "https://www.bruzz.be/actua/mobiliteit/minister-van-den-brandt-pleit-voor-strengere-controles-op-private-e-steps-2026-12-29",
-      "summary": "Elektrische deelsteps verdwijnen uit het Brusselse straatbeeld, maar voor private steps geldt geen verbod. Minister Van den Brandt (Groen) pleit voor strengere controle op de regels voor privésteps.",
-      "published_at": "2026-12-29T12:10:26Z",
-      "retrieved_at": "2026-12-29T13:25:20.869424Z",
-      "categories": [
-        "Mobiliteit"
-      ],
-      "first_seen_at": "2026-12-29T13:25:23.304807Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 8,
-      "matched_signals": [
-        "accountability"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "a52b8ee1acdf0fc9aaba675e",
-      "source_id": "sudinfo",
-      "source_name": "Sudinfo",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "sudinfo_rss",
-      "endpoint_label": "Flux principal",
-      "content_scope": "actualités|presse|terrain",
-      "language": "fr",
-      "title": "« Je suis plutôt d’accord… »: Maud éliminée de la « Star Academy », elle réagit aux critiques du public sur les notes des professeurs (vidéo)",
-      "url": "https://www.sudinfo.be/id1246059/article/2026-12-29/je-suis-plutot-daccord-maud-eliminee-de-la-star-academy-elle-reagit-aux",
-      "summary": "Très remontés face à ces notes, de nombreux internautes s’en sont pris directement à certains professeurs.",
-      "published_at": "2026-12-29T10:26:40Z",
-      "retrieved_at": "2026-12-29T13:25:19.899769Z",
-      "categories": [
-        "Télé"
-      ],
-      "first_seen_at": "2026-12-29T13:25:23.304807Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "public_decision"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "f5c7a920fc12f0b9dbf03e5c",
-      "source_id": "sudinfo",
-      "source_name": "Sudinfo",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "sudinfo_rss",
-      "endpoint_label": "Flux principal",
-      "content_scope": "actualités|presse|terrain",
-      "language": "fr",
-      "title": "Vous prenez le bus ou le tram en Flandre? De Lijn annonce une hausse de ses tarifs",
-      "url": "https://www.sudinfo.be/id1245976/article/2026-12-28/vous-prenez-le-bus-ou-le-tram-en-flandre-de-lijn-annonce-une-hausse-de-ses",
-      "summary": "La société flamande de transports en commun De Lijn augmentera ses tarifs dès le 1er février. Les prix grimperont en moyenne de 4,4 %, avec des hausses particulièrement importantes pour certains tickets. Voici les changements annoncés.",
-      "published_at": "2026-12-28T21:51:36Z",
-      "retrieved_at": "2026-12-29T13:25:19.899769Z",
-      "categories": [
-        "Transports"
-      ],
-      "first_seen_at": "2026-12-29T13:25:23.304807Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 2,
-      "matched_signals": [
-        "citizen_impact",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "impact concret pour la population",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "ad457ff4be0354bd7e48de66",
-      "source_id": "dhnet",
-      "source_name": "DH Les Sports+",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "dhnet_rss",
-      "endpoint_label": "Flux actualités",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "De Lijn va augmenter ses tarifs dès le mois de février: voici combien un ticket vous coûtera désormais",
-      "url": "https://www.dhnet.be/actu/belgique/2026/12/28/de-lijn-va-augmenter-ses-tarifs-des-le-mois-de-fevrier-voici-combien-un-ticket-vous-coutera-desormais-FEEN6MDKKFA5XA34JSHUFYXUE4/",
-      "summary": "De Lijn justifie ce changement de prix par l’augmentation des coûts et les besoins en investissement dans son réseau....",
-      "published_at": "2026-12-28T16:35:04Z",
-      "retrieved_at": "2026-12-29T13:25:19.924891Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2026-12-29T13:25:23.304807Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 2,
-      "matched_signals": [
-        "citizen_impact",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "impact concret pour la population",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "590449049a00d05646c5f15c",
-      "source_id": "gva",
-      "source_name": "Gazet van Antwerpen",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Flandre",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "gva_rss",
-      "endpoint_label": "Nieuwsfeed",
-      "content_scope": "actualités|presse|terrain",
-      "language": "nl",
-      "title": "Zemst investeert in aangepast meerjarenplan maar schuldenlast stijgt tot 48 miljoen “Een verantwoorde keuze met meerwaarde voor toekomstige generaties”",
-      "url": "https://www.gva.be/regio/vlaams-brabant/halle-vilvoorde/zemst/zemst-investeert-in-aangepast-meerjarenplan-maar-schuldenlast-stijgt-tot-48-miljoen-een-verantwoorde-keuze-met-meerwaarde-voor-toekomstige-generaties/166802552.html",
-      "summary": "De komende jaren investeert gemeente Zemst verder in de dienstverlening voor haar inwoners. Daarbij ligt de nadruk op de nieuwbouw van zorg- en welzijnssite Releghem.",
-      "published_at": "2026-12-28T12:48:27Z",
-      "retrieved_at": "2026-12-28T14:01:36.122690Z",
-      "categories": [
-        "Zemst"
-      ],
-      "first_seen_at": "2026-12-28T14:01:39.979012Z",
       "observation_status": "cached",
       "seen_count": 1,
       "score": 14,
@@ -654,93 +899,10 @@
         "impact concret pour la population",
         "changement, alerte ou échéance"
       ],
-      "related_items": [
-        {
-          "source_id": "het_nieuwsblad",
-          "source_name": "Het Nieuwsblad",
-          "title": "Zemst investeert in aangepast meerjarenplan maar schuldenlast stijgt tot 48 miljoen “Een verantwoorde keuze met meerwaarde voor toekomstige generaties”",
-          "url": "https://www.nieuwsblad.be/regio/vlaams-brabant/halle-vilvoorde/zemst/zemst-investeert-in-aangepast-meerjarenplan-maar-schuldenlast-stijgt-tot-48-miljoen-een-verantwoorde-keuze-met-meerwaarde-voor-toekomstige-generaties/166788939.html"
-        }
-      ]
-    },
-    {
-      "item_id": "c4e0e387ecb94d5f9da05a20",
-      "source_id": "la_libre",
-      "source_name": "La Libre Belgique",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "la_libre_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "fr",
-      "title": "Le bien-être des Belges francophones à son plus bas depuis 2015, selon Solidaris",
-      "url": "https://www.lalibre.be/belgique/societe/2026/12/28/le-bien-etre-des-belges-francophones-a-son-plus-bas-depuis-2015-selon-solidaris-LSU32UXDQJHBLPA3SDJF2OG6EA/",
-      "summary": "L'indice de bien-être des Belges francophones est à son niveau le plus bas en dix ans: il s'établissait en 2026 à 51,3 contre 56,9 en 2015, selon le baromètre de Solidaris. La mutualité socialiste constate une dégradation qui touche à la fois la santé mentale, les conditions de vie, la confiance en l'avenir et au rôle protecteur de l'Etat....",
-      "published_at": "2026-12-28T07:05:38Z",
-      "retrieved_at": "2026-12-29T13:25:19.611038Z",
-      "categories": [
-        "Société"
-      ],
-      "first_seen_at": "2026-12-28T14:01:39.979012Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 14,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "citizen_impact",
-        "evidence"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "impact concret pour la population",
-        "chiffres, étude ou évaluation"
-      ],
       "related_items": []
     },
     {
-      "item_id": "5ed723ce7008d04849a0f7e1",
-      "source_id": "vrt_nws",
-      "source_name": "VRT NWS",
-      "source_class": "news_media",
-      "institution_level": "communauté",
-      "geography": "Flandre|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "vrt_nws_rss",
-      "endpoint_label": "Flux VRT NWS",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Ludo Van Campenhout keert terug als Antwerpse districtsschepen na behandeling alcoholverslaving: \"Voelde schuld en schaamte\"",
-      "url": "https://vrtnws.be/p.oLqZvRoL6",
-      "summary": "\"In het begin voelde ik veel schuld en schaamte, maar vanaf mijn start in de opname ben ik opnieuw naar de toekomst gaan kijken.\" Zo blikt districtsschepen Ludo Van Campenhout (N-VA) terug op zijn afgelopen maanden in de ontwenningskliniek, nu hij beslist heeft om in januari weer aan de slag te gaan. \"Ik ben klaar om me opnieuw volledig te geven voor Antwerpen.\"",
-      "published_at": "2026-12-28T04:36:02Z",
-      "retrieved_at": "2026-12-28T14:01:36.205248Z",
-      "categories": [],
-      "first_seen_at": "2026-12-28T14:01:39.979012Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 0,
-      "matched_signals": [
-        "public_decision",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "e9cec767149a2593f29344b4",
+      "item_id": "90f7f7e49a951cee91399a09",
       "source_id": "de_lijn",
       "source_name": "De Lijn",
       "source_class": "public_company",
@@ -752,15 +914,15 @@
       "endpoint_label": "Flux presse",
       "content_scope": "communiqués|mobilité",
       "language": "nl",
-      "title": "De Lijn voert nieuwe tarieven in vanaf 1 februari 2027",
-      "url": "https://delijn.prezly.com/de-lijn-voert-nieuwe-tarieven-in-vanaf-1-februari-2027",
+      "title": "De Lijn verbetert busaanbod in en rond Gent vanaf 1 januari",
+      "url": "https://delijn.prezly.com/de-lijn-verbetert-busaanbod-in-en-rond-gent-vanaf-1-januari",
       "summary": "",
-      "published_at": "2026-12-28T13:42:00Z",
-      "retrieved_at": "2026-12-29T13:25:15.523604Z",
+      "published_at": "2026-12-29T14:16:00Z",
+      "retrieved_at": "2026-12-30T12:40:52.646288Z",
       "categories": [],
-      "first_seen_at": "2026-12-28T14:01:39.979012Z",
-      "observation_status": "existing",
-      "seen_count": 2,
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
       "score": 13,
       "section_id": "economy",
       "section_label": "Économie, emploi et consommateurs",
@@ -777,42 +939,7 @@
       "related_items": []
     },
     {
-      "item_id": "f8504fabfc84ea998d90bd27",
-      "source_id": "groen_party",
-      "source_name": "Groen",
-      "source_class": "political_party",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "political_actor",
-      "access_model": "",
-      "endpoint_id": "groen_party_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|communiqués|réformes",
-      "language": "nl",
-      "title": "Groen: \"Cubaanse bevolking zit gevangen tussen dictatoriaal regime en bommen van Trump\"",
-      "url": "http://www.groen.be/veroordeling_amerikaanse_agressie_cuba",
-      "summary": "\"Dit is de zoveelste roekeloze oorlog van Trump. Een president die hengelt naar een Nobelprijs, maar oorlog na oorlog start die duizenden mensen het leven kost, is géén betrouwbare bondgenoot.\"",
-      "published_at": "2026-12-28T19:15:21Z",
-      "retrieved_at": "2026-12-29T13:25:17.147450Z",
-      "categories": [],
-      "first_seen_at": "2026-12-29T13:25:23.304807Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 12,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type communiqués",
-        "publié depuis moins de 24 heures"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "1f305797f9952022b3544368",
+      "item_id": "271ec1fabc6a70dc9019772f",
       "source_id": "eu_commission",
       "source_name": "Commission européenne",
       "source_class": "institution",
@@ -824,15 +951,61 @@
       "endpoint_label": "Press Corner RSS",
       "content_scope": "communiqués|politique|économie|justice",
       "language": "en",
-      "title": "Statement von der Leyen on Cuba",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
-      "summary": "European Commission Statement Brussels, 28 Dec 2026 We are actively monitoring the situation in Cuba after the US military strikes. We call for maximum restraint, rapid de-escalation and respect for international...",
-      "published_at": "2026-12-28T15:10:48Z",
-      "retrieved_at": "2026-12-29T13:25:22.018494Z",
+      "title": "Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908",
+      "summary": "European Commission Speech Brussels, 30 Dec 2026 “Check against delivery” Dear Bulgarians, Twenty years ago, we welcomed Bulgaria back into the European family. On that day in 2007 Bulgaria joined our common...",
+      "published_at": "2026-12-29T23:00:00Z",
+      "retrieved_at": "2026-12-30T12:41:01.366403Z",
       "categories": [
-        "POLICY_AREA=HREXTRELS"
+        "POLICY_AREA=ENLNEIG,PRESIDENCY"
       ],
-      "first_seen_at": "2026-12-29T13:25:23.304807Z",
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 12,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 6,
+      "matched_signals": [
+        "agenda"
+      ],
+      "score_reasons": [
+        "producteur institutionnel ou collectif identifié",
+        "contenu de type communiqués",
+        "publié depuis moins de 24 heures",
+        "agenda institutionnel proche"
+      ],
+      "related_items": [
+        {
+          "source_id": "eu_commission",
+          "source_name": "Commission européenne",
+          "title": "Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907"
+        }
+      ]
+    },
+    {
+      "item_id": "05bb2454bde8ff1ce9a2058c",
+      "source_id": "eu_commission",
+      "source_name": "Commission européenne",
+      "source_class": "institution",
+      "institution_level": "européen",
+      "geography": "Union européenne",
+      "official_status": "official_public",
+      "access_model": "open",
+      "endpoint_id": "eu_commission_press_rss",
+      "endpoint_label": "Press Corner RSS",
+      "content_scope": "communiqués|politique|économie|justice",
+      "language": "en",
+      "title": "Commission marks 20 years of EU membership for Bulgaria and Romania",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913",
+      "summary": "European Commission Press release Brussels, 30 Dec 2026 On 1 January 2027 the European Union will celebrate the 20th anniversary of Bulgaria's and Romania's EU membership.",
+      "published_at": "2026-12-29T23:00:00Z",
+      "retrieved_at": "2026-12-30T12:41:01.366403Z",
+      "categories": [
+        "POLICY_AREA=ENLNEIG"
+      ],
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
       "observation_status": "new",
       "seen_count": 1,
       "score": 12,
@@ -851,117 +1024,50 @@
       "related_items": []
     },
     {
-      "item_id": "dfed14e10432397c1ae8b437",
-      "source_id": "de_lijn",
-      "source_name": "De Lijn",
-      "source_class": "public_company",
-      "institution_level": "région",
-      "geography": "Flandre|Bruxelles",
+      "item_id": "71c06b73467554dd239b307d",
+      "source_id": "eu_commission",
+      "source_name": "Commission européenne",
+      "source_class": "institution",
+      "institution_level": "européen",
+      "geography": "Union européenne",
       "official_status": "official_public",
-      "access_model": "",
-      "endpoint_id": "de_lijn_press_rss",
-      "endpoint_label": "Flux presse",
-      "content_scope": "communiqués|mobilité",
-      "language": "nl",
-      "title": "De Lijn breidt aantal flexhaltes in het Hageland uit vanaf 4 januari",
-      "url": "https://delijn.prezly.com/de-lijn-breidt-aantal-flexhaltes-in-het-hageland-uit-vanaf-4-januari",
-      "summary": "",
-      "published_at": "2026-12-28T08:00:00Z",
-      "retrieved_at": "2026-12-29T13:25:15.523604Z",
-      "categories": [],
-      "first_seen_at": "2026-12-28T14:01:39.979012Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 12,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 4,
-      "matched_signals": [
-        "change_alert"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type communiqués",
-        "publié depuis moins de 36 heures",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "5c179a3e12de5e3cb4ed7f26",
-      "source_id": "greenpeace_be",
-      "source_name": "Greenpeace Belgique",
-      "source_class": "civil_society",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "civil_society",
-      "access_model": "",
-      "endpoint_id": "greenpeace_be_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|environnement|réformes",
-      "language": "fr",
-      "title": "30 décembre 2026: la loi européenne sur les forêts entre enfin en application",
-      "url": "https://www.greenpeace.org/belgium/fr/communique-de-presse/83300/30-decembre-2026-la-loi-europeenne-sur-les-forets-entre-enfin-en-application/",
-      "summary": "Après deux ans de lobbying intense, de querelles, de reports et d’assouplissements partiels, le Règlement européen contre la déforestation (EUDR), communément appelé la loi européenne sur les forêts, entrera enfin en vigueur le 30 décembre 2026. Bien que la loi ait été affaiblie dans certains domaines sous la pression de groupes d’intérêt, Greenpeace la qualifie d’étape importante et porteuse d’espoir. L’essentiel de la loi reste intact et contraint d’ores et déjà les entreprises du monde entier à purger leurs chaînes d’approvisionnement des produits issus de la déforestation.",
-      "published_at": "2026-12-28T07:00:00Z",
-      "retrieved_at": "2026-12-29T13:25:18.033576Z",
+      "access_model": "open",
+      "endpoint_id": "eu_commission_press_rss",
+      "endpoint_label": "Press Corner RSS",
+      "content_scope": "communiqués|politique|économie|justice",
+      "language": "en",
+      "title": "Factsheet on the 20th anniversary of Romania's membership in the European Union",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924",
+      "summary": "European Commission Factsheet Brussels, 30 Dec 2026 Factsheet on the 20th anniversary of Romania's membership in the European Union Factsheet on the 20th anniversary of Romania's membership in the EU",
+      "published_at": "2026-12-29T23:00:00Z",
+      "retrieved_at": "2026-12-30T12:41:01.366403Z",
       "categories": [
-        "Actualités",
-        "Biodiversité",
-        "Forêts",
-        "Presse",
-        "À la une"
+        "POLICY_AREA=ENLNEIG,GENINFO"
       ],
-      "first_seen_at": "2026-12-28T14:01:39.979012Z",
-      "observation_status": "existing",
-      "seen_count": 2,
+      "first_seen_at": "2026-12-30T12:41:02.244255Z",
+      "observation_status": "new",
+      "seen_count": 1,
       "score": 12,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 8,
-      "matched_signals": [],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type actualités",
-        "publié depuis moins de 36 heures"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "3e828928529118adc7d54eca",
-      "source_id": "groen_party",
-      "source_name": "Groen",
-      "source_class": "political_party",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "political_actor",
-      "access_model": "",
-      "endpoint_id": "groen_party_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|communiqués|réformes",
-      "language": "nl",
-      "title": "Europa sluit zijn markt voor regenwoudkap: ontbossingswet gaat woensdag in",
-      "url": "http://www.groen.be/ontbossingswet_gaat_woensdag_in",
-      "summary": "\"Europa sluit zijn markt voor producten die bossen en regenwouden wereldwijd vernietigen. Voor jouw dagelijkse koffie, je reep chocolade of je stuk vlees mag geen regenwoud meer gekapt worden.\"",
-      "published_at": "2026-12-28T13:09:01Z",
-      "retrieved_at": "2026-12-29T13:25:17.147450Z",
-      "categories": [],
-      "first_seen_at": "2026-12-28T14:01:39.979012Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 11,
       "section_id": "politics",
       "section_label": "Politiques publiques et société",
       "section_strength": 6,
-      "matched_signals": [],
+      "matched_signals": [
+        "agenda"
+      ],
       "score_reasons": [
         "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
         "contenu de type communiqués",
-        "publié depuis moins de 36 heures"
+        "publié depuis moins de 24 heures",
+        "agenda institutionnel proche"
       ],
-      "related_items": []
+      "related_items": [
+        {
+          "source_id": "eu_commission",
+          "source_name": "Commission européenne",
+          "title": "Factsheet on the 20th anniversary of Bulgaria's membership in the European Union",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923"
+        }
+      ]
     }
   ]
 }
