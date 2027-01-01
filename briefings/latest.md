@@ -1,148 +1,126 @@
-# Veille rédaction belge — 31 décembre 2026
+# Veille rédaction belge — 1 janvier 2027
 
-Générée à **13:57** (heure de Bruxelles) à partir de **2988 éléments collectés**.
+Générée à **14:29** (heure de Bruxelles) à partir de **3015 éléments collectés**.
 
 > Ce document propose des pistes, pas des faits validés pour diffusion. Chaque entrée renvoie à sa source. Le score est déterministe et explicable ; il ne remplace pas le jugement journalistique.
 
 ## À regarder en priorité
 
-### [Wallonie 2027: plus personne n’est laissé seul face au chômage](https://www.mr.be/actu/actualites-2/wallonie-2027-plus-personne-n-est-laissé-seul-face-au-chômage-2506)
+### [Salaires augmentés, malus pension, hausse de prix pour l'énergie et les télécoms… voici tout ce qui change pour votre portefeuille au 1er janvier 2027](https://www.lavenir.net/actu/conso/2027/01/01/salaires-augmentes-malus-pension-hausse-de-prix-pour-lenergie-et-les-telecoms-voici-tout-ce-qui-change-pour-votre-portefeuille-au-1er-janvier-2027-LWL2DFBMXVFV5E2T5V475WVRKA/)
 
-**Mouvement Réformateur** · acteur politique · 30/12/2026 à 19:03 · score `21`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 24 heures ; impact concret pour la population ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Un parcours pour chaque chercheur d’emploi, 43 Espaces Emploi, 15 millions d’euros en plus pour l’aide à domicile. Dès le 1er janvier 2027, la Wallonie change de méthode. Combien de chercheurs d’emplo...
-
-### [La décision de Donald Trump qui pourrait se répercuter sur le portefeuille des Belges: le prix du pétrole augmente fortement après des possibilités d’attaques états-uniennes contre l’Iran](https://www.sudinfo.be/id1246622/article/2026-12-31/la-decision-de-donald-trump-qui-pourrait-se-repercuter-sur-le-portefeuille-des)
-
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 31/12/2026 à 10:51 · score `18`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population.
-
-> Extrait fourni par la source : Les cours du pétrole ont nettement rebondi jeudi à Londres et New York, après des informations faisant état de possibles frappes américaines contre l’Iran, qui ravivent les tensions autour du détroit d’Ormuz.
-
-### [L'année 2027 arrive avec une bonne nouvelle à la pompe: le prix du diesel sera au plus bas depuis juillet, l’essence aussi moins chère](https://www.sudinfo.be/id1246626/article/2026-12-31/lannee-2027-arrive-avec-une-bonne-nouvelle-la-pompe-le-prix-du-diesel-sera-au)
-
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 31/12/2026 à 11:00 · score `17`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Les automobilistes paieront moins cher leur diesel et leur essence au jour de l’An en Belgique. La baisse sera surtout sensible pour le diesel, selon le SPF Économie.
-
-### [Bruxelles 2027: les trottinettes partagées dégagent, le pouvoir d’achat revient](https://www.mr.be/actu/actualites-2/bruxelles-2027-les-trottinettes-partagées-dégagent-le-pouvoir-d-achat-revient-2508)
-
-**Mouvement Réformateur** · acteur politique · 30/12/2026 à 18:51 · score `17`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 24 heures ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Prime Be Home doublée, trottinettes partagées supprimées, une commissaire aux drogues en poste. Dès le 1er janvier 2027, les Bruxellois voient ce que change un gouvernement dirigé par le MR. Les trott...
-
-### [Prison de Sugny: la Wallonie refuse le permis, mais le projet n'est pas enterré](https://www.tvlux.be/actu/info/judiciaire/prison-de-sugny-la-wallonie-refuse-le-permis-mais-le-projet-n-est-pas-enterre_53477)
-
-**TV Lux** · média d'information · 30/12/2026 à 16:05 · score `17`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; impact concret pour la population ; contrôle, droits ou responsabilité publique.
-
-> Extrait fourni par la source : La Wallonie a refusé le permis unique pour la construction de la future prison de Sugny (Vresse-sur-Semois). En cause notamment: l'éloignement du site, l'accessibilité routière et les difficultés liées aux transports en commun et aux soins de santé. Des recours sont annoncés.
-
-### [2027 démarre bien: le diesel perd 6,6 centimes, le mazout et l'essence également en baisse en Belgique (infographies)](https://www.lavenir.net/actu/conso/2026/12/31/2027-demarre-bien-le-diesel-perd-66-centimes-le-mazout-et-lessence-egalement-en-baisse-en-belgique-infographies-E2MX2GNEQVESDPW5RLAAGDEWKI/)
-
-**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 31/12/2026 à 09:15 · score `16`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Les tarifs de ce vendredi 1er janvier 2027 apportent une baisse généralisée des prix des produits pétroliers en Belgique. Pour commencer l'année, les automobilistes profitent notamment d'un recul de 6,60 centimes par litre de diesel. Le mazout et les deux types d'essence diminuent également....
-
-### [Nieuwe fase spoorvernieuwing in Ledeberg: aangepaste busverbindingen vanaf 4 januari 2027](https://delijn.prezly.com/nieuwe-fase-spoorvernieuwing-in-ledeberg-aangepaste-busverbindingen-vanaf-4-januari-2027)
-
-**De Lijn** · source publique officielle · 31/12/2026 à 10:15 · score `15`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 6 heures ; changement, alerte ou échéance.
-
-### [Vanaf 1 januari betalen we de prijs van het begrotingsfiasco, en dan mogen we nog blij zijn dat we op een berg spaargeld zitten](https://www.hbvl.be/politiek/vanaf-1-januari-betalen-we-de-prijs-van-het-begrotingsfiasco-en-dan-mogen-we-nog-blij-zijn-dat-we-op-een-berg-spaargeld-zitten/166909642.html)
-
-**Het Belang van Limburg** · média d'information · article possiblement réservé aux abonnés · 31/12/2026 à 03:00 · score `15`
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 01/01/2027 à 04:00 · score `18`
 
 **Signal éditorial :** publié depuis moins de 12 heures ; impact concret pour la population ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : Vanaf 1 januari schakelt België over naar een noodbegroting van voorlopige twaalfden. Dat klinkt misschien niet zo dramatisch. Tot je hoort dat het ons geld gaat kosten. “30 miljoen euro aan maandelijkse rentelasten.”
+> Extrait fourni par la source : Si plus d’un demi-million de travailleurs verront leur salaire augmenter en janvier, plusieurs factures vont également grimper. Tour d’horizon de ce qui attend votre portefeuille en 2027....
 
-### [Tarieven bij Brusselse vervoersmaatschappij MIVB stijgen op 1 februari](https://vrtnws.be/p.dLR0D5m5e)
+### [Met één klik op de eerste rij van een modeshow, maar tegen welke prijs?](https://vrtnws.be/p.DYMwBqJpw)
 
-**VRT NWS** · média d'information · 30/12/2026 à 17:50 · score `15`
+**VRT NWS** · média d'information · 01/01/2027 à 09:32 · score `17`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; contrôle, droits ou responsabilité publique.
+
+> Extrait fourni par la source : "Het probleem met privacy is dat mensen heel snel bereid zijn om er een stukje van op te offeren voor iets anders. En plots heb je helemaal geen privacy meer." Dat zeggen experts nu er een nieuwe TikTok-trend opduikt waarbij je met hulp van AI kan schitteren op de eerste rij van een exclusieve modeshow. Maar daarvoor geef je wel opnieuw een stukje van je persoonlijke gegevens prijs. "Je moet jezelf afvragen of dat leuke filmpje van 5 seconden je data waard is", zegt privacyjurist Dobbelaere-Welvaert.
+
+### [Eau, électricité, titres-services, chaudières à mazout, réforme APE… voici tout ce qui change en Wallonie au 1er janvier 2027](https://www.lavenir.net/actu/belgique/2026/12/31/eau-electricite-titres-services-chaudieres-a-mazout-reforme-ape-voici-tout-ce-qui-change-en-wallonie-au-1er-janvier-2027-A6V6DOJ5OFE2FK6PGQGP3QHGZU/)
+
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 31/12/2026 à 17:31 · score `17`
+
+**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; impact concret pour la population.
+
+> Extrait fourni par la source : Plusieurs hausses de prix attendent les ménages wallons en janvier 2027. Des changements sont également prévus en matière de logement, de chauffage et d’accompagnement des demandeurs d’emploi....
+
+### [Dit verandert vanaf 1 januari: loonsstijging met 4,35 procent, duurdere dienstencheques en nieuwe Vlaamse verkeersbelasting](https://www.hln.be/binnenland/dit-verandert-vanaf-1-januari-loonsstijging-met-4-35-procent-duurdere-dienstencheques-en-nieuwe-vlaamse-verkeersbelasting~af3769ca/)
+
+**Het Laatste Nieuws** · média d'information · article possiblement réservé aux abonnés · 01/01/2027 à 13:51 · score `16`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : Het loon van meer dan 500.000 bedienden stijgt vanaf vrijdag met 4,35 procent. Tegelijkertijd worden de dienstencheques duurder en stijgen de registratierechten opnieuw naar 3 procent. Het zijn slechts enkele van de vele nieuwe regels die vanaf 1 januari 2027 ingaan. Wij geven je een gedetailleerd overzicht.
+
+### [L’interdiction d’importer du GNL russe dans l’UE entre en vigueur](https://www.lecho.be/r/t/1/id/10711126)
+
+**L'Echo** · média d'information · article possiblement réservé aux abonnés · 01/01/2027 à 09:10 · score `16`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; agenda institutionnel proche.
+
+> Extrait fourni par la source : La Commission européenne a confirmé l’entrée en vigueur de l’interdiction d’importer du GNL russe dans l’UE, qui pesait 15% en 2026. Les importations de gaz russe par gazoducs restent possibles au moins jusqu’à l’automne 2027.
+
+### [Réveillon du Nouvel An: un autre feu d’artifice annulé à la Côte belge!](https://www.sudinfo.be/id1246788/article/2026-12-31/reveillon-du-nouvel-un-autre-feu-dartifice-annule-la-cote-belge)
+
+**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 31/12/2026 à 23:02 · score `16`
+
+**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; contrôle, droits ou responsabilité publique.
+
+> Extrait fourni par la source : Après plusieurs heures d’incertitude, la décision est tombée tard ce jeudi soir: le feu d’artifice prévu à minuit à Ostende est annulé. Sur avis des services de sécurité, la ville a préféré renoncer au spectacle en raison des conditions météorologiques.
+
+### [Vous avez acheté ce produit chez Delhaize? Une erreur sur la date de péremption entraîne un rappel](https://www.sudinfo.be/id1246754/article/2026-12-31/vous-avez-achete-ce-produit-chez-delhaize-une-erreur-sur-la-date-de-peremption)
+
+**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 31/12/2026 à 18:06 · score `15`
 
 **Signal éditorial :** publié depuis moins de 24 heures ; impact concret pour la population ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : Vanaf 1 februari 2027 stijgen de tarieven van de Brusselse vervoersmaatschappij MIVB. Zowel individuele tickets als maand- en jaarabonnementen worden duurder. De prijs van de voordelige abonnementen voor jongeren en senioren blijft gelijk. Dat bevestigt de MIVB. De prijsverhoging was al aangekondigd naar aanleiding van de begroting van het Brussels Gewest en is dus het gevolg van een politieke beslissing van de Brusselse regering.
+> Extrait fourni par la source : Delhaize a annoncé le rappel de 14 variétés de boudins de sa marque, vendues dans ses magasins depuis le 29 décembre. En cause: une erreur sur la date de péremption affichée sur les emballages, qui mentionnent janvier 2028 au lieu de janvier 2027. Les clients concernés peuvent rapporter les produits en magasin afin d’obtenir un remboursement.
 
-### [La Belgique renforce son arsenal contre les cyberattaques avec 5 millions d'euros: "La sécurité de notre pays se joue"](https://www.lalibre.be/economie/conjoncture/2026/12/30/la-belgique-renforce-son-arsenal-contre-les-cyberattaques-nous-y-sommes-confrontes-tous-les-jours-JOXW4BBORVEALPXK3GTNVSNYYI/)
+### [La décision de Donald Trump qui pourrait se répercuter sur le portefeuille des Belges: le prix du pétrole augmente fortement après des possibilités d’attaques états-uniennes contre l’Iran](https://www.sudinfo.be/id1246622/article/2026-12-31/la-decision-de-donald-trump-qui-pourrait-se-repercuter-sur-le-portefeuille-des)
 
-**La Libre Belgique** · média d'information · article possiblement réservé aux abonnés · 30/12/2026 à 13:58 · score `15`
+**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 31/12/2026 à 10:51 · score `15`
 
-**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; changement, alerte ou échéance.
+**Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; impact concret pour la population.
 
-> Extrait fourni par la source : Le gouvernement fédéral a décidé d'allouer cinq millions d'euros supplémentaires au Centre pour la Cybersécurité Belgique (CCB), qui passera sous la responsabilité du SPF Intérieur dès le 1er janvier....
+> Extrait fourni par la source : Les cours du pétrole ont nettement rebondi jeudi à Londres et New York, après des informations faisant état de possibles frappes américaines contre l’Iran, qui ravivent les tensions autour du détroit d’Ormuz.
 
-### [CM-patiënt betaalt straks fors meer voor tandprothesen en -implantaten](https://www.tijd.be/r/t/1/id/10710854)
+### [Tabak keert terug naar de supermarkt, maar niet overal: “Wat de overheid ook beslist, wij willen dat niet langer aanbieden”](https://www.hbvl.be/gezondheid/tabak-keert-terug-naar-de-supermarkt-maar-niet-overal-wat-de-overheid-ook-beslist-wij-willen-dat-niet-langer-aanbieden/166943623.html)
 
-**De Tijd** · média d'information · article possiblement réservé aux abonnés · 30/12/2026 à 10:28 · score `15`
+**Het Belang van Limburg** · média d'information · article possiblement réservé aux abonnés · 01/01/2027 à 10:28 · score `14`
 
-**Signal éditorial :** publié depuis moins de 36 heures ; impact concret pour la population ; changement, alerte ou échéance.
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique.
 
-> Extrait fourni par la source : De Christelijke Mutualiteit schroeft de terugbetaling voor tandprothesen en -implantaten vanaf 1 januari stevig terug. De kosten werden te groot en zetten andere terugbetalingen onder druk, klinkt het. ‘Ze hebben het onderschat.’
+> Extrait fourni par la source : De beslissing van minister van Volksgezondheid Frank Vandenbroucke (Vooruit) om sigaretten uit de supermarkten te halen, werd door het Grondwettelijk Hof vernietigd. Winkelketens mogen dus binnenkort opnieuw sigaretten aanbieden, en dat zijn sommigen ook van plan.
 
-### [Entre faillites et pertes d’emploi record, les cinq symptômes du malaise entrepreneurial belge en 2026](https://www.lecho.be/r/t/1/id/10711062)
+### [Wie huis verhuurt tijdens Tomorrowland, moet in Rumst minstens 600 euro belasting betalen](https://vrtnws.be/p.QAbwp0VOj)
 
-**L'Echo** · média d'information · article possiblement réservé aux abonnés · 31/12/2026 à 13:36 · score `14`
+**VRT NWS** · média d'information · 31/12/2026 à 15:55 · score `14`
 
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population.
+**Signal éditorial :** publié depuis moins de 24 heures ; impact concret pour la population ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : La Belgique n’a jamais créé autant d’entreprises, mais en a rarement autant vu disparaître. Le bilan de 2026 de GraydonCreditsafe Belgium révèle un tissu entrepreneurial de plus en plus fragile.
+> Extrait fourni par la source : Wie een kamer of volledige woning verhuurt in Rumst moet daar vanaf 2027 een forse gemeentebelasting op betalen. Dat schrijft Gazet van Antwerpen en wordt ook aan onze redactie bevestigd. Dat de maatregel vooral mensen treft die tijdens Tomorrowland willen verhuren, wordt door de gemeente tegengesproken.
+
+### [Livret « Démontons la méritocratie »](https://rwlp.be/livret-demontons-la-meritocratie/)
+
+**Réseau wallon de lutte contre la pauvreté** · organisation de la société civile · 31/12/2026 à 17:43 · score `13`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type actualités ; publié depuis moins de 24 heures.
+
+> Extrait fourni par la source : Livret des actions autour de la journée mondiale de lutte contre la pauvreté! Pour soutenir nos réflexions: le livret des prises de paroles lors...
+
+### [EU-Indonesia trade and investment agreements start applying](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912)
+
+**Commission européenne** · source publique officielle · 01/01/2027 à 00:00 · score `12`
+
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 24 heures ; agenda institutionnel proche.
+
+> Extrait fourni par la source : European Commission Press release Brussels, 01 Jan 2027 Today, 1 January 2027, the EU-Indonesia Comprehensive Economic Partnership Agreement (CEPA) and Investment Protection Agreement (IPA) will start being provisionally applied.
 
 ## Politiques publiques et société — autres pistes
 
 ### [Notre élue de la semaine: Charlotte Deom](https://www.mr.be/actu/actualites-2/notre-élue-de-la-semaine-charlotte-deom-2550)
 
-**Mouvement Réformateur** · acteur politique · 31/12/2026 à 09:35 · score `14`
+**Mouvement Réformateur** · acteur politique · 31/12/2026 à 09:35 · score `11`
 
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 6 heures.
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 36 heures.
 
 > Extrait fourni par la source : 1/ Bonjour Charlotte, depuis décembre 2024, tu es échevine du Développement touristique, économique et commercial à Namur, et tu présides l'Office du tourisme. Diplômée en tourisme et en communication...
 
-### [« La situation actuelle n’est plus tenable... »: Benoît Lutgen, député fédéral, s’attaque à la mise en place de l’interdiction des feux d’artifices pour les particuliers!](https://www.sudinfo.be/id1246603/article/2026-12-31/la-situation-actuelle-nest-plus-tenable-benoit-lutgen-depute-federal-sattaque-la)
-
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 31/12/2026 à 09:15 · score `14`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population.
-
-> Extrait fourni par la source : Benoît Lutgen (Les Engagés) veut interdire la vente, le transport et la détention d’articles pyrotechniques aux particuliers. Un an après avoir déposé son texte, rien n’a bougé, « alors qu’il existe une majorité au parlement pour le voter », dit-il.
-
-### [Ook zonder loonindexering stijgt uw nettoloon wellicht in januari](https://www.tijd.be/r/t/1/id/10710967)
-
-**De Tijd** · média d'information · article possiblement réservé aux abonnés · 30/12/2026 à 10:59 · score `14`
-
-**Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : De fiscale hervorming, samen met de indexering van de belastingschalen, zorgt vanaf januari voor een hoger nettoloon. Volgens simulaties van SD Worx bij negen verschillende profielen stijgt het nettoloon bij een gelijkblijvend brutoloon met 14 tot 40 euro.
-
-### [Economische Inspectie start onderzoek naar Telenet: ombudsdienst kreeg al 300 klachten over digitale facturen](https://vrtnws.be/p.ew4YJWOLP)
-
-**VRT NWS** · média d'information · 30/12/2026 à 10:38 · score `14`
-
-**Signal éditorial :** publié depuis moins de 36 heures ; impact concret pour la population ; chiffres, étude ou évaluation.
-
-> Extrait fourni par la source : De Economische Inspectie onderzoekt of Telenet de overstap naar digitale facturen correct uitvoert. Dat schrijft Het Laatste Nieuws en bevestigt ontslagnemend minister van Consumentenzaken Rob Beenders. Klanten die toch een papieren factuur willen, botsen op problemen, hoewel Telenet uitzonderingen had beloofd. De ombudsdienst kreeg al 300 klachten binnen.
+Autres publications rapprochées automatiquement : [Mouvement Réformateur](https://www.mr.be/actu/actualites-2/notre-elue-de-la-semaine-charlotte-deom-2550).
 
 ## Économie, emploi et consommateurs — autres pistes
 
-### [Bonne nouvelle pour terminer l'année: le mazout de chauffage baisse, 950€ d'économie depuis le pic d'octobre (infographies)](https://www.lavenir.net/actu/conso/2026/12/30/bonne-nouvelle-pour-terminer-lannee-le-mazout-de-chauffage-baisse-950-deconomie-depuis-le-pic-doctobre-infographies-EI4O6H5CSNGX5HGKC4QCGU2OOQ/)
+### [Nieuwe fase spoorvernieuwing in Ledeberg: aangepaste busverbindingen vanaf 4 januari 2027](https://delijn.prezly.com/nieuwe-fase-spoorvernieuwing-in-ledeberg-aangepaste-busverbindingen-vanaf-4-januari-2027)
 
-**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 30/12/2026 à 09:12 · score `14`
+**De Lijn** · source publique officielle · 31/12/2026 à 10:15 · score `12`
 
-**Signal éditorial :** publié depuis moins de 36 heures ; impact concret pour la population ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Le mazout de chauffage baisse de 3 centimes en Belgique à partir de ce jeudi 31 décembre 2026. Les prix à la pompe restent stables pour terminer l'année....
+**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 36 heures ; changement, alerte ou échéance.
 
 ## Méthode et limites
 
