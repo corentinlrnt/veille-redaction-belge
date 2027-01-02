@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generator": "veille-redaction-belge/coverage-0.1.0",
-  "generated_at": "2027-01-01T13:35:33.095149Z",
+  "generated_at": "2027-01-02T12:07:38.228494Z",
   "summary": {
     "registered_sources": 221,
     "enabled_endpoints": 286,
