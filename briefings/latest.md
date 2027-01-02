@@ -1,126 +1,84 @@
-# Veille rédaction belge — 1 janvier 2027
+# Veille rédaction belge — 2 janvier 2027
 
-Générée à **14:29** (heure de Bruxelles) à partir de **3015 éléments collectés**.
+Générée à **13:01** (heure de Bruxelles) à partir de **3055 éléments collectés**.
 
 > Ce document propose des pistes, pas des faits validés pour diffusion. Chaque entrée renvoie à sa source. Le score est déterministe et explicable ; il ne remplace pas le jugement journalistique.
 
 ## À regarder en priorité
 
-### [Salaires augmentés, malus pension, hausse de prix pour l'énergie et les télécoms… voici tout ce qui change pour votre portefeuille au 1er janvier 2027](https://www.lavenir.net/actu/conso/2027/01/01/salaires-augmentes-malus-pension-hausse-de-prix-pour-lenergie-et-les-telecoms-voici-tout-ce-qui-change-pour-votre-portefeuille-au-1er-janvier-2027-LWL2DFBMXVFV5E2T5V475WVRKA/)
+### [La réforme du chômage, un an après: pour les exclus, un retour vers l’emploi rendu plus complexe](https://www.lavenir.net/actu/societe/emploi/2027/01/02/la-reforme-du-chomage-un-an-apres-pour-les-exclus-un-retour-vers-lemploi-rendu-plus-complexe-FL6C5DLJBBHZXEBXR76HDEVI3I/)
 
-**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 01/01/2027 à 04:00 · score `18`
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 02/01/2027 à 11:00 · score `19`
 
-**Signal éditorial :** publié depuis moins de 12 heures ; impact concret pour la population ; changement, alerte ou échéance.
+**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; impact concret pour la population.
 
-> Extrait fourni par la source : Si plus d’un demi-million de travailleurs verront leur salaire augmenter en janvier, plusieurs factures vont également grimper. Tour d’horizon de ce qui attend votre portefeuille en 2027....
+> Extrait fourni par la source : Alors qu’un exclu du chômage sur deux s’oriente vers un CPAS, les dispositifs de remise à l’emploi s’y retrouvent engorgés. Ils souffrent par ailleurs d’une concurrence de plus en plus forte avec la flexibilisation globalisée du marché. Témoignages....
 
-### [Met één klik op de eerste rij van een modeshow, maar tegen welke prijs?](https://vrtnws.be/p.DYMwBqJpw)
+### [Duizenden Vlamingen met slecht geïsoleerde woning krijgen toegang tot Mijn VerbouwLening](https://www.gva.be/binnenland/duizenden-vlamingen-met-slecht-gesoleerde-woning-krijgen-toegang-tot-mijn-verbouwlening/166967776.html)
 
-**VRT NWS** · média d'information · 01/01/2027 à 09:32 · score `17`
+**Gazet van Antwerpen** · média d'information · article possiblement réservé aux abonnés · 02/01/2027 à 11:19 · score `18`
 
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; contrôle, droits ou responsabilité publique.
+**Signal éditorial :** publié depuis moins de 6 heures ; contrôle, droits ou responsabilité publique ; changement, alerte ou échéance.
 
-> Extrait fourni par la source : "Het probleem met privacy is dat mensen heel snel bereid zijn om er een stukje van op te offeren voor iets anders. En plots heb je helemaal geen privacy meer." Dat zeggen experts nu er een nieuwe TikTok-trend opduikt waarbij je met hulp van AI kan schitteren op de eerste rij van een exclusieve modeshow. Maar daarvoor geef je wel opnieuw een stukje van je persoonlijke gegevens prijs. "Je moet jezelf afvragen of dat leuke filmpje van 5 seconden je data waard is", zegt privacyjurist Dobbelaere-Welvaert.
+> Extrait fourni par la source : Vlamingen die in 2023 en 2024 een eigen woning kochten met energielabel E of F zullen vanaf 2027 ook een beroep kunnen doen op de voordelige renovatieleningen van de overheid. Dat meldt het kabinet van Vlaams minister van Energie en Klimaat Melissa Depraetere (Vooruit). Tot nu toe werden zij uitgesloten van de Mijn VerbouwLening.
 
-### [Eau, électricité, titres-services, chaudières à mazout, réforme APE… voici tout ce qui change en Wallonie au 1er janvier 2027](https://www.lavenir.net/actu/belgique/2026/12/31/eau-electricite-titres-services-chaudieres-a-mazout-reforme-ape-voici-tout-ce-qui-change-en-wallonie-au-1er-janvier-2027-A6V6DOJ5OFE2FK6PGQGP3QHGZU/)
+Autres publications rapprochées automatiquement : [Het Belang van Limburg](https://www.hbvl.be/nieuws/duizenden-vlamingen-met-slecht-gesoleerde-woning-krijgen-toegang-tot-mijn-verbouwlening/166968046.html), [Het Nieuwsblad](https://www.nieuwsblad.be/nieuws/duizenden-vlamingen-met-slecht-gesoleerde-woning-krijgen-toegang-tot-mijn-verbouwlening/166967705.html).
 
-**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 31/12/2026 à 17:31 · score `17`
+### [La réforme du chômage, un an après: "Connaissaient-ils le véritable fonctionnement du système?" (infographies)](https://www.lavenir.net/actu/societe/emploi/2027/01/02/la-reforme-du-chomage-un-an-apres-connaissaient-ils-le-veritable-fonctionnement-du-systeme-CT4N4TKPX5GN3IU4LFVBCBI33A/)
+
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 02/01/2027 à 04:00 · score `18`
+
+**Signal éditorial :** publié depuis moins de 12 heures ; décision ou réforme publique ; impact concret pour la population.
+
+> Extrait fourni par la source : Mesure phare de l’Arizona entrée en vigueur en 2026, la loi limitant les allocations de chômage dans le temps n’atteint pas ses objectifs. Déconnectée des réalités du terrain, sa mise en œuvre précipitée révèle aussi les failles du système. Décryptage avec l'économiste Philippe Defeyt....
+
+### [La réforme du chômage, un an après: on est (encore) loin des deux milliards d'économie visés](https://www.lavenir.net/actu/societe/emploi/2027/01/01/la-reforme-du-chomage-un-an-apres-on-est-encore-loin-des-deux-milliards-deconomie-vises-VFBMTFRDFBDHZJVXA6J4APSGOE/)
+
+**L'Avenir** · média d'information · article possiblement réservé aux abonnés · 01/01/2027 à 18:00 · score `18`
 
 **Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; impact concret pour la population.
 
-> Extrait fourni par la source : Plusieurs hausses de prix attendent les ménages wallons en janvier 2027. Des changements sont également prévus en matière de logement, de chauffage et d’accompagnement des demandeurs d’emploi....
+> Extrait fourni par la source : Alors que l'État fédéral a économisé plusieurs centaines de millions d'euros de dépenses publiques en 2026 grâce à la réforme ayant introduit la limitation des allocations de chômage dans le temps et à diverses mesures portant sur les malades de longue durée, des compensations, corrections et effets inattendus sont venu plomber les chiffres....
+
+### [Er zijn 4 types introverten en die verschillen meer dan je denkt: “Dit type voelt meer druk om sociaal actiever te zijn dan het aankan”](https://www.hln.be/nina/er-zijn-4-types-introverten-en-die-verschillen-meer-dan-je-denkt-dit-type-voelt-meer-druk-om-sociaal-actiever-te-zijn-dan-het-aankan~a9c58d65/)
+
+**Het Laatste Nieuws** · média d'information · article possiblement réservé aux abonnés · 02/01/2027 à 10:00 · score `17`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; contrôle, droits ou responsabilité publique.
+
+> Extrait fourni par la source : Na alle eindejaarsfeestjes besef je weer dat je een introvert bent. Maar weet je ook welk type je bent en op welke manier dat je werk of hobby’s bepaalt? Gedragspsychologen onderscheiden vier types introverten, elk met een ‘survivalguide’ voor een wereld vol extraverten. Specialiste Ellen Jansegers deelt op de Internationale Dag van de Introvert haar concrete advies voor elk type: “Veel mensen zien deze types als de ‘valse’ introverten.”
+
+### [Bom gegooid naar gevel in Pluimennest in Londerzeel: "Geen link met aanslag in deelgemeente Steenhuffel"](https://vrtnws.be/p.jGk80bqNY)
+
+**VRT NWS** · média d'information · 02/01/2027 à 08:54 · score `15`
+
+**Signal éditorial :** publié depuis moins de 6 heures ; chiffres, étude ou évaluation ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : In de nacht van oud op nieuw is een brandbom gegooid naar een gevel in het Pluimennest in Londerzeel. Niemand raakte gewond, maar er is wel materiële schade. De politie is een onderzoek gestart. Er zou geen link zijn met de aanslag in deelgemeente Steenhuffel 2 maanden geleden.
+
+### [Annemie Struyf (65) heeft nog nooit zo graag gewerkt als nu: “Ik heb het gevoel dat het respect is gegroeid”](https://www.hbvl.be/media-en-cultuur/annemie-struyf-65-heeft-nog-nooit-zo-graag-gewerkt-als-nu-ik-heb-het-gevoel-dat-het-respect-is-gegroeid/166963178.html)
+
+**Het Belang van Limburg** · média d'information · article possiblement réservé aux abonnés · 02/01/2027 à 03:00 · score `15`
+
+**Signal éditorial :** publié depuis moins de 12 heures ; impact concret pour la population ; changement, alerte ou échéance.
+
+> Extrait fourni par la source : Op 1 maart gaat Annemie Struyf officieel met pensioen. Maar vergis u niet: de programmamaakster werkte nooit liever dan nu. Vanaf 7 januari is het vierde en laatste seizoen van ‘Het hoge noorden’ te zien, en een nieuw tv-idee rijpt al. “Dit is de allerleukste periode uit mijn loopbaan.”
 
 ### [Dit verandert vanaf 1 januari: loonsstijging met 4,35 procent, duurdere dienstencheques en nieuwe Vlaamse verkeersbelasting](https://www.hln.be/binnenland/dit-verandert-vanaf-1-januari-loonsstijging-met-4-35-procent-duurdere-dienstencheques-en-nieuwe-vlaamse-verkeersbelasting~af3769ca/)
 
-**Het Laatste Nieuws** · média d'information · article possiblement réservé aux abonnés · 01/01/2027 à 13:51 · score `16`
+**Het Laatste Nieuws** · média d'information · article possiblement réservé aux abonnés · 01/01/2027 à 13:51 · score `14`
 
-**Signal éditorial :** publié depuis moins de 6 heures ; impact concret pour la population ; changement, alerte ou échéance.
+**Signal éditorial :** publié depuis moins de 24 heures ; impact concret pour la population ; changement, alerte ou échéance.
 
 > Extrait fourni par la source : Het loon van meer dan 500.000 bedienden stijgt vanaf vrijdag met 4,35 procent. Tegelijkertijd worden de dienstencheques duurder en stijgen de registratierechten opnieuw naar 3 procent. Het zijn slechts enkele van de vele nieuwe regels die vanaf 1 januari 2027 ingaan. Wij geven je een gedetailleerd overzicht.
 
-### [L’interdiction d’importer du GNL russe dans l’UE entre en vigueur](https://www.lecho.be/r/t/1/id/10711126)
+### [Met één klik op de eerste rij van een modeshow, maar tegen welke prijs?](https://vrtnws.be/p.DYMwBqJpw)
 
-**L'Echo** · média d'information · article possiblement réservé aux abonnés · 01/01/2027 à 09:10 · score `16`
+**VRT NWS** · média d'information · 01/01/2027 à 09:32 · score `14`
 
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique ; agenda institutionnel proche.
+**Signal éditorial :** publié depuis moins de 36 heures ; impact concret pour la population ; contrôle, droits ou responsabilité publique.
 
-> Extrait fourni par la source : La Commission européenne a confirmé l’entrée en vigueur de l’interdiction d’importer du GNL russe dans l’UE, qui pesait 15% en 2026. Les importations de gaz russe par gazoducs restent possibles au moins jusqu’à l’automne 2027.
-
-### [Réveillon du Nouvel An: un autre feu d’artifice annulé à la Côte belge!](https://www.sudinfo.be/id1246788/article/2026-12-31/reveillon-du-nouvel-un-autre-feu-dartifice-annule-la-cote-belge)
-
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 31/12/2026 à 23:02 · score `16`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; décision ou réforme publique ; contrôle, droits ou responsabilité publique.
-
-> Extrait fourni par la source : Après plusieurs heures d’incertitude, la décision est tombée tard ce jeudi soir: le feu d’artifice prévu à minuit à Ostende est annulé. Sur avis des services de sécurité, la ville a préféré renoncer au spectacle en raison des conditions météorologiques.
-
-### [Vous avez acheté ce produit chez Delhaize? Une erreur sur la date de péremption entraîne un rappel](https://www.sudinfo.be/id1246754/article/2026-12-31/vous-avez-achete-ce-produit-chez-delhaize-une-erreur-sur-la-date-de-peremption)
-
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 31/12/2026 à 18:06 · score `15`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; impact concret pour la population ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Delhaize a annoncé le rappel de 14 variétés de boudins de sa marque, vendues dans ses magasins depuis le 29 décembre. En cause: une erreur sur la date de péremption affichée sur les emballages, qui mentionnent janvier 2028 au lieu de janvier 2027. Les clients concernés peuvent rapporter les produits en magasin afin d’obtenir un remboursement.
-
-### [La décision de Donald Trump qui pourrait se répercuter sur le portefeuille des Belges: le prix du pétrole augmente fortement après des possibilités d’attaques états-uniennes contre l’Iran](https://www.sudinfo.be/id1246622/article/2026-12-31/la-decision-de-donald-trump-qui-pourrait-se-repercuter-sur-le-portefeuille-des)
-
-**Sudinfo** · média d'information · article possiblement réservé aux abonnés · 31/12/2026 à 10:51 · score `15`
-
-**Signal éditorial :** publié depuis moins de 36 heures ; décision ou réforme publique ; impact concret pour la population.
-
-> Extrait fourni par la source : Les cours du pétrole ont nettement rebondi jeudi à Londres et New York, après des informations faisant état de possibles frappes américaines contre l’Iran, qui ravivent les tensions autour du détroit d’Ormuz.
-
-### [Tabak keert terug naar de supermarkt, maar niet overal: “Wat de overheid ook beslist, wij willen dat niet langer aanbieden”](https://www.hbvl.be/gezondheid/tabak-keert-terug-naar-de-supermarkt-maar-niet-overal-wat-de-overheid-ook-beslist-wij-willen-dat-niet-langer-aanbieden/166943623.html)
-
-**Het Belang van Limburg** · média d'information · article possiblement réservé aux abonnés · 01/01/2027 à 10:28 · score `14`
-
-**Signal éditorial :** publié depuis moins de 6 heures ; décision ou réforme publique.
-
-> Extrait fourni par la source : De beslissing van minister van Volksgezondheid Frank Vandenbroucke (Vooruit) om sigaretten uit de supermarkten te halen, werd door het Grondwettelijk Hof vernietigd. Winkelketens mogen dus binnenkort opnieuw sigaretten aanbieden, en dat zijn sommigen ook van plan.
-
-### [Wie huis verhuurt tijdens Tomorrowland, moet in Rumst minstens 600 euro belasting betalen](https://vrtnws.be/p.QAbwp0VOj)
-
-**VRT NWS** · média d'information · 31/12/2026 à 15:55 · score `14`
-
-**Signal éditorial :** publié depuis moins de 24 heures ; impact concret pour la population ; changement, alerte ou échéance.
-
-> Extrait fourni par la source : Wie een kamer of volledige woning verhuurt in Rumst moet daar vanaf 2027 een forse gemeentebelasting op betalen. Dat schrijft Gazet van Antwerpen en wordt ook aan onze redactie bevestigd. Dat de maatregel vooral mensen treft die tijdens Tomorrowland willen verhuren, wordt door de gemeente tegengesproken.
-
-### [Livret « Démontons la méritocratie »](https://rwlp.be/livret-demontons-la-meritocratie/)
-
-**Réseau wallon de lutte contre la pauvreté** · organisation de la société civile · 31/12/2026 à 17:43 · score `13`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type actualités ; publié depuis moins de 24 heures.
-
-> Extrait fourni par la source : Livret des actions autour de la journée mondiale de lutte contre la pauvreté! Pour soutenir nos réflexions: le livret des prises de paroles lors...
-
-### [EU-Indonesia trade and investment agreements start applying](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912)
-
-**Commission européenne** · source publique officielle · 01/01/2027 à 00:00 · score `12`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 24 heures ; agenda institutionnel proche.
-
-> Extrait fourni par la source : European Commission Press release Brussels, 01 Jan 2027 Today, 1 January 2027, the EU-Indonesia Comprehensive Economic Partnership Agreement (CEPA) and Investment Protection Agreement (IPA) will start being provisionally applied.
-
-## Politiques publiques et société — autres pistes
-
-### [Notre élue de la semaine: Charlotte Deom](https://www.mr.be/actu/actualites-2/notre-élue-de-la-semaine-charlotte-deom-2550)
-
-**Mouvement Réformateur** · acteur politique · 31/12/2026 à 09:35 · score `11`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type réformes ; contenu de type communiqués ; publié depuis moins de 36 heures.
-
-> Extrait fourni par la source : 1/ Bonjour Charlotte, depuis décembre 2024, tu es échevine du Développement touristique, économique et commercial à Namur, et tu présides l'Office du tourisme. Diplômée en tourisme et en communication...
-
-Autres publications rapprochées automatiquement : [Mouvement Réformateur](https://www.mr.be/actu/actualites-2/notre-elue-de-la-semaine-charlotte-deom-2550).
-
-## Économie, emploi et consommateurs — autres pistes
-
-### [Nieuwe fase spoorvernieuwing in Ledeberg: aangepaste busverbindingen vanaf 4 januari 2027](https://delijn.prezly.com/nieuwe-fase-spoorvernieuwing-in-ledeberg-aangepaste-busverbindingen-vanaf-4-januari-2027)
-
-**De Lijn** · source publique officielle · 31/12/2026 à 10:15 · score `12`
-
-**Signal éditorial :** producteur institutionnel ou collectif identifié ; contenu de type communiqués ; publié depuis moins de 36 heures ; changement, alerte ou échéance.
+> Extrait fourni par la source : "Het probleem met privacy is dat mensen heel snel bereid zijn om er een stukje van op te offeren voor iets anders. En plots heb je helemaal geen privacy meer." Dat zeggen experts nu er een nieuwe TikTok-trend opduikt waarbij je met hulp van AI kan schitteren op de eerste rij van een exclusieve modeshow. Maar daarvoor geef je wel opnieuw een stukje van je persoonlijke gegevens prijs. "Je moet jezelf afvragen of dat leuke filmpje van 5 seconden je data waard is", zegt privacyjurist Dobbelaere-Welvaert.
 
 ## Méthode et limites
 

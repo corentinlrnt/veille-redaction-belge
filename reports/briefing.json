@@ -1,26 +1,25 @@
 {
   "schema_version": 1,
   "generator": "veille-redaction-belge/briefing-0.1.0",
-  "generated_at": "2027-01-01T13:29:49.995070Z",
+  "generated_at": "2027-01-02T12:01:34.008010Z",
   "summary": {
-    "collected_items": 3015,
-    "selected_items": 14,
-    "excluded_items": 2,
-    "excluded_by_rule": {
-      "actualité étrangère sans angle belge ou effet concret identifié": 2
-    },
+    "collected_items": 3055,
+    "selected_items": 9,
+    "excluded_items": 0,
+    "excluded_by_rule": {},
     "minimum_score": 10,
     "minimum_score_by_source_class": {
       "news_media": 14
     },
     "by_section": {
-      "economy": 6,
-      "politics": 8
+      "economy": 5,
+      "politics": 3,
+      "justice": 1
     }
   },
   "items": [
     {
-      "item_id": "835e99eac1aa78bfe9fcebb4",
+      "item_id": "e08fdfcbea12e8c5a51a7a35",
       "source_id": "lavenir",
       "source_name": "L'Avenir",
       "source_class": "news_media",
@@ -32,27 +31,307 @@
       "endpoint_label": "Flux Belgique",
       "content_scope": "actualités|presse|Belgique|terrain",
       "language": "fr",
-      "title": "Salaires augmentés, malus pension, hausse de prix pour l'énergie et les télécoms… voici tout ce qui change pour votre portefeuille au 1er janvier 2027",
-      "url": "https://www.lavenir.net/actu/conso/2027/01/01/salaires-augmentes-malus-pension-hausse-de-prix-pour-lenergie-et-les-telecoms-voici-tout-ce-qui-change-pour-votre-portefeuille-au-1er-janvier-2027-LWL2DFBMXVFV5E2T5V475WVRKA/",
-      "summary": "Si plus d’un demi-million de travailleurs verront leur salaire augmenter en janvier, plusieurs factures vont également grimper. Tour d’horizon de ce qui attend votre portefeuille en 2027....",
-      "published_at": "2027-01-01T03:00:00Z",
-      "retrieved_at": "2027-01-01T13:29:46.544590Z",
+      "title": "La réforme du chômage, un an après: pour les exclus, un retour vers l’emploi rendu plus complexe",
+      "url": "https://www.lavenir.net/actu/societe/emploi/2027/01/02/la-reforme-du-chomage-un-an-apres-pour-les-exclus-un-retour-vers-lemploi-rendu-plus-complexe-FL6C5DLJBBHZXEBXR76HDEVI3I/",
+      "summary": "Alors qu’un exclu du chômage sur deux s’oriente vers un CPAS, les dispositifs de remise à l’emploi s’y retrouvent engorgés. Ils souffrent par ailleurs d’une concurrence de plus en plus forte avec la flexibilisation globalisée du marché. Témoignages....",
+      "published_at": "2027-01-02T10:00:00Z",
+      "retrieved_at": "2027-01-02T12:01:31.306533Z",
       "categories": [
-        "Conso"
+        "Emploi"
       ],
-      "first_seen_at": "2027-01-01T13:29:49.634746Z",
+      "first_seen_at": "2027-01-02T12:01:33.571221Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 19,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 6,
+      "matched_signals": [
+        "public_decision",
+        "citizen_impact"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "décision ou réforme publique",
+        "impact concret pour la population"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "b5224196ca3af64961d261d0",
+      "source_id": "gva",
+      "source_name": "Gazet van Antwerpen",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Flandre",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "gva_rss",
+      "endpoint_label": "Nieuwsfeed",
+      "content_scope": "actualités|presse|terrain",
+      "language": "nl",
+      "title": "Duizenden Vlamingen met slecht geïsoleerde woning krijgen toegang tot Mijn VerbouwLening",
+      "url": "https://www.gva.be/binnenland/duizenden-vlamingen-met-slecht-gesoleerde-woning-krijgen-toegang-tot-mijn-verbouwlening/166967776.html",
+      "summary": "Vlamingen die in 2023 en 2024 een eigen woning kochten met energielabel E of F zullen vanaf 2027 ook een beroep kunnen doen op de voordelige renovatieleningen van de overheid. Dat meldt het kabinet van Vlaams minister van Energie en Klimaat Melissa Depraetere (Vooruit). Tot nu toe werden zij uitgesloten van de Mijn VerbouwLening.",
+      "published_at": "2027-01-02T10:19:31Z",
+      "retrieved_at": "2027-01-02T12:01:30.744157Z",
+      "categories": [
+        "Binnenland"
+      ],
+      "first_seen_at": "2027-01-02T12:01:33.571221Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 18,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 8,
+      "matched_signals": [
+        "accountability",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "contrôle, droits ou responsabilité publique",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": [
+        {
+          "source_id": "hbvl",
+          "source_name": "Het Belang van Limburg",
+          "title": "Duizenden Vlamingen met slecht geïsoleerde woning krijgen toegang tot Mijn VerbouwLening",
+          "url": "https://www.hbvl.be/nieuws/duizenden-vlamingen-met-slecht-gesoleerde-woning-krijgen-toegang-tot-mijn-verbouwlening/166968046.html"
+        },
+        {
+          "source_id": "het_nieuwsblad",
+          "source_name": "Het Nieuwsblad",
+          "title": "Duizenden Vlamingen met slecht geïsoleerde woning krijgen toegang tot Mijn VerbouwLening",
+          "url": "https://www.nieuwsblad.be/nieuws/duizenden-vlamingen-met-slecht-gesoleerde-woning-krijgen-toegang-tot-mijn-verbouwlening/166967705.html"
+        }
+      ]
+    },
+    {
+      "item_id": "e175829cddb7480003d4f40b",
+      "source_id": "lavenir",
+      "source_name": "L'Avenir",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "lavenir_rss",
+      "endpoint_label": "Flux Belgique",
+      "content_scope": "actualités|presse|Belgique|terrain",
+      "language": "fr",
+      "title": "La réforme du chômage, un an après: \"Connaissaient-ils le véritable fonctionnement du système?\" (infographies)",
+      "url": "https://www.lavenir.net/actu/societe/emploi/2027/01/02/la-reforme-du-chomage-un-an-apres-connaissaient-ils-le-veritable-fonctionnement-du-systeme-CT4N4TKPX5GN3IU4LFVBCBI33A/",
+      "summary": "Mesure phare de l’Arizona entrée en vigueur en 2026, la loi limitant les allocations de chômage dans le temps n’atteint pas ses objectifs. Déconnectée des réalités du terrain, sa mise en œuvre précipitée révèle aussi les failles du système. Décryptage avec l'économiste Philippe Defeyt....",
+      "published_at": "2027-01-02T03:00:00Z",
+      "retrieved_at": "2027-01-02T12:01:31.306533Z",
+      "categories": [
+        "Emploi"
+      ],
+      "first_seen_at": "2027-01-02T12:01:33.571221Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 18,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 6,
+      "matched_signals": [
+        "public_decision",
+        "citizen_impact"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 12 heures",
+        "décision ou réforme publique",
+        "impact concret pour la population"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "aa9c82c8b98a5c186177456e",
+      "source_id": "lavenir",
+      "source_name": "L'Avenir",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Wallonie",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "lavenir_rss",
+      "endpoint_label": "Flux Belgique",
+      "content_scope": "actualités|presse|Belgique|terrain",
+      "language": "fr",
+      "title": "La réforme du chômage, un an après: on est (encore) loin des deux milliards d'économie visés",
+      "url": "https://www.lavenir.net/actu/societe/emploi/2027/01/01/la-reforme-du-chomage-un-an-apres-on-est-encore-loin-des-deux-milliards-deconomie-vises-VFBMTFRDFBDHZJVXA6J4APSGOE/",
+      "summary": "Alors que l'État fédéral a économisé plusieurs centaines de millions d'euros de dépenses publiques en 2026 grâce à la réforme ayant introduit la limitation des allocations de chômage dans le temps et à diverses mesures portant sur les malades de longue durée, des compensations, corrections et effets inattendus sont venu plomber les chiffres....",
+      "published_at": "2027-01-01T17:00:00Z",
+      "retrieved_at": "2027-01-02T12:01:31.306533Z",
+      "categories": [
+        "Emploi"
+      ],
+      "first_seen_at": "2027-01-02T12:01:33.571221Z",
       "observation_status": "new",
       "seen_count": 1,
       "score": 18,
       "section_id": "economy",
       "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 12,
+      "section_strength": 8,
+      "matched_signals": [
+        "public_decision",
+        "citizen_impact"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 24 heures",
+        "décision ou réforme publique",
+        "impact concret pour la population"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "b4e35fc1a903b10dd2db920d",
+      "source_id": "hln",
+      "source_name": "Het Laatste Nieuws",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "hln_rss",
+      "endpoint_label": "Nieuwsfeed",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "nl",
+      "title": "Er zijn 4 types introverten en die verschillen meer dan je denkt: “Dit type voelt meer druk om sociaal actiever te zijn dan het aankan”",
+      "url": "https://www.hln.be/nina/er-zijn-4-types-introverten-en-die-verschillen-meer-dan-je-denkt-dit-type-voelt-meer-druk-om-sociaal-actiever-te-zijn-dan-het-aankan~a9c58d65/",
+      "summary": "Na alle eindejaarsfeestjes besef je weer dat je een introvert bent. Maar weet je ook welk type je bent en op welke manier dat je werk of hobby’s bepaalt? Gedragspsychologen onderscheiden vier types introverten, elk met een ‘survivalguide’ voor een wereld vol extraverten. Specialiste Ellen Jansegers deelt op de Internationale Dag van de Introvert haar concrete advies voor elk type: “Veel mensen zien deze types als de ‘valse’ introverten.”",
+      "published_at": "2027-01-02T09:00:00Z",
+      "retrieved_at": "2027-01-02T12:01:30.123192Z",
+      "categories": [],
+      "first_seen_at": "2027-01-02T12:01:33.571221Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 17,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 2,
+      "matched_signals": [
+        "citizen_impact",
+        "accountability"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "impact concret pour la population",
+        "contrôle, droits ou responsabilité publique"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "def750e510da4a041720c0f9",
+      "source_id": "vrt_nws",
+      "source_name": "VRT NWS",
+      "source_class": "news_media",
+      "institution_level": "communauté",
+      "geography": "Flandre|Bruxelles",
+      "official_status": "editorial_media",
+      "access_model": "open",
+      "endpoint_id": "vrt_nws_rss",
+      "endpoint_label": "Flux VRT NWS",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "nl",
+      "title": "Bom gegooid naar gevel in Pluimennest in Londerzeel: \"Geen link met aanslag in deelgemeente Steenhuffel\"",
+      "url": "https://vrtnws.be/p.jGk80bqNY",
+      "summary": "In de nacht van oud op nieuw is een brandbom gegooid naar een gevel in het Pluimennest in Londerzeel. Niemand raakte gewond, maar er is wel materiële schade. De politie is een onderzoek gestart. Er zou geen link zijn met de aanslag in deelgemeente Steenhuffel 2 maanden geleden.",
+      "published_at": "2027-01-02T07:54:31Z",
+      "retrieved_at": "2027-01-02T12:01:30.868487Z",
+      "categories": [],
+      "first_seen_at": "2027-01-02T12:01:33.571221Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 15,
+      "section_id": "justice",
+      "section_label": "Justice, droits et contrôle",
+      "section_strength": 2,
+      "matched_signals": [
+        "evidence",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 6 heures",
+        "chiffres, étude ou évaluation",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "60bc7d25f4124a7eec17bdd9",
+      "source_id": "hbvl",
+      "source_name": "Het Belang van Limburg",
+      "source_class": "news_media",
+      "institution_level": "région",
+      "geography": "Flandre",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "hbvl_rss",
+      "endpoint_label": "Nieuwsfeed",
+      "content_scope": "actualités|presse|terrain",
+      "language": "nl",
+      "title": "Annemie Struyf (65) heeft nog nooit zo graag gewerkt als nu: “Ik heb het gevoel dat het respect is gegroeid”",
+      "url": "https://www.hbvl.be/media-en-cultuur/annemie-struyf-65-heeft-nog-nooit-zo-graag-gewerkt-als-nu-ik-heb-het-gevoel-dat-het-respect-is-gegroeid/166963178.html",
+      "summary": "Op 1 maart gaat Annemie Struyf officieel met pensioen. Maar vergis u niet: de programmamaakster werkte nooit liever dan nu. Vanaf 7 januari is het vierde en laatste seizoen van ‘Het hoge noorden’ te zien, en een nieuw tv-idee rijpt al. “Dit is de allerleukste periode uit mijn loopbaan.”",
+      "published_at": "2027-01-02T02:00:00Z",
+      "retrieved_at": "2027-01-02T12:01:30.784034Z",
+      "categories": [
+        "Showbizz en cultuur"
+      ],
+      "first_seen_at": "2027-01-02T12:01:33.571221Z",
+      "observation_status": "new",
+      "seen_count": 1,
+      "score": 15,
+      "section_id": "politics",
+      "section_label": "Politiques publiques et société",
+      "section_strength": 2,
       "matched_signals": [
         "citizen_impact",
         "change_alert"
       ],
       "score_reasons": [
         "publié depuis moins de 12 heures",
+        "impact concret pour la population",
+        "changement, alerte ou échéance"
+      ],
+      "related_items": []
+    },
+    {
+      "item_id": "b3b460d34e0735fbdc716162",
+      "source_id": "hln",
+      "source_name": "Het Laatste Nieuws",
+      "source_class": "news_media",
+      "institution_level": "national",
+      "geography": "Belgique",
+      "official_status": "editorial_media",
+      "access_model": "mixed_paywall",
+      "endpoint_id": "hln_rss",
+      "endpoint_label": "Nieuwsfeed",
+      "content_scope": "actualités|presse|Belgique",
+      "language": "nl",
+      "title": "Dit verandert vanaf 1 januari: loonsstijging met 4,35 procent, duurdere dienstencheques en nieuwe Vlaamse verkeersbelasting",
+      "url": "https://www.hln.be/binnenland/dit-verandert-vanaf-1-januari-loonsstijging-met-4-35-procent-duurdere-dienstencheques-en-nieuwe-vlaamse-verkeersbelasting~af3769ca/",
+      "summary": "Het loon van meer dan 500.000 bedienden stijgt vanaf vrijdag met 4,35 procent. Tegelijkertijd worden de dienstencheques duurder en stijgen de registratierechten opnieuw naar 3 procent. Het zijn slechts enkele van de vele nieuwe regels die vanaf 1 januari 2027 ingaan. Wij geven je een gedetailleerd overzicht.",
+      "published_at": "2027-01-01T12:51:00Z",
+      "retrieved_at": "2027-01-01T13:29:45.171833Z",
+      "categories": [],
+      "first_seen_at": "2027-01-01T13:29:49.634746Z",
+      "observation_status": "cached",
+      "seen_count": 1,
+      "score": 14,
+      "section_id": "economy",
+      "section_label": "Économie, emploi et consommateurs",
+      "section_strength": 2,
+      "matched_signals": [
+        "citizen_impact",
+        "change_alert"
+      ],
+      "score_reasons": [
+        "publié depuis moins de 24 heures",
         "impact concret pour la population",
         "changement, alerte ou échéance"
       ],
@@ -78,9 +357,9 @@
       "retrieved_at": "2027-01-01T13:29:46.773827Z",
       "categories": [],
       "first_seen_at": "2027-01-01T13:29:49.634746Z",
-      "observation_status": "new",
+      "observation_status": "cached",
       "seen_count": 1,
-      "score": 17,
+      "score": 14,
       "section_id": "economy",
       "section_label": "Économie, emploi et consommateurs",
       "section_strength": 2,
@@ -89,474 +368,11 @@
         "accountability"
       ],
       "score_reasons": [
-        "publié depuis moins de 6 heures",
+        "publié depuis moins de 36 heures",
         "impact concret pour la population",
         "contrôle, droits ou responsabilité publique"
       ],
       "related_items": []
-    },
-    {
-      "item_id": "5ad25f79e5f6c9ad0e4312dd",
-      "source_id": "lavenir",
-      "source_name": "L'Avenir",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lavenir_rss",
-      "endpoint_label": "Flux Belgique",
-      "content_scope": "actualités|presse|Belgique|terrain",
-      "language": "fr",
-      "title": "Eau, électricité, titres-services, chaudières à mazout, réforme APE… voici tout ce qui change en Wallonie au 1er janvier 2027",
-      "url": "https://www.lavenir.net/actu/belgique/2026/12/31/eau-electricite-titres-services-chaudieres-a-mazout-reforme-ape-voici-tout-ce-qui-change-en-wallonie-au-1er-janvier-2027-A6V6DOJ5OFE2FK6PGQGP3QHGZU/",
-      "summary": "Plusieurs hausses de prix attendent les ménages wallons en janvier 2027. Des changements sont également prévus en matière de logement, de chauffage et d’accompagnement des demandeurs d’emploi....",
-      "published_at": "2026-12-31T16:31:00Z",
-      "retrieved_at": "2027-01-01T13:29:46.544590Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2027-01-01T13:29:49.634746Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 17,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [
-        "public_decision",
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "b3b460d34e0735fbdc716162",
-      "source_id": "hln",
-      "source_name": "Het Laatste Nieuws",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "hln_rss",
-      "endpoint_label": "Nieuwsfeed",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Dit verandert vanaf 1 januari: loonsstijging met 4,35 procent, duurdere dienstencheques en nieuwe Vlaamse verkeersbelasting",
-      "url": "https://www.hln.be/binnenland/dit-verandert-vanaf-1-januari-loonsstijging-met-4-35-procent-duurdere-dienstencheques-en-nieuwe-vlaamse-verkeersbelasting~af3769ca/",
-      "summary": "Het loon van meer dan 500.000 bedienden stijgt vanaf vrijdag met 4,35 procent. Tegelijkertijd worden de dienstencheques duurder en stijgen de registratierechten opnieuw naar 3 procent. Het zijn slechts enkele van de vele nieuwe regels die vanaf 1 januari 2027 ingaan. Wij geven je een gedetailleerd overzicht.",
-      "published_at": "2027-01-01T12:51:00Z",
-      "retrieved_at": "2027-01-01T13:29:45.171833Z",
-      "categories": [],
-      "first_seen_at": "2027-01-01T13:29:49.634746Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 2,
-      "matched_signals": [
-        "citizen_impact",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "impact concret pour la population",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "29f5acaf6396327267fff2aa",
-      "source_id": "lecho",
-      "source_name": "L'Echo",
-      "source_class": "news_media",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "lecho_rss",
-      "endpoint_label": "Flux actualité",
-      "content_scope": "actualités|presse|économie|Belgique",
-      "language": "fr",
-      "title": "L’interdiction d’importer du GNL russe dans l’UE entre en vigueur",
-      "url": "https://www.lecho.be/r/t/1/id/10711126",
-      "summary": "La Commission européenne a confirmé l’entrée en vigueur de l’interdiction d’importer du GNL russe dans l’UE, qui pesait 15% en 2026. Les importations de gaz russe par gazoducs restent possibles au moins jusqu’à l’automne 2027.",
-      "published_at": "2027-01-01T08:10:51Z",
-      "retrieved_at": "2027-01-01T13:29:46.659773Z",
-      "categories": [
-        "Economie & Politique"
-      ],
-      "first_seen_at": "2027-01-01T13:29:49.634746Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 6,
-      "matched_signals": [
-        "public_decision",
-        "agenda"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique",
-        "agenda institutionnel proche"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "4bfbf7c543ffb787e1bf8ebd",
-      "source_id": "sudinfo",
-      "source_name": "Sudinfo",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "sudinfo_rss",
-      "endpoint_label": "Flux principal",
-      "content_scope": "actualités|presse|terrain",
-      "language": "fr",
-      "title": "Réveillon du Nouvel An: un autre feu d’artifice annulé à la Côte belge!",
-      "url": "https://www.sudinfo.be/id1246788/article/2026-12-31/reveillon-du-nouvel-un-autre-feu-dartifice-annule-la-cote-belge",
-      "summary": "Après plusieurs heures d’incertitude, la décision est tombée tard ce jeudi soir: le feu d’artifice prévu à minuit à Ostende est annulé. Sur avis des services de sécurité, la ville a préféré renoncer au spectacle en raison des conditions météorologiques.",
-      "published_at": "2026-12-31T22:02:01Z",
-      "retrieved_at": "2027-01-01T13:29:45.054182Z",
-      "categories": [
-        "Belgique"
-      ],
-      "first_seen_at": "2027-01-01T13:29:49.634746Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 16,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 2,
-      "matched_signals": [
-        "public_decision",
-        "accountability"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "décision ou réforme publique",
-        "contrôle, droits ou responsabilité publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "40ee454b65bf8cadf6d83a3e",
-      "source_id": "sudinfo",
-      "source_name": "Sudinfo",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "sudinfo_rss",
-      "endpoint_label": "Flux principal",
-      "content_scope": "actualités|presse|terrain",
-      "language": "fr",
-      "title": "Vous avez acheté ce produit chez Delhaize? Une erreur sur la date de péremption entraîne un rappel",
-      "url": "https://www.sudinfo.be/id1246754/article/2026-12-31/vous-avez-achete-ce-produit-chez-delhaize-une-erreur-sur-la-date-de-peremption",
-      "summary": "Delhaize a annoncé le rappel de 14 variétés de boudins de sa marque, vendues dans ses magasins depuis le 29 décembre. En cause: une erreur sur la date de péremption affichée sur les emballages, qui mentionnent janvier 2028 au lieu de janvier 2027. Les clients concernés peuvent rapporter les produits en magasin afin d’obtenir un remboursement.",
-      "published_at": "2026-12-31T17:06:23Z",
-      "retrieved_at": "2027-01-01T13:29:45.054182Z",
-      "categories": [
-        "Conso"
-      ],
-      "first_seen_at": "2027-01-01T13:29:49.634746Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 4,
-      "matched_signals": [
-        "citizen_impact",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "impact concret pour la population",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "11ef8d24c6da9069391d16a8",
-      "source_id": "sudinfo",
-      "source_name": "Sudinfo",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Wallonie|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "sudinfo_rss",
-      "endpoint_label": "Flux principal",
-      "content_scope": "actualités|presse|terrain",
-      "language": "fr",
-      "title": "La décision de Donald Trump qui pourrait se répercuter sur le portefeuille des Belges: le prix du pétrole augmente fortement après des possibilités d’attaques états-uniennes contre l’Iran",
-      "url": "https://www.sudinfo.be/id1246622/article/2026-12-31/la-decision-de-donald-trump-qui-pourrait-se-repercuter-sur-le-portefeuille-des",
-      "summary": "Les cours du pétrole ont nettement rebondi jeudi à Londres et New York, après des informations faisant état de possibles frappes américaines contre l’Iran, qui ravivent les tensions autour du détroit d’Ormuz.",
-      "published_at": "2026-12-31T09:51:03Z",
-      "retrieved_at": "2026-12-31T12:57:04.419437Z",
-      "categories": [
-        "Monde"
-      ],
-      "first_seen_at": "2026-12-31T12:57:09.307843Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 15,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 2,
-      "matched_signals": [
-        "public_decision",
-        "citizen_impact"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 36 heures",
-        "décision ou réforme publique",
-        "impact concret pour la population"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "eac449d22597decf0fd97a79",
-      "source_id": "hbvl",
-      "source_name": "Het Belang van Limburg",
-      "source_class": "news_media",
-      "institution_level": "région",
-      "geography": "Flandre",
-      "official_status": "editorial_media",
-      "access_model": "mixed_paywall",
-      "endpoint_id": "hbvl_rss",
-      "endpoint_label": "Nieuwsfeed",
-      "content_scope": "actualités|presse|terrain",
-      "language": "nl",
-      "title": "Tabak keert terug naar de supermarkt, maar niet overal: “Wat de overheid ook beslist, wij willen dat niet langer aanbieden”",
-      "url": "https://www.hbvl.be/gezondheid/tabak-keert-terug-naar-de-supermarkt-maar-niet-overal-wat-de-overheid-ook-beslist-wij-willen-dat-niet-langer-aanbieden/166943623.html",
-      "summary": "De beslissing van minister van Volksgezondheid Frank Vandenbroucke (Vooruit) om sigaretten uit de supermarkten te halen, werd door het Grondwettelijk Hof vernietigd. Winkelketens mogen dus binnenkort opnieuw sigaretten aanbieden, en dat zijn sommigen ook van plan.",
-      "published_at": "2027-01-01T09:28:00Z",
-      "retrieved_at": "2027-01-01T13:29:45.776121Z",
-      "categories": [
-        "Gezondheid"
-      ],
-      "first_seen_at": "2027-01-01T13:29:49.634746Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [
-        "public_decision"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 6 heures",
-        "décision ou réforme publique"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "58a881313bb69fe918e03b89",
-      "source_id": "vrt_nws",
-      "source_name": "VRT NWS",
-      "source_class": "news_media",
-      "institution_level": "communauté",
-      "geography": "Flandre|Bruxelles",
-      "official_status": "editorial_media",
-      "access_model": "open",
-      "endpoint_id": "vrt_nws_rss",
-      "endpoint_label": "Flux VRT NWS",
-      "content_scope": "actualités|presse|Belgique",
-      "language": "nl",
-      "title": "Wie huis verhuurt tijdens Tomorrowland, moet in Rumst minstens 600 euro belasting betalen",
-      "url": "https://vrtnws.be/p.QAbwp0VOj",
-      "summary": "Wie een kamer of volledige woning verhuurt in Rumst moet daar vanaf 2027 een forse gemeentebelasting op betalen. Dat schrijft Gazet van Antwerpen en wordt ook aan onze redactie bevestigd. Dat de maatregel vooral mensen treft die tijdens Tomorrowland willen verhuren, wordt door de gemeente tegengesproken.",
-      "published_at": "2026-12-31T14:55:22Z",
-      "retrieved_at": "2027-01-01T13:29:46.773827Z",
-      "categories": [],
-      "first_seen_at": "2027-01-01T13:29:49.634746Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 14,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 2,
-      "matched_signals": [
-        "citizen_impact",
-        "change_alert"
-      ],
-      "score_reasons": [
-        "publié depuis moins de 24 heures",
-        "impact concret pour la population",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "56276cf429823b4692659221",
-      "source_id": "rwlp",
-      "source_name": "Réseau wallon de lutte contre la pauvreté",
-      "source_class": "civil_society",
-      "institution_level": "région",
-      "geography": "Wallonie",
-      "official_status": "civil_society",
-      "access_model": "",
-      "endpoint_id": "rwlp_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|pauvreté|réformes",
-      "language": "fr",
-      "title": "Livret « Démontons la méritocratie »",
-      "url": "https://rwlp.be/livret-demontons-la-meritocratie/",
-      "summary": "Livret des actions autour de la journée mondiale de lutte contre la pauvreté! Pour soutenir nos réflexions: le livret des prises de paroles lors...",
-      "published_at": "2026-12-31T16:43:16Z",
-      "retrieved_at": "2027-01-01T13:29:43.782686Z",
-      "categories": [
-        "2026",
-        "Paroles des populations",
-        "Traces audio-visuelles-ecrits"
-      ],
-      "first_seen_at": "2027-01-01T13:29:49.634746Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 13,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 8,
-      "matched_signals": [],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type actualités",
-        "publié depuis moins de 24 heures"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "38b519db8282b2012906ad6f",
-      "source_id": "eu_commission",
-      "source_name": "Commission européenne",
-      "source_class": "institution",
-      "institution_level": "européen",
-      "geography": "Union européenne",
-      "official_status": "official_public",
-      "access_model": "open",
-      "endpoint_id": "eu_commission_press_rss",
-      "endpoint_label": "Press Corner RSS",
-      "content_scope": "communiqués|politique|économie|justice",
-      "language": "en",
-      "title": "EU-Indonesia trade and investment agreements start applying",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912",
-      "summary": "European Commission Press release Brussels, 01 Jan 2027 Today, 1 January 2027, the EU-Indonesia Comprehensive Economic Partnership Agreement (CEPA) and Investment Protection Agreement (IPA) will start being provisionally applied.",
-      "published_at": "2026-12-31T23:00:00Z",
-      "retrieved_at": "2027-01-01T13:29:47.843164Z",
-      "categories": [
-        "POLICY_AREA=TRADEPOL"
-      ],
-      "first_seen_at": "2027-01-01T13:29:49.634746Z",
-      "observation_status": "new",
-      "seen_count": 1,
-      "score": 12,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [
-        "agenda"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type communiqués",
-        "publié depuis moins de 24 heures",
-        "agenda institutionnel proche"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "5813d3b1b54f57f2d8b0e8e5",
-      "source_id": "de_lijn",
-      "source_name": "De Lijn",
-      "source_class": "public_company",
-      "institution_level": "région",
-      "geography": "Flandre|Bruxelles",
-      "official_status": "official_public",
-      "access_model": "",
-      "endpoint_id": "de_lijn_press_rss",
-      "endpoint_label": "Flux presse",
-      "content_scope": "communiqués|mobilité",
-      "language": "nl",
-      "title": "Nieuwe fase spoorvernieuwing in Ledeberg: aangepaste busverbindingen vanaf 4 januari 2027",
-      "url": "https://delijn.prezly.com/nieuwe-fase-spoorvernieuwing-in-ledeberg-aangepaste-busverbindingen-vanaf-4-januari-2027",
-      "summary": "",
-      "published_at": "2026-12-31T09:15:00Z",
-      "retrieved_at": "2027-01-01T13:29:39.875907Z",
-      "categories": [],
-      "first_seen_at": "2026-12-31T12:57:09.307843Z",
-      "observation_status": "existing",
-      "seen_count": 2,
-      "score": 12,
-      "section_id": "economy",
-      "section_label": "Économie, emploi et consommateurs",
-      "section_strength": 4,
-      "matched_signals": [
-        "change_alert"
-      ],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type communiqués",
-        "publié depuis moins de 36 heures",
-        "changement, alerte ou échéance"
-      ],
-      "related_items": []
-    },
-    {
-      "item_id": "c493dde41afcc3ce72b90beb",
-      "source_id": "mr_party",
-      "source_name": "Mouvement Réformateur",
-      "source_class": "political_party",
-      "institution_level": "national",
-      "geography": "Belgique",
-      "official_status": "political_actor",
-      "access_model": "",
-      "endpoint_id": "mr_party_rss",
-      "endpoint_label": "Flux des actualités",
-      "content_scope": "actualités|communiqués|réformes",
-      "language": "fr",
-      "title": "Notre élue de la semaine: Charlotte Deom",
-      "url": "https://www.mr.be/actu/actualites-2/notre-élue-de-la-semaine-charlotte-deom-2550",
-      "summary": "1/ Bonjour Charlotte, depuis décembre 2024, tu es échevine du Développement touristique, économique et commercial à Namur, et tu présides l'Office du tourisme. Diplômée en tourisme et en communication...",
-      "published_at": "2026-12-31T08:35:36Z",
-      "retrieved_at": "2026-12-31T12:57:01.513258Z",
-      "categories": [],
-      "first_seen_at": "2026-12-31T12:57:09.307843Z",
-      "observation_status": "cached",
-      "seen_count": 1,
-      "score": 11,
-      "section_id": "politics",
-      "section_label": "Politiques publiques et société",
-      "section_strength": 6,
-      "matched_signals": [],
-      "score_reasons": [
-        "producteur institutionnel ou collectif identifié",
-        "contenu de type réformes",
-        "contenu de type communiqués",
-        "publié depuis moins de 36 heures"
-      ],
-      "related_items": [
-        {
-          "source_id": "mr_party",
-          "source_name": "Mouvement Réformateur",
-          "title": "Notre élue de la semaine: Charlotte Deom",
-          "url": "https://www.mr.be/actu/actualites-2/notre-elue-de-la-semaine-charlotte-deom-2550"
-        }
-      ]
     }
   ]
 }
